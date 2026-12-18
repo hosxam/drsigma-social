@@ -1,0 +1,21 @@
+name: Render story cards
+on:
+  push:
+    paths: ['stories/specs/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install pillow
+      - run: python3 studio/story_cards.py
+      - name: Commit PNGs
+        run: |
+          git config user.name "drsigma-bot"; git config user.email "actions@github.com"
+          git add stories/*.png
+          git diff --cached --quiet || (git commit -m "Render story cards" && git push)
