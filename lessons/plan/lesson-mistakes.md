@@ -15,10 +15,11 @@ Saved 22 Dec 2026. Nothing on the website has been changed.
 
 ## 1. Looks wrong or unsafe
 
-### 1.1 Bowel cancer screening age: 45 or 40? (lessons 130 and 211) DECISION NEEDED
+### 1.1 Bowel cancer screening age: 45 or 40? (lessons 130 and 211) DECIDED: 40
 - **Cards:** 130: `cards.scr-definition-08`, `sum.129-s2-06`, `cards.scr-complications-08`, plus the overview line. 211: `sum.210-s2-15`, `cards.scr-c21-09`, `cards.scr-c21-10`, `cards.scr-c21-12`, plus the overview line.
 - **They say:** start at 45 (American rule). Lesson 211 chose this on purpose: "the newest guideline wins", so ACS 2026 beats Dubai 2024.
-- **The problem:** your own rule is that UAE guidance comes first. MOHAP, Abu Dhabi and Dubai all say 40.
+- **Decided by Hossam, 22 Dec 2026:** UAE guidelines always come first. MOHAP, Abu Dhabi and Dubai all say 40, so 40 is the answer everywhere.
+- **Also fix:** `cards.scr-c21-12` teaches "the newest guideline wins". Change it to: UAE first; the newest one only decides between UAE guidelines, or when the UAE has none. Re-check the other examples on that card (lung, cervix, breast) the same way.
 - **Family history:** lesson 130 says 40. MOHAP says 40 or ten years before the relative's diagnosis, whichever comes first. Lesson 211 already has this.
 - **Watch out:** videos 188 and 189 say 40. Lessons, question bank and videos must agree before the videos go in as cards.
 - **Sources:** [MOHAP guideline](https://mohap.gov.ae/assets/download/fe68c1de/Colorectal%20guideline.pdf.aspx), [Abu Dhabi](https://www.doh.gov.ae/en/news/ADPHC-revises-recommendations-for-early-colorectal-cancer-screening)
@@ -130,4 +131,4 @@ These aren't mistakes. When a video becomes a card, the lesson should mention th
 
 ## Prompt to paste in the website chat when you're ready
 
-> Read lesson-mistakes.md (repo hosxam/drsigma-social, folder lessons/plan). For parts 1 to 3, check each point against the newest UAE guideline first, then international ones. Fix a card only when a source supports it, and keep the source codes correct. Search the question bank for questions that depend on each changed card, and make the answers and explanations match. For the bowel screening age (1.1), stop and ask me before changing anything. For part 4, add one short card or line to each lesson where the point is truly missing. Use no em dashes. Then give me a short list: changed, left alone and why.
+> Read lesson-mistakes.md (repo hosxam/drsigma-social, folder lessons/plan). For parts 1 to 3, check each point against the newest UAE guideline first, then international ones. Fix a card only when a source supports it, and keep the source codes correct. Search the question bank for questions that depend on each changed card, and make the answers and explanations match. UAE guidelines always win over any other guideline, even a newer one. So bowel screening starts at 40 (1.1): change it in both lessons and in every question, and look for any other card where a newer foreign rule was chosen over a UAE one. For part 4, add one short card or line to each lesson where the point is truly missing. Use no em dashes. Then give me a short list: changed, left alone and why.
