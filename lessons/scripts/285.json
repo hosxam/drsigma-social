@@ -1,0 +1,17 @@
+{
+ "no": 285,
+ "lesson": 178,
+ "name": "quietfilter",
+ "title": "The spots on his legs are fading. Why keep testing his urine for a year?",
+ "text": "The purple spots on his legs are fading. So why must he pee in a cup for a whole year?\nHe's six. He had a cold, then these came up. His shins, his ankles. It looks like he fell down the stairs.\nBut he didn't fall. His platelets are normal, so his blood can clot. Spots with a fever, or a child who looks ill? That's an emergency.\nClumps of an antibody called I.G.A. got stuck in the walls of his smallest vessels. The walls swelled, and they leaked. In his skin, that's a spot. In his ankle, it aches. In his gut, it cramps.\nAnd one more place is full of tiny vessels. The filter in his kidney.\nThe skin heals. But the filter can start leaking weeks later. It doesn't hurt. Only the cup knows.\nSo check his urine and his blood pressure, for twelve months. Most children do very well.\nIt's called I.G.A. vasculitis. The spots are only the part you can see. The cup shows you the rest.",
+ "story": "Hook: a small hand sets a urine cup on a counter, clink, and behind it purple spots on two shins fade like lights going out. Boy of six in shorts, seen from the knees down, cheerful, swinging his feet. Raised spots symmetrical on shins, ankles. Card IT'S A FALL crossed out; a tube shows plenty of platelets, NORMAL. Travel into a small skin vessel: Y-shaped antibodies clump on the wall, it swells, red cells slip out and make a spot. Quick matching cuts: ankle joint, gut. Then the kidney filter, a ball of tiny loops, still clean. Split screen: skin heals on the left, on the right a few red cells begin to slip through the filter weeks later. Calendar runs 12 months with a cup and a pressure cuff at each stop. Mostly green ticks. End: last cup is set down, clink.",
+ "facts": [
+  "Aged 4 to 10, palpable purpura on legs and buttocks, normal platelets, joints, gut, kidney -> sum.177-s2-05, cards.ren-pres-02, cards.ren-def-07",
+  "Often follows an upper respiratory infection -> cards.ren-pres-05",
+  "IgA deposits in small vessel walls -> cards.ren-patho-06",
+  "Kidney disease can start late and silent, after the rash goes; urine and BP at first assessment and for 12 months -> cards.ren-comp-02, cards.ren-dx-12",
+  "Outlook excellent in most -> cards.ren-comp-09"
+ ],
+ "note": "Months made exact: 12 months, as in the lesson. Review: added the meningococcal exception: a non-blanching rash with fever or an ill child is an emergency (NICE NG240).",
+ "reviewed": true
+}

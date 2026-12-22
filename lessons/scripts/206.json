@@ -1,0 +1,20 @@
+{
+ "no": 206,
+ "lesson": 137,
+ "name": "curledhand",
+ "title": "The operation went well. Two days later, her hand is curling shut. Why?",
+ "text": "They took out her thyroid, and it went well. Two days later her lips are tingling, and her hand is curling shut. What happened?\nLook behind the place where the thyroid was. Four tiny glands, about the size of rice. They keep the calcium in her blood where it should be. Some were bruised, or came out with the thyroid. So the calcium drained away.\nBut why the hand? Look at a nerve. Calcium stands at its gates, and keeps them steady. Take it away, and the gates open at nothing. The nerve fires by itself. First she feels it, round the mouth, in the fingertips. Then the muscles cramp.\nIs it just anxiety? Tap her cheek, in front of the ear. It twitches.\nThe heart needs that calcium too. So get a heart tracing, and measure the calcium. Tablets are too slow for this. She needs calcium gluconate, slowly, into a vein, with her heart on the monitor.\nNow watch the hand. One finger opens. Then the next.",
+ "story": "Hook: a woman's hand on a white sheet, wrist bends and the fingers draw together, straight at the knuckles, thumb across the palm (true carpopedal spasm), within 0.4 seconds. She wears a hijab. Travel behind the thyroid bed: four rice-grain glands, two on each side of the windpipe; three go dim. Score: CALCIUM level in a glass column, draining slowly over a clock DAY 1, DAY 2. Then the nerve: calcium beads stand like guards at the gates; they leave, gates flutter, sparks run. Lights go on in order: lips, fingertips, hand. Card crossed out: IT'S ANXIETY. Finger taps the cheek in front of the ear, mouth corner twitches on the SAME side. Heart line with a long gap. Calcium gluconate drips in slowly, monitor beside it, column rises, guards return, fingers open one by one. End: hand rests open, then first finger bends, loop.",
+ "facts": [
+  "Damage to or removal of several parathyroids drops calcium -> cards.sth2-patho-02",
+  "Usually 24 to 48 hours after surgery -> cards.sth2-patho-05",
+  "Glands the size of rice grains -> cards.sth2-definition-01; four glands -> basic physiology or anatomy, any textbook",
+  "Low calcium makes nerves over-excitable; tingling, then spasm -> cards.sth2-c21-pat01, cards.sth2-presentation-02",
+  "Chvostek sign -> cards.sth2-presentation-02",
+  "Long QT risk -> cards.sth2-c21-pre01",
+  "Confirm with ionised calcium -> cards.sth2-diagnosis-02",
+  "IV calcium gluconate with ECG monitoring, oral is not the rescue -> cards.sth2-management-04, cards.sth2-management-15"
+ ],
+ "note": "Review: 'slowly' added (lesson: over 10 minutes, on ECG).",
+ "reviewed": true
+}

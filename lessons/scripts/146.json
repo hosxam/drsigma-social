@@ -1,0 +1,18 @@
+{
+ "no": 146,
+ "lesson": 108,
+ "name": "wrongcalm",
+ "title": "One injection would make him quiet. Why could it be the wrong one?",
+ "text": "He's shaking, he's sweating, and he's shouting. One injection would make him quiet. Why could it be the wrong one?\nHis last drink was twelve hours ago. For years, alcohol leaned on the calm switch in his brain. Now nobody is on that switch. And the cells fire, faster and faster.\nSomebody reaches for haloperidol. Look, his face relaxes. The room goes quiet.\nBut go back inside. It pressed a different switch. The storm is still there. And the wall that holds back a seizure just got lower.\nIt's like cutting the wire of a smoke alarm. The noise stops. The kitchen is still burning.\nSo in hospital, he gets the drug that fits the empty switch. A benzodiazepine. It presses where the alcohol used to press. The shaking settles. And the risk of a seizure comes down too.\nThen thiamine, that's vitamin B one. Before the sugar drip.\nIf he keeps seeing things, haloperidol can join in later. Never on its own.\nQuiet is easy. Quiet and safe, that's the job.",
+ "story": "Hook: a trembling hand rattles a bed rail, two syringes slide into view, one grey, one green; a hand grabs the grey one. Clock: 12 HOURS SINCE THE LAST DRINK. Travel into the brain, into one nerve membrane with two different switches: CALM (empty) and another one further along. Score: STORM gauge, always visible, plus a thin seizure wall next to it. Grey beads press the other switch: outside, the face goes smooth; inside, the storm gauge does not move and the wall drops a few bricks. Smoke alarm: wire cut, silence, fire still glowing behind the door. A brief, dignified fit: bed shaking under a blanket, no face. Card crossed out: SEDATE HIM WITH ANYTHING. Rewind. Green beads press CALM: gauge falls in steps, wall rebuilt. Thiamine vial, then sugar drip, order 1, 2. End: the hand rests still on the rail, then a first tremor, loop.",
+ "facts": [
+  "Tremor 6 to 24 h, seizures 8 to 48 h -> ##108 header, cards.alw-definition-07",
+  "Alcohol leaned on GABA-A; removal gives hyperexcitability -> cards.alw-management-05, cards.alw-patho-08",
+  "Haloperidol does not stop fits or delirium -> cards.alw-management-26",
+  "Antipsychotics lower the seizure threshold, never monotherapy -> cards.withdr-s4-add01, sum.107-s2-06",
+  "Benzodiazepines first line, cut signs and seizures -> cards.alw-management-02",
+  "Thiamine before glucose -> cards.alw-management-23"
+ ],
+ "note": "The finished video 'alcohol' explains withdrawal itself; this one is only about the wrong sedative. Review: 'in hospital' added so nobody gives a sedative at home; 'before any sugar' became 'before the sugar drip' so emergency glucose for a low sugar is not delayed; hallucination line made clear on first hearing.",
+ "reviewed": true
+}

@@ -1,0 +1,15 @@
+{
+ "no": 55,
+ "lesson": 28,
+ "name": "quietpatch",
+ "title": "He feels great. So why does his doctor want to look inside his colon?",
+ "text": "His last bad day was years ago. He feels great. So why does his doctor want to look inside again?\nHe has ulcerative colitis. It started when he was twenty. Now he's thirty two.\nHis colon keeps replacing its lining. Old cells fall off, and new ones are copied.\nBut his lining spent years on fire. Damage, repair. Damage, repair. Each repair is a rush of copying. And in a rush, mistakes slip in.\nNow, here's one small patch. It's nearly flat. It doesn't bleed. It doesn't hurt. But the cells look wrong. That's dysplasia. It can become cancer.\nHe can't feel it. So feeling fine isn't a reason to skip the scope.\nEight years after the first symptoms, the regular checks begin. Bile duct disease as well? Then every year, from the start. If it only ever touched the rectum, he can usually skip them.\nCaught early, the patch can often come out through the scope.\nHis colon has been quiet for years. Quiet isn't the same as clean.",
+ "story": "Hook: a healthy man of thirty two jogs past, a calendar page snaps over his belly like a window and shows a long tunnel glowing faintly (0.4 s). Travel into the colon: the lining as a wall of identical tiles, a copier arm replacing one at a time, neat. Rewind to age twenty: the wall glows red, tiles fall, the arm copies faster and faster, one tile comes out crooked. Score: YEARS counter 0 to 12, with a mark at 8. The red fades, he feels fine, but the crooked tile copies itself into a small flat patch, dull violet. Card crossed out: NO SYMPTOMS, NO SCOPE. At YEAR 8 a scope light switches on; blue dye washes over the wall, the patch outline appears, it is lifted off cleanly. Bile duct icon: EVERY YEAR. End: he jogs, the calendar page snaps over him again.",
+ "facts": [
+  "Risk builds silently, with extent and duration -> cards.ibd-complications-05, cards.ibd-s5-aud01",
+  "Surveillance from 8 years after symptoms; PSC yearly from diagnosis; proctitis alone none -> cards.ibd-complications-07",
+  "Chronic inflammation leads to dysplasia; resect visible dysplasia through the scope when feasible -> https://pmc.ncbi.nlm.nih.gov/articles/PMC8628786"
+ ],
+ "note": "",
+ "reviewed": true
+}

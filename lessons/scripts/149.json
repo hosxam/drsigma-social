@@ -1,0 +1,19 @@
+{
+ "no": 149,
+ "lesson": 111,
+ "name": "rentpaid",
+ "title": "His blood pressure is normal. So why is he in shock?",
+ "text": "A hundred and eighteen. A lovely blood pressure. So how is he in shock?\nHis ulcer has been bleeding since last night. On the inside, where nobody can see.\nHis body behaves like a family that just lost its income. The rent has to be paid. So everything else gets cut.\nFirst, the skin. The vessels tighten, and his hands turn grey and cold. Then the kidneys. Almost no urine. And the heart works double shifts, to keep that one number up.\nThe monitor only sees the rent. It doesn't see the empty fridge.\nBut his cells do. Without enough oxygen, they burn fuel the emergency way, and it leaves lactate behind. Above two, something in there is starving.\nThat is shock. Not a low number. Tissue that isn't getting its oxygen.\nSo check four things. Is he confused? Is he cold? Is he passing urine? What's the lactate?\nAnd in early sepsis, the hands can stay warm.\nThe rent was paid. Now go and look in the fridge.",
+ "story": "Hook: monitor slams on with a proud green 118, and in the same beat his grey hand drops across it (0.4 s). Man in his sixties, awake but vague. Travel into an artery: fewer red cells drifting than there should be; far off, a quiet leak at a stomach ulcer, clean, shown as cells slipping out. Body as a cut-away house: top window labelled RENT stays lit, then rooms go dark one by one: SKIN, KIDNEYS. Vessel rings tighten at each door. Heart pumps faster in the cellar. Score: 118 fixed at the top, LACTATE counter climbing past 2 at the bottom. Cells dim and drop small orange lactate grains. Card crossed out: 118 IS FINE. Four chips tick in: BRAIN, SKIN, URINE, LACTATE. Inset: a warm pink hand with the word SEPSIS? still flagged. End: fridge door opens on empty shelves, its light becomes the green 118, loop.",
+ "facts": [
+  "Shock is oxygen delivery short of what cells need, not a number -> 111 cards.shk-definition-02",
+  "Bleeding ulcer is an empty-tank shock -> 111 sum.110-s2-09",
+  "Vessels tighten, skin grey and cold -> 111 cards.shk-patho-04b, shk-patho-06",
+  "Low urine shows poorly perfused kidneys -> 111 cards.shk-diagnosis-16",
+  "Lactate above 2 from anaerobic metabolism -> 111 cards.shk-patho-02",
+  "Confusion can come before low pressure; do not wait -> 111 cards.shk-presentation-02, sum.110-s2-01",
+  "Early septic shock can have warm skin -> 111 cards.shk-patho-06b"
+ ],
+ "note": "Added that early septic shock can have warm skin, because 'look at the skin' alone would miss it.",
+ "reviewed": true
+}

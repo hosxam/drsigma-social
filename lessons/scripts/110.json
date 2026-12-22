@@ -1,0 +1,16 @@
+{
+ "no": 110,
+ "lesson": 79,
+ "name": "lastone",
+ "title": "One germ. So why four different drugs?",
+ "text": "It's one germ. So why is he swallowing four different drugs?\nLet's try it with one. This is a hole in his lung, and it's packed with T.B. In goes a single strong drug. They fall, row after row. His cough fades. Everyone is pleased.\nBut look in the corner. One of them is still standing.\nWhen germs copy themselves, they make small mistakes. And one mistake just happens to block this drug.\nNow it has the whole room to itself. One becomes two. Two become four. Now it's an army, and this drug can't touch it.\nSo rewind. This time, send in four. The one that dodges the first is caught by the second. To get past them all, a single germ would need every lucky mistake at once. That's incredibly unlikely.\nSo it's four drugs for two months. Then usually two, for four months more. And he doesn't stop when he feels well.\nOne germ? No. It's a crowd. Plan for the odd one out.",
+ "story": "Hook: four different tablets drop one after another onto a table, and one tiny rod shaped germ rolls out to face them (0.4 s). Travel into a cavity at the top of the lung, a round room whose floor is packed with waxy TB rods. ONE DRUG: blue rain falls, rows collapse, the cough icon fades. Camera creeps to a corner: one rod with a slightly different coat stands dry. It copies, 1, 2, 4, until the room is full of the odd coat; blue rain bounces off. Score: GERMS counter, falling then climbing back. Card crossed out: ONE STRONG DRUG IS ENOUGH. Film rewinds. FOUR DRUGS in four colours: the odd rod dodges blue and is caught by the next colour; the counter reaches the floor. Calendar: 4 DRUGS, 2 MONTHS, then 2 DRUGS, 4 MONTHS. End: four tablets fall again, loop.",
+ "facts": [
+  "2 months of four drugs, then 4 months of two -> 79 cards.tb-management-02a",
+  "Not always six months -> 79 cards.tb-management-04 (hence 'usually')",
+  "Poor adherence and single-drug therapy select resistant TB -> 79 sum.78-s2-25, cards.tb-management-15b",
+  "Random mutations exist before treatment, drug pressure selects them, combinations make full resistance very unlikely -> https://pmc.ncbi.nlm.nih.gov/articles/PMC9579286"
+ ],
+ "note": "Rule softened: four drugs help prevent resistance when the course is finished, they do not make it impossible.",
+ "reviewed": true
+}

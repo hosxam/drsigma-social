@@ -1,0 +1,15 @@
+{
+ "no": 326,
+ "lesson": 215,
+ "name": "repairclock",
+ "title": "He smoked for thirty years and quit ten minutes ago. Is it too late?",
+ "text": "He smoked for thirty years. He put out the last one ten minutes ago. Is it too late?\nWatch his heart. Nicotine whips it along, all day. Give it ten more minutes. There. It's slowing down.\nBy tonight, his blood changes. Smoke fills it with carbon monoxide, and that steals the seats meant for oxygen. In twelve hours, the seats are free again.\nIn the next few weeks, his blood flows better, and his lungs open up. Over the months, the cough fades. The stairs get shorter.\nOne year. His risk of heart disease is about half a smoker's. Ten years. So is his risk of lung cancer.\nAnd the damage? Some of it stays. But at fifty, stopping still wins him about six years.\nAnd don't leave him alone with it. Willpower is the hard way. Give him support, and a medicine. Varenicline, or a patch with a fast nicotine on top.\nThirty years of smoke. And the repairs began in twenty minutes.",
+ "story": "Hook: a cigarette is pressed out in an ashtray, the last curl of smoke turns into a clock hand that starts to run. Man of fifty. The one place is his chest: heart beside a lung with one airway cut open. Clock is the score, always visible, with a REPAIR bar under it. 20 MINUTES: heart beat line slows. 12 HOURS: red cells with grey CO beads in the oxygen seats, beads float off, blue-white oxygen sits down. WEEKS: vessels widen. MONTHS: mucus clears, the cough bubbles shrink, stairs behind him get lower. 1 YEAR: heart risk bar drops by half. 10 YEARS: lung cancer bar drops to about half. Some grey scars stay. Card crossed out: THE DAMAGE IS DONE. A hand on his shoulder, then a tablet box and a patch with gum. End: clock rewinds to the ashtray, smoke curls, loop.",
+ "facts": [
+  "20 minutes heart rate falls, 12 hours carbon monoxide normal, 2 to 12 weeks circulation and lung function, 1 to 9 months cough, 1 year heart disease risk about half a smoker's, 10 years lung cancer about half, at 50 about 6 years gained -> https://www.who.int/news-room/q-a-detail/health-benefits-of-smoking-cessation",
+  "Quitting reduces or reverses harm even in established disease -> cards.lif-c21-m2",
+  "Support plus medicine, varenicline best single drug, patch plus fast form -> cards.lif-management-03"
+ ],
+ "note": "Varenicline is not for pregnancy or under 18 (lesson); this script is about an adult man.",
+ "reviewed": true
+}

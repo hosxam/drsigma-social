@@ -1,0 +1,20 @@
+{
+ "no": 179,
+ "lesson": 125,
+ "name": "snappedrope",
+ "title": "She planted her foot and turned. What went pop?",
+ "text": "She planted her foot, she turned, and everyone heard a pop. What was it?\nGo into the middle of her knee. Two short ropes cross in there. The front one stops the shin from sliding forward.\nNow watch it again, slowly. Her shoe grips the floor. And her whole body turns on top of it. The rope twists. It stretches. It snaps.\nThat rope has blood vessels in it. So the knee fills with blood. And within hours, it's huge.\nA torn cushion, the meniscus, usually swells later, over a day or two.\nHer coach says, walk it off. And next week, maybe she can. Then she turns, and the knee gives way. And that can damage the cushion too.\nSo test the rope. Bend the knee a little. Hold the thigh, and pull the shin forward. A healthy one stops you, hard. Hers feels soft.\nThat's a torn A.C.L. She needs proper rehab. And some knees need a new rope.\nOne foot, one turn, one pop. Now you know what snapped.",
+ "story": "Hook: indoor court, a shoe plants with a squeak, the body turns over it, and a white shock ring bursts from the knee with POP (0.4 s). Handball player in a sports hijab; right knee throughout. Travel into the joint, front view then side: thigh bone above, shin below, two short ropes crossing in the notch, the front one running from the outer part of the thigh bone down to the front of the shin. Replay in slow motion: rope twists, frays, snaps, shin slides forward one step. Clean dark red fills the joint space. Score: SWELLING ring with a clock in hours; a second small knee marked MENISCUS fills over 24 to 48 H. Card crossed out: WALK IT OFF. Later turn: shin slips, cushion nicked. Lachman test: hand on thigh, hand on shin, hard stop beside soft stop. Rehab band, new rope. End: shoe plants again, loop.",
+ "facts": [
+  "Pivot on a straight leg, pop, knee gives out -> 125 cards.so3-path-02, so3-c21-16",
+  "ACL stops the shin sliding forward, runs from lateral femoral condyle to front of tibia -> 125 cards.so3-defi-02",
+  "Swells within hours (within 24) -> 125 sum.so3-summary-01, cards.so3-c21-16",
+  "Swelling is bleeding from the torn ligament -> basic anatomy",
+  "Meniscus swells over 24 to 48 hours -> 125 cards.so3-c21-17",
+  "Untreated instability brings more meniscal injury -> 125 cards.so3-comp-04",
+  "Lachman: soft end point -> 125 cards.so3-diag-14",
+  "Reconstruction when surgery is indicated -> 125 sum.124-s2-02"
+ ],
+ "note": "Rule kept, but a pop with fast swelling is a strong pointer, not proof, so the script adds the bedside test. Patient changed to a woman for variety.",
+ "reviewed": true
+}

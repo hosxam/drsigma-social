@@ -1,0 +1,19 @@
+{
+ "no": 70,
+ "lesson": 44,
+ "name": "horsetail",
+ "title": "He came about his back. The key question is about the toilet.",
+ "text": "He came about his back. But the question that matters is about the toilet.\nYour spinal cord is shorter than your spine. Below it, the nerves hang down in a loose bundle, like a horse's tail. Some run to the legs. Others, to the bladder, the bowel, and the skin you'd sit on in a saddle.\nNow, a disc slips. To one side, it can pinch one nerve. Pain, down one leg. That's sciatica.\nBut this one burst straight back, into the whole tail.\nSo the bladder goes quiet. It won't start. He wipes, and the paper feels numb. Then both legs get weak. It's called cauda equina syndrome.\nPainkillers won't free those nerves. Wait too long, and he could lose his bladder control, or the use of his legs.\nSo he needs hospital now, for an emergency M.R.I. A bladder scan that looks fine doesn't clear him. And if the nerves are crushed, surgeons take the pressure off.\nHe may be shy. He'll say it's just his back. So you ask.",
+ "story": "Hook: a man lowers himself into a chair, hand on his low back, and a toilet door behind him lights up like a warning lamp (0.4 s). Travel down the spine from the side: cord ends high in the low back, below it a loose tail of pale threads. Threads glow by job: legs blue, bladder gold, saddle skin violet. Top view of one disc: it bulges to one side, one blue thread pinched, one leg flashes; labelled SCIATICA. Then a disc pushes straight back into the canal and flattens the tail. Score: three lamps, BLADDER, SADDLE, LEGS, going out in that order, the back pain lamp stays on. Clothed body outline, saddle area only a soft violet patch. Card crossed out: IT'S SCIATICA. MRI ring, clock TODAY, the disc is lifted off, threads round out. End: he sits down again, the toilet door lights up.",
+ "facts": [
+  "Roots below the cord, disc is commonest cause -> cards.spn-definition-04",
+  "One root pressed gives pain in that root's pattern -> cards.spn-definition-cl6",
+  "Trouble starting urine, saddle numbness, both legs weak -> cards.spn-presentation-cl4",
+  "Numb paper, mislabelled sciatica -> cards.spn-presentation-01",
+  "Permanent bladder loss, leg paralysis if untreated -> sum.43-s2-07, cards.spn-complications-01",
+  "MRI within 4 hours of request, emergency decompression -> sum.43-s2-06",
+  "Normal bladder scan does not exclude -> sum.spn-summary-06"
+ ],
+ "note": "Review: loss of function, not of the legs themselves. Lesson says emergency MRI within 4 hours of request, so 'today' became hospital now.",
+ "reviewed": true
+}

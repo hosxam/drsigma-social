@@ -1,0 +1,16 @@
+{
+ "no": 75,
+ "lesson": 48,
+ "name": "thirdtablet",
+ "title": "Two tablets were fine. Why did a third one hurt his kidneys?",
+ "text": "Two tablets kept his blood pressure perfect for years. Then his knee hurt, and he bought a third. Why did his kidneys suffer?\nThis is one of his filters. It runs on pressure. Blood comes in this side, and leaves on the other.\nHis first tablet is an ACE inhibitor. It opens the way out. So the pressure inside drops, a little. His second is a water tablet. It lowers the tank. Less blood comes in.\nThe kidney copes. It makes a signal that holds the way in wide open.\nAnd that signal is exactly what ibuprofen switches off.\nSo the way in tightens. The way out is open. The tank is low. And the filter goes slack.\nHe didn't tell anyone. It's only for my knee, he said.\nSo ask about the tablets nobody prescribed. With those two on board, keep anti inflammatories away. Paracetamol may be enough. Already taking all three? Stop the painkiller. Check his kidneys and potassium.\nEach tablet had a good reason. The kidney got all three.",
+ "story": "Hook: two tablets sit calmly on a palm, a third drops beside them with a click and the whole picture tilts (0.4 s). Travel into the kidney to one filter: a ball of looped vessels, a pipe IN and a pipe OUT, clean drops falling into a cup below. Score: FILTER PRESSURE gauge, always visible, plus the drops. Tablet one: the OUT pipe widens, gauge slips slightly. Tablet two: a water tank behind the scene drops, gauge slips again, still green. Small golden signals hold the IN pipe open like props. Tablet three: the props vanish one by one, the IN pipe squeezes, gauge falls to red, the ball goes slack, the drops stop. Card crossed out: IT'S ONLY FOR MY KNEE. Pharmacy bag on the table, a hand turns the box round. Third tablet removed, IN pipe opens, drops return. End: third tablet falls again.",
+ "facts": [
+  "NSAIDs block renal prostaglandins -> cards.hpe-patho-09",
+  "ACE inhibitors can cause AKI when body fluid is low, and raise potassium -> cards.hpe-cx-cl4, sum.47-s2-03",
+  "NSAID narrows the way in, ACE inhibitor opens the way out, diuretic lowers volume -> https://medsafe.govt.nz/profs/puarticles/june2013nsaids.htm and https://bpac.org.nz/2018/triple-whammy.aspx",
+  "Avoid shop-bought NSAIDs, paracetamol as an option, check creatinine and electrolytes -> bpac link"
+ ],
+ "note": "The triple hit itself is not in the lesson lines I found; taken from Medsafe and bpac (New Zealand). Review: a man already on all three was only told to have tests; stopping the painkiller added (bpac).",
+ "reviewed": true
+}

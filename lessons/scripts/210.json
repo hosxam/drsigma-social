@@ -1,0 +1,18 @@
+{
+ "no": 210,
+ "lesson": 139,
+ "name": "crumb",
+ "title": "His eye went dark for 4 minutes. Why is the doctor checking his neck?",
+ "text": "One eye went dark, for four minutes. Then it came back. So why is the doctor listening to his neck?\nHe says it was like a curtain, coming down. No pain. And now he sees perfectly.\nFollow the blood backwards. The little artery to his eye comes off a big one in his neck, the carotid.\nDown there, fat has been building up in the wall for years. This morning, a crumb broke off.\nIt rode the blood upwards. It took the turn to the eye, and it got stuck. No blood, no picture. Then it broke up, and the light came back.\nBut most of that blood doesn't go to the eye. It goes to the brain. And so could the next crumb.\nSo he doesn't need new glasses. His eye can look completely normal. This was a warning stroke, a T.I.A.\nHe needs a specialist within a day. Scan the neck. Check the heart.\nThe curtain went back up. Don't wait for it to fall again.",
+ "story": "Hook: we look out through his right eye at a breakfast table; a black curtain drops over half the picture and the cup vanishes (0.4 s), clock runs 4 MIN, curtain lifts. A hand lays a stethoscope on the right side of his neck. Travel: back from the eye, down the ophthalmic artery, into the right internal carotid, down to the fork. Yellow plaque bulges in the wall at the fork; one crumb snaps off, rides up, turns into the eye branch and jams; retina behind it goes dark, then the crumb breaks up and colour returns. Score: small BLOOD TO THE EYE gauge, full, zero, full. Show the wide main road going on to the brain, a second crumb trembling on the plaque. Card crossed out: SEE AN OPTICIAN. Clock: WITHIN 24 H. Same side all through. End: the table again, curtain edge twitches, loop.",
+ "facts": [
+  "Painless curtain over one eye, minutes, full recovery is a retinal TIA -> 139 sum.138-s2-17",
+  "Ophthalmic artery is a carotid branch, often an embolus from the carotid -> lessons/full.txt cards.isc-presentation-17",
+  "Plaque builds at the carotid fork; most TIAs are emboli from neck arteries -> full.txt sum.39-s2-29",
+  "A normal eye exam does not clear it -> 139 cards.svb-pre-13",
+  "It can come back as a stroke -> 139 cards.svb-com-01, sum.138-s2-19",
+  "Specialist within 24 hours; carotid ultrasound, heart tests -> 139 sum.138-s2-18, cards.svb-dia-14"
+ ],
+ "note": "The crumb from the neck artery is one common cause, not the only one, so the script keeps 'check the heart'. Embolus mechanism comes from the stroke lesson, not lesson 139. Review: punctuation in story only.",
+ "reviewed": true
+}

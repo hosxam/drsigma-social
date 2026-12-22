@@ -1,0 +1,18 @@
+{
+ "no": 233,
+ "lesson": 151,
+ "name": "fasthair",
+ "title": "Two women, the same chin hair. Why is the doctor worried about only one?",
+ "text": "Two women, the same hair on the chin. One took ten years. The other took three months. Why does the second one worry the doctor?\nGo down into the skin. The root of a hair listens to a group of hormones called androgens. Women make them too, just a little. Turn them up, and pale fluff grows thick and dark.\nIn the first woman, it crept up, year after year. Her periods are irregular too. That's usually polycystic ovary syndrome. Common, and slow.\nIn the second, something slammed the dial. And that can be a tumour, in the ovary, or in the adrenal gland, above the kidney. It makes hormone, and it ignores the stop signal.\nHer voice is getting deeper. The hair on her head is thinning.\nSo she doesn't get the same label, and a pill. Measure her hormones. Then scan the ovaries and the adrenals.\nHow much hair she has won't tell you. How fast it came will.\nAsk her one question. When did it start?",
+ "story": "Hook: split screen, two women in hijab from nose to chin, a hand mirror snaps up in front of each; calendar pages fly on both sides, ten years left, three months right, and the same few dark chin hairs appear. Travel into one place: a hair root in cut-away skin, androgen beads docking, pale fluff becoming a thick dark shaft. Score: a round HORMONE dial, always visible. Left it creeps while an ovary with many small follicles glows. Right it is slammed to the top by a small round tumour, shown once in the ovary, once in the adrenal cap on top of the kidney; stop signals from the brain bounce off it. Card crossed out: IT'S PCOS. Blood tube, then a scan beam over both ovaries and both adrenals, ending on a lit spot. End: the calendar flips back to its first page, the mirror snaps up again.",
+ "facts": [
+  "Hirsutism is androgen-driven, PCOS commonest cause -> cards.inf-c21-03, cards.inf-c21-11",
+  "PCOS builds slowly with infrequent periods -> cards.inf-presentation-02",
+  "Hair in three months needs work-up for androgen-secreting tumour -> cards.inf-presentation-04, sum.150-s2-05",
+  "Tumour can be ovarian or adrenal; imaging -> cards.inf-c21-25, cards.inf-diagnosis-19",
+  "Deep voice and balding = virilisation, tumour must be ruled out -> cards.inf-presentation-07",
+  "Tumour secretes without normal feedback; women make small amounts of androgen -> basic physiology or anatomy, any textbook"
+ ],
+ "note": "",
+ "reviewed": true
+}

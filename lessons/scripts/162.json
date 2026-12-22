@@ -1,0 +1,18 @@
+{
+ "no": 162,
+ "lesson": 118,
+ "name": "beltmark",
+ "title": "The seat belt saved her. So why is the doctor worried about its bruise?",
+ "text": "The seat belt saved her life. So why is the doctor staring at the bruise it left?\nShe walked away from the crash. There's one dark line across her lower belly. She'd like to go home.\nGo back to that second. The car stops. She keeps going. The belt holds, but it sat too high, on the soft part, above the hip bones. Belt in front. Spine behind. And in between, a loop of bowel.\nSqueeze a closed tube, and the pressure jumps. The wall can split. Just a tiny hole.\nAt first, it hardly hurts. But it leaks. And hour by hour, the pain climbs.\nSo this isn't just a bruise. About one in eight people with this mark have an injured bowel.\nGet a C.T. It looks clear? Keep her anyway. The first scan misses about one in five of these injuries. Examine that belly again, and again. Getting worse? She needs surgery, whatever the scan said.\nThe belt did its job. Then it left a message. Read it.",
+ "story": "Hook: a seat belt snaps tight at 0.2 s and a dark line develops across the lower belly like a photo (small strip of skin between clothes, bruise only, no wound). Woman in hijab, sitting on a trolley. Place: side section of the belly in slow motion: belt in front, spine behind, a soft loop of bowel in between. Belt rides up from the hip bones onto the soft part; loop is pinched, both ends closed, pressure ring glows, a pinhole opens; a few pale drops leak out. Score: PAIN bar with a clock, almost flat at first, then climbing hour by hour. Cream card crossed out: IT'S JUST A BRUISE. Eight figures with the mark, one lights up. CT ring: looks clear; five bowel icons, one slips past unseen. A hand presses the belly, theatre light comes on. End: belt clicks, correctly low across the hips, snaps tight, loop.",
+ "facts": [
+  "Positive seat belt sign carries a 12% chance of bowel injury -> cards.st2-presentation-08b, cards.st2-definition-09",
+  "About 20% of bowel injuries missed on the first CT; do not discharge after one normal-looking scan -> cards.st2-diagnosis-20, sum.117-s2-15",
+  "Small bowel perforation hurts little at first, then steadily worsens -> cards.st2-presentation-12a",
+  "Admit, serial examinations; deterioration or peritoneal signs override the CT and mean surgery -> cards.st2-s5-aud01",
+  "Bowel compressed between belt and spine with a rapid pressure rise -> https://doi.org/10.18528/ijgii230017",
+  "Belt should load the pelvis; above the hip bones the force goes to the abdominal organs -> https://www.ncbi.nlm.nih.gov/books/NBK470262/"
+ ],
+ "note": "12 percent spoken as 'about one in eight'.",
+ "reviewed": true
+}

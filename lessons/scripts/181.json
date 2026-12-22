@@ -1,0 +1,17 @@
+{
+ "no": 181,
+ "lesson": 126,
+ "name": "steaksoup",
+ "title": "First he gave up steak. Then bread. Now it's only soup.",
+ "text": "In spring, he gave up steak. By summer, bread. Now it's only soup. And nobody has asked him why.\nHe thinks it's his age. So he chews longer.\nCome down his food pipe. It's a soft tunnel, and it stretches. A piece of steak arrives, the walls open, and it slides through.\nBut here, something is growing in the wall. And this part has stopped stretching. The biggest pieces stick first. Then the hole gets smaller, and bread sticks. Then only liquid gets past.\nThat order is the clue. Solids first, liquids later, means the tunnel is closing. If both were hard from the first day, you'd think of the muscle instead.\nLook at his belt. Two new holes.\nHe isn't eating too fast. Don't try tablets first. Think cancer, until a camera says it isn't. And book it now. The camera sees it, and takes a tiny piece. A barium X-ray can't do that.\nSo ask what he's stopped eating. The answer is a list. Steak. Bread. Soup.",
+ "story": "Hook: a fork with steak is lifted, stops, and drops back on the plate with a clang (0.4 s); the plate is swapped for bread, then a bowl. Seasons change in the window. Travel down the food pipe, a soft pink ribbed tunnel with the windpipe in front of it. A steak lump comes, walls stretch, it passes. Lower down a firm pale growth in the wall does not stretch. Score: the round HOLE seen from above, shrinking in steps, with a food icon that no longer fits: steak, bread, then only a stream of soup. Belt with two fresh holes. Side sketch: wide tunnel, lazy muscle, solid and liquid both stuck. Cards crossed out: HE'S EATING TOO FAST, TRY TABLETS FIRST. Camera light comes down, small forceps take a crumb, clean. End: steak, bread, soup on the menu, the fork rises again.",
+ "facts": [
+  "Solids, then semisolids, then liquids means a growing tumour -> cards.sgo-presentation-02",
+  "Both from the start suggests a motility disorder -> cards.sgo-s2-aud01",
+  "Weight loss almost universal -> cards.sgo-presentation-04",
+  "No tablets first -> cards.sgo-presentation-06",
+  "Endoscopy with biopsy first, barium cannot give tissue -> cards.sgo-definition-05"
+ ],
+ "note": "Review: Added urgency for the camera test (lesson: urgent endoscopy with biopsy).",
+ "reviewed": true
+}

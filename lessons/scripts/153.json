@@ -1,0 +1,16 @@
+{
+ "no": 153,
+ "lesson": 115,
+ "name": "pinkgush",
+ "title": "Her stitches look perfect. So why is the dressing pink and wet?",
+ "text": "Her stitches look perfect. So why is the dressing suddenly soaked, and pink?\nIt's five days since the surgery on her belly. This morning, she coughed. And then came the gush.\nLook at the wound from the side. On top, there's skin. It closes neatly, and it's the only part you can see. Below it lies a tough white sheet, called the fascia. That's the layer that actually holds her together.\nAnd down there, the edges have come apart. The skin is just a rug, lying over a hole in the floor.\nSo the thin, pink fluid from inside finds its way out.\nA fresh dressing only hides it. One more hard cough, and the wound could burst open.\nSo keep her in bed. Cover it with something sterile and moist. And call the surgeon, now. If that deep layer has opened, she goes back to theatre, and they close it properly.\nNeat stitches tell you about the skin. The pink fluid is telling you about the rest.",
+ "story": "Hook: a clean white dressing on a covered abdomen; a cough shakes the bed and a pale pink stain floods across it (0.4 s). Older woman in a hijab, gown and blanket, only a small window of skin around the dressing. Side section of the belly wall, clean layers: skin with neat stitches, fat, white fascia, then the space with bowel loops. Fascia stitches pull through with each cough and the gap widens in three steps while the skin above stays shut. Match cut: a rug lying over a hole in floorboards. Thin pink fluid climbs through the gap. Score: a HOLDING bar for the fascia, dropping with each cough. Card crossed out: CHANGE THE DRESSING. Sterile moist cover goes on, phone, surgeon's shoes running, theatre lights, fascia sewn edge to edge, bar full. End: fresh white dressing, a cough begins, loop.",
+ "facts": [
+  "Dehiscence: sudden blood-tinged watery gush, separating edges, for example day 4 -> 115 sum.114-s2-29, cards.swd-presentation-04",
+  "Fascia opened or bowel showing: urgent return to theatre -> 115 sum.114-s2-30",
+  "Typically 5 to 8 days after surgery; deep fascial opening is a surgical emergency; sterile saline dressing for evisceration -> https://www.ncbi.nlm.nih.gov/books/NBK551712/",
+  "Watery discharge calls for checking the fascia; wound can burst open with coughing -> https://www.vumc.org/global-surgical-atlas/sites/default/files/public_files/PDF/Closure%20of%20laparotomy%20dehiscence.pdf"
+ ],
+ "note": "Lesson file mismatch: lesson 114 has nothing on wound dehiscence. The facts are in lesson 115 (sum.114-s2-29 to 31), so the video card belongs there. Review: 'lesson' changed from 114 to 115, where the wound dehiscence facts are.",
+ "reviewed": true
+}

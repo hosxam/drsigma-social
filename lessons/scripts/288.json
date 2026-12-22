@@ -1,0 +1,21 @@
+{
+ "no": 288,
+ "lesson": 181,
+ "name": "saltboy",
+ "title": "He looked like a perfect newborn. Ten days later he went limp. What was missed?",
+ "text": "A perfect baby boy went home. Ten days later he's limp, he's vomiting, and he's cold. What did everyone miss?\nGo to the small gland above his kidney, the adrenal. It's a factory. From one raw material, it makes cortisol, for stress. And aldosterone, to hold on to salt.\nBut one worker is missing. One enzyme. So both run out.\nNow look at the kidney. Nobody is telling it to keep the salt. So the salt pours out, and the water goes with it. His potassium climbs. His pressure falls.\nAnd the raw material piles up, and spills into the male hormone line. In a baby girl, you may see that at birth. In a boy, nothing looks wrong.\nA stomach bug? Check his blood. Low sodium, high potassium. Think of the gland.\nDon't wait for the hormone result. Saline, and hydrocortisone, now. And check his sugar.\nOne drop of blood from his heel, soon after birth, can find this in time.\nPerfect on the outside. Test him anyway.",
+ "story": "Hook: a wrapped newborn on a scale, a gold tag PERFECT swings; calendar flips to DAY 10, the little hand that held a finger lets go. Travel into one place: the adrenal cap on top of the kidney, drawn as a small factory with one raw material belt and three lines: CORTISOL, SALT HORMONE, MALE HORMONES. One worker's stool is empty; the first two lines stop, raw material piles up and spills onto the third, which speeds up. The kidney gate stands open: salt crystals pour out, water follows. Score: two bars, SODIUM sinking, POTASSIUM climbing, always visible. Two blankets: a flag over hers, nothing over his; no anatomy shown. Card crossed out: IT'S A STOMACH BUG. Saline and hydrocortisone run in together, before the test tube comes back; bars cross back. Heel drop on a paper card. End: the tag PERFECT swings again, loop.",
+ "facts": [
+  "Boy looks normal at birth, missed until he collapses unless screened -> cards.gro-pres-04",
+  "21-hydroxylase deficiency: too little cortisol and aldosterone -> cards.gro-defi-09, cards.gro-defi-10",
+  "Precursor piles up, androgens rise -> ##181 header, cards.gro-path-03",
+  "Low aldosterone: low sodium, high potassium, low pressure -> cards.gro-path-07, cards.gro-pres-05",
+  "Crisis with vomiting, shock -> cards.gro-comp-02",
+  "Appears within days or weeks of birth -> https://www.nichd.nih.gov/health/topics/cah/conditioninfo/symptoms",
+  "Girls may be visibly virilised at birth -> cards.gro-pres-02",
+  "Fluids and hydrocortisone first, test never delays steroid -> cards.gro-diag-12",
+  "Newborn screening with 17-OHP -> cards.gro-diag-02"
+ ],
+ "note": "Review: low sugar is part of the adrenal crisis (cards.gro-pres-05), so the sugar check was added.",
+ "reviewed": true
+}

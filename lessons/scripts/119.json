@@ -1,0 +1,17 @@
+{
+ "no": 119,
+ "lesson": 85,
+ "name": "carpetfire",
+ "title": "His Leg Barely Looks Red. So Why Is He Screaming?",
+ "text": "It's a small red patch on his leg. You'd hardly notice it. So why is he screaming?\nPeel back the layers. Skin. Fat. And under that, a thin sheet, wrapped around the muscle.\nThat sheet is where the fire is. Bacteria got in, and they're racing along it, like flames under a carpet. From the top, it looks fine.\nBut underneath, the little vessels are clotting. No blood gets through. So the tissue starts to die. And the nerves are in the middle of it.\nThat's why the pain doesn't match the skin. The skin is just the last to know.\nSomeone says, it's a skin infection. Give antibiotics, look again in the morning. By morning, there may be blisters. Gas under the skin. Black patches.\nCall the surgeon now. Not after the scan. Fluids, and strong antibiotics, on the way to theatre. The dead tissue has to come out.\nOne warning. If diabetes has numbed the leg, he may not scream at all.\nSmall patch. Huge pain. Believe the pain.",
+ "story": "Hook: a doctor's fingertip barely touches a faint pink patch on a man's calf and his whole body jerks, bed rails rattling, at 0.3 seconds. Side-on slice of the leg like a model: SKIN, FAT, FASCIA, MUSCLE. The fascia is a thin pale sheet; a glowing ember line of bacteria chains runs along it both ways, far beyond the pink patch above. Small vessels feeding upward clot and go dark, tissue turns grey (clean, no wounds). Score: two bars, WHAT YOU SEE (low) and WHAT HE FEELS (full); a third, slow, SPREAD BELOW. Cream card crossed out: IT'S CELLULITIS, with a pen line drawn round the patch while the ember line passes beneath it. Phone call, trolley runs past the scanner door to theatre. Diabetic foot: same fire, pain bar empty. End: fingertip hovers over the patch, loop.",
+ "facts": [
+  "Rapidly spreading infection of the fascia, looks like cellulitis, pain out of proportion -> cards.bji-definition-09b",
+  "Later blisters, crepitus, gangrene; surgery, fluids, antibiotics now, no waiting for scans -> cards.bji-complications-04",
+  "Pain can be minimal in diabetic neuropathy -> cards.bji-complications-05",
+  "Skin signs understate the infection and overlying skin may be spared early; small vessels thrombose -> https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/necrotizing-fasciitis.html",
+  "Occlusion of small vessels, tissue ischaemia, treatment primarily surgical -> https://www.msdmanuals.com/professional/infectious-diseases/bacterial-skin-infections/necrotizing-soft-tissue-infection"
+ ],
+ "note": "Hook corrected from 'his leg looks fine' to a small red patch: the lesson says it looks like cellulitis early, not normal.",
+ "reviewed": true
+}

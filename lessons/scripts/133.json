@@ -1,0 +1,19 @@
+{
+ "no": 133,
+ "lesson": 100,
+ "name": "deadtenants",
+ "title": "The mites are dead. Why is he still scratching at two in the morning?",
+ "text": "The mites are dead. All of them. So why is he still awake at two in the morning, scratching?\nGo back a few weeks. One tiny mite settled between his fingers. She dug a tunnel in the top layer of his skin. She laid eggs. She left droppings. And he felt nothing.\nIt took his immune system weeks to notice. Because the itch isn't the digging. It's an allergy, to the mite, and to everything she leaves behind.\nSo he uses the cream. Permethrin, from the neck down, and again a week later. For babies, ask a doctor. The mites die. But their rubbish is still in the tunnels. The alarm keeps ringing, until his skin has shed it. That can take three weeks.\nSo the cream didn't fail. But new tunnels, or an itch that passes a month? Check again.\nDon't treat him alone. Scabies moves through the whole house. Everyone, on the same day. Wash the sheets.\nThe tenants are gone. The walls just need time to forget.",
+ "story": "Hook: a boy's hand scratches the other hand under a lamp, clock 2 AM, a mite rolls over dead with its legs up. Travel into the skin between the fingers, cut-away: the tunnel runs only in the thin top layer (stratum corneum), eggs and dark droppings behind one rounded eight-legged mite. Calendar flips: weeks pass, he feels nothing, then immune cells arrive below and an alarm lamp starts to flash. Cream sweeps over the surface, mite stops, droppings stay. Score: ITCH gauge that stays high after the mite counter hits zero, then falls slowly over three calendar weeks while the skin layer moves up and flakes off with the rubbish. Card crossed out: THE CREAM DIDN'T WORK. House cut-away: whole family (mother in hijab) treated the same day, sheets in the washer. End: lamp, clock, hand scratching more slowly, loop.",
+ "facts": [
+  "Scabies is a mite in the skin, burrows in finger webs -> cards.sin-definition-08b, cards.sin-presentation-08",
+  "Burrow lies in the top skin layer (stratum corneum); first symptoms come weeks after exposure; itch is delayed hypersensitivity -> https://www.msdmanuals.com/professional/dermatologic-disorders/parasitic-skin-infections/scabies",
+  "Itch is an allergic reaction to mites and their faeces and can outlast them; retreatment may be needed if itch goes on more than 2 to 4 weeks or new burrows appear -> https://www.cdc.gov/scabies/treatment/",
+  "Permethrin neck down, repeat in 7 days (older children and adults) -> cards.sin-management-16",
+  "Itch can linger up to 3 weeks after the mites are dead -> sum.99-s2-14, cards.infect-s4-add03",
+  "Treat household the same day, wash bedding -> cards.sin-management-23",
+  "Outer skin is shed and renewed over weeks -> basic physiology"
+ ],
+ "note": "Rule kept, with the lesson's figure (up to 3 weeks) and the CDC point that a longer itch or new burrows needs a recheck. Review: neck down is only for older children and adults; infants need the head and neck treated too (MSD Manual, scabies), so babies are sent to a doctor.",
+ "reviewed": true
+}

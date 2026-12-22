@@ -1,0 +1,18 @@
+{
+ "no": 196,
+ "lesson": 133,
+ "name": "stuckgate",
+ "title": "He Vomits Every Feed Across the Room. So Why Does He Want More?",
+ "text": "Five weeks old. He throws up every feed, right across the room. So why is he screaming for more?\nIt isn't a bug. He's starving.\nHere's his stomach, full of milk. And here's the gate at the bottom. It's a ring of muscle, and in him, it has grown so thick that almost nothing gets through.\nThe stomach squeezes. The gate won't open. So the milk goes out the only way that's left.\nLook at the colour. It's milk, never green. Bile joins further down, past the gate. Green would be a different emergency.\nReflux? A baby with reflux spills. This one fires. Do an ultrasound, and measure that muscle.\nAnd then, wait. Every time he vomits, he throws away acid. His blood has drifted the other way. Operate now, and he may forget to breathe afterwards.\nFluids first. When the blood is right, a surgeon splits the muscle, and the gate falls open.\nWithin a day or so, he's drinking. And soon, it stays down.",
+ "story": "Hook: a white arc of milk flies across a nursery and lands on a far wall at 0.3 seconds; the baby boy, back in his mother's arms (mother in a hijab), reaches for the bottle. Travel into the stomach, seen from the front: the gate (pylorus) is on the baby's right, so on the viewer's left, leading to the duodenum. The ring muscle is thick, the channel a thread. Peristaltic waves run from the baby's left to right, hit the gate, bounce, milk shoots back up. Bile, green, enters only beyond the gate. Score: a MILK THROUGH meter stuck near zero. Cream card crossed out: HE'S GOT REFLUX. Ultrasound sector with two callipers across the muscle. Blood gauge drifts to ALKALINE; a drip brings it to the middle before the theatre light turns green. Muscle split lengthwise, inner lining intact and bulging. End: full baby, loop to the arc.",
+ "facts": [
+  "Age 3 to 6 weeks, projectile non-bilious, hungry -> sum.132-s2-01",
+  "Thick muscle gate -> cards.sps-def-01",
+  "Bilious means a block beyond the ampulla, an emergency -> cards.sps-s2-aud01",
+  "Ultrasound measures the pylorus -> cards.sps-dx-02",
+  "Acid lost, alkalosis, apnoea risk after anaesthesia, fluids first -> cards.sps-patho-01, cards.sps-mgmt-04",
+  "Pyloromyotomy, feeding within a day -> cards.sps-c21-17"
+ ],
+ "note": "Added to the rule: ultrasound first, but fluids before the knife. Review: 'He isn't sick' removed, it could falsely reassure a parent of a dehydrated baby; 'this time' became 'soon' because some vomiting after the operation is common (GOSH).",
+ "reviewed": true
+}

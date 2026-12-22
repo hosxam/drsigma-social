@@ -1,0 +1,18 @@
+{
+ "no": 199,
+ "lesson": 134,
+ "name": "tightring",
+ "title": "He Pushed His Hernia Back In for Years. Why Not Tonight?",
+ "text": "For six years, he's pushed this lump back in with his thumb. Tonight it won't go. So why shouldn't he push harder?\nIn his groin, there's a gap in the muscle wall. When he coughs, a loop of bowel slips out through it. When he lies down, it slides home. That's a hernia. Annoying. Not urgent.\nBut tonight he lifted a fridge. A bigger loop came through. And the gap gripped it, like a ring on a swollen finger.\nThe veins get squeezed first. So the loop swells. And the more it swells, the tighter the ring. Then no fresh blood gets in.\nPink. Purple. Dark.\nIt's tender now. The pain keeps rising. He's vomiting, because nothing can pass.\nPush hard, and you may put a dying piece of bowel back inside him, where nobody can see it.\nStuck, tender, and vomiting? That's theatre. Now. Don't let a scan slow it down.\nAnd if your lump still goes back with a thumb? Good. Ask about fixing it, while it still does.",
+ "story": "Hook: older man in a work shirt at a kitchen sink, thumb presses a bulge under the cloth at his groin at 0.3 s; it springs back out. Fully clothed. Travel: behind the muscle wall, a round gap just above the groin crease, a pink bowel loop sliding out with a cough and home when he lies down. Fridge lift: a bigger loop squeezes through, the ring grips it; insert of a ring on a swollen finger. Blue veins flatten, loop swells, ring bites, red artery stops. Score: COLOUR strip of the loop, pink to purple to dark. Food beads pile up behind the blockage. Cream card PUSH HARDER crossed out: ghost picture of the dark loop hidden inside the belly. Three lamps light: STUCK, TENDER, VOMITING, theatre doors open. Ring is opened, loop freed. End: another man, thumb, lump slides back, calendar page with a planned date, loop.",
+ "facts": [
+  "reducible bulge with cough, goes back lying down -> 134 sum.133-s2-01, cards.shn-c21-07",
+  "strangulation: blood supply constricted, contents ischaemic -> 134 cards.shn-complications-02; veins before artery -> basic physiology",
+  "acutely irreducible, steady rising pain, vomiting, tender -> 134 sum.133-s2-12, cards.shn-presentation-11",
+  "manual reduction only if no suspicion of ischaemia -> 134 sum.133-s2-13, cards.shn-management-02",
+  "emergency surgery, scan only if it does not delay theatre -> 134 cards.shn-c21-11",
+  "reducible hernia usually repaired electively -> 134 cards.shn-management-06"
+ ],
+ "note": "",
+ "reviewed": true
+}

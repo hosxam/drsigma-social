@@ -1,0 +1,18 @@
+{
+ "no": 324,
+ "lesson": 212,
+ "name": "firebreak",
+ "title": "Measles reached her school. She had no vaccine. What kept her safe?",
+ "text": "Measles came to her school. She's the one child who couldn't have the vaccine. So why didn't she catch it?\nHer immune system was born weak. For her, a live vaccine isn't safe. She has no shield of her own.\nThink of measles as a spark. It has to jump, from person to person, before it burns out.\nA boy brings it in. It jumps left. That girl is immune. It jumps right. Immune. Behind him, immune. It has nowhere to land. It goes out, three rows from her.\nGood genes? No. If that spark had touched her, she could have burned. Exposed like this, she needs a doctor that same day.\nTake away some immune children, and the spark runs straight through.\nThe faster it spreads, the tighter the wall. Polio, about eighty in a hundred. Measles, ninety five.\nYou don't build that wall by letting the fire in. You build it with vaccines.\nShe doesn't know it. But nearly every arm in that room was guarding her.",
+ "story": "Hook: a spark spits off a coughing boy's desk at 0.2 s and flies straight at the camera; it hits a glowing child and fizzles. Classroom from above, tilted, rows of pixel children, most with a soft blue outline (immune), one girl in the back row with none, reading. Follow the spark: left, right, behind, each time it fizzles on blue; it dies three rows from her. Card crossed out: SHE HAS STRONG GENES. Rewind: blue outlines switch off one by one, gaps join, the spark runs desk to desk along the gaps towards her; freeze before it touches her. Score: IMMUNE counter out of 100, marks at 80 POLIO and 95 MEASLES. Count the figures in code: a 10 by 10 crowd, 80 lit then 95 lit. A vaccine drop relights the outlines. No child is shown ill. End: she turns a page, a new spark lifts off, loop.",
+ "facts": [
+  "severe cell-mediated immunodeficiency means no live vaccines -> cards.imm-patho-08",
+  "MMR is live -> cards.rc26-imm-01b",
+  "herd immunity is indirect protection -> cards.imm-definition-04",
+  "unvaccinated rest covered as the germ cannot spread among the vaccinated; measles 95, polio 80 -> cards.imm-patho-05",
+  "bigger R0, higher threshold -> cards.imm-patho-02",
+  "reached through vaccination, not infection -> sum.211-s2-01"
+ ],
+ "note": "Made her medically unable to have the vaccine, so the video does not reward refusing it. Told as this outbreak dying out, not as a guarantee. Review: Added that an exposed immunodeficient child needs a doctor the same day: immune globulin within 6 days (https://www.cdc.gov/measles/downloads/measles-immune-globulin-post-exposure-prophylaxis.pdf).",
+ "reviewed": true
+}

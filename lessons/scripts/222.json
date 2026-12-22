@@ -1,0 +1,17 @@
+{
+ "no": 222,
+ "lesson": 146,
+ "name": "filter",
+ "title": "He has a lump in his neck. Why look down his throat?",
+ "text": "He came about a lump in his neck. So why is the doctor looking down his throat?\nHe smokes. The lump is firm, and it isn't going away.\nIt's a swollen gland, they told him. True. But what made it swell?\nA gland is a filter. The mouth and the throat drain through it. A sore throat makes it swell, and then it settles.\nThis one didn't. So swim upstream. Past the tonsil. Down to the very back of the tongue. And there it is. A small tumour. He had no idea.\nA few of its cells broke loose. They drifted down, the filter caught them, and they started to grow.\nSo the lump isn't where this began. It's the message.\nA firm lump in the neck of a smoker is cancer, until someone proves it isn't. Look in the throat. Scan him. Take a sample.\nAnd without the smoking? A virus, H.P.V., can start it there too.\nThe lump was in his neck. The sender was in his throat.",
+ "story": "Hook: shaving in a mirror, the razor hand stops and two fingers land on a firm lump high on the left side of his neck (0.4 s). Clinic: torch light swings up from the neck to his open mouth. Travel into the lump: a lymph node drawn as a filter with fine mesh, pale lymph dripping through. Small replay: sore throat, node swells, node settles. This one stays. Swim up the lymph channel, past the left tonsil, to the tongue base low at the back, where a small quiet tumour sits. Cells let go, drift down like sealed letters, catch in the mesh, multiply. Score: a node SIZE ring that keeps growing. Card crossed out: JUST A SWOLLEN GLAND. Tools in order: camera to the throat, scanner ring, sample pot. Brief HPV particle at the same tongue base. End: letter drops back into the lump, fingers touch it, loop.",
+ "facts": [
+  "Firm neck node in a smoker is cancer until proven otherwise -> 146 cards.sen2-presentation-13, sum.145-s2-34",
+  "Spreads first to neck nodes; the first sign is often a node -> 146 cards.sen2-c21-15",
+  "Look in the oropharynx (tonsils, tongue base), PET-CT first if no primary, then biopsies -> 146 cards.sen2-s3-add03",
+  "HPV 16 causes tonsil and tongue base cancer -> 146 sum.145-s2-32",
+  "Lymph nodes filter lymph draining from the throat -> basic physiology"
+ ],
+ "note": "The crossed-out card should read JUST A SWOLLEN GLAND: it is a gland, the mistake is stopping there. Added HPV so non-smokers are not falsely reassured.",
+ "reviewed": true
+}

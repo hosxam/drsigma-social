@@ -1,0 +1,17 @@
+{
+ "no": 226,
+ "lesson": 148,
+ "name": "mownlawn",
+ "title": "The antibiotic fixed her throat. So why does she itch down there?",
+ "text": "Her sore throat is gone. The tablets worked. But now she itches, somewhere else entirely.\nAn antibiotic doesn't know where your throat is. It goes everywhere.\nSo come down here, to the vagina. Think of a lawn. Friendly bacteria, covering the wall. And in between, a few seeds of yeast. Plenty of healthy women carry them.\nThen the antibiotic comes through, and mows the lawn. But yeast isn't a bacterium. The drug doesn't touch it.\nNow it has space. It buds, and it grows threads, down into the wall. The wall turns red, and sore. And there's a thick, white discharge, with no smell.\nShe's afraid that someone gave it to her. No. Thrush isn't usually caught from a partner. This was her own yeast, with the lawn gone.\nCheck the acid level. In thrush, it stays normal. Then an antifungal, as a cream, or one tablet. If she's pregnant, no tablet. Only the cream, for seven days.\nHer throat got better. Now let the lawn grow back.",
+ "story": "Hook: a hand drops an empty antibiotic blister pack in a bin, a woman in hijab touches her healed throat, smiles, then shifts on her chair with a frown (dignified, clothed). A tablet dissolves, beads spread through the whole body outline. Travel into a stylised pink wall, no external anatomy: a green lawn of rod-shaped bacteria, small white yeast seeds asleep between the blades. Antibiotic wave sweeps past like a mower, lawn falls, seeds untouched. Seeds bud, threads grow into the wall, wall reddens, white curds gather. Score: two bars, LAWN down and YEAST up. Card crossed out: IT'S AN STI, laid down gently. Test strip: ACID NORMAL. Microscope: buds and threads. Cream or one tablet; a pregnant silhouette appears, the tablet is barred, cream for 7 DAYS. Yeast shrinks, green shoots return. End: lawn whole again, tablet beads arrive, loop.",
+ "facts": [
+  "Antibiotics kill good bacteria and yeast grows, pH stays normal -> cards.vul-patho-04",
+  "Thick white discharge, no odour, itch, redness -> cards.vul-c21-07, sum.147-s2-05",
+  "Budding yeast and threads on the slide -> cards.vul-diagnosis-07, cards.vul-diagnosis-17",
+  "10 to 20 percent of women carry yeast without symptoms; not usually acquired through sex -> https://www.cdc.gov/std/treatment-guidelines/candidiasis.htm",
+  "Azole cream or one fluconazole tablet, in pregnancy only a topical azole for 7 days -> cards.vul-management-17"
+ ],
+ "note": "Added the pregnancy exception, because a single tablet is unsafe advice there.",
+ "reviewed": true
+}

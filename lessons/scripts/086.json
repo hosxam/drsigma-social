@@ -1,0 +1,17 @@
+{
+ "no": 86,
+ "lesson": 57,
+ "name": "emptyfactory",
+ "title": "It's only a sore throat. Why must he come in today?",
+ "text": "He has a sore throat, and he's sucking a lozenge. So why does his doctor want him in today?\nLook at what else he swallows. Carbimazole, for an overactive thyroid. It tells the gland to make less hormone.\nBut in about one in a thousand people, these drugs hit something else. Neutrophils. They're the white cells that eat bacteria. The factory in the bone marrow goes quiet. And soon, the streets are empty.\nAnd your mouth is full of bacteria. Now there are no guards. So the throat is often where it shows.\nTake paracetamol, and wait? That can hide the warning, while the infection spreads.\nStop the tablet. Get a full blood count, today. If the neutrophils are gone, he needs hospital, and antibiotics. And he doesn't restart that drug. There are other ways to treat a thyroid.\nSo tell him on the first day, before he needs it. Fever, or a sore throat? Put down the lozenge. Pick up the phone.",
+ "story": "Hook: a lozenge drops onto a tongue; behind it the throat glows angry red (0.4 s), man in his thirties at an office desk. Next to the lozenge tin: a tablet box, CARBIMAZOLE. Travel one, the neck: butterfly-shaped thyroid in FRONT of the windpipe, tablet turns its tap down, good. Travel two, inside the hip bone: marrow as a night factory, conveyor belts sending out white guards; the lights go off belt by belt. Score: GUARDS counter (neutrophils) falling to nearly empty, no numbers. Chip: 1 IN 1,000, one figure lit in a crowd. The throat as a city gate, bacteria waiting, guards vanish, bacteria stroll through. Card crossed out: TAKE PARACETAMOL AND WAIT. Tablet box closed, blood tube labelled TODAY. Two results: normal, he smiles; empty, hospital drip. Factory lights return. End: phone picked up, lozenge rolls back.",
+ "facts": [
+  "Carbimazole blocks hormone making -> cards.hyt-management-07",
+  "Agranulocytosis about 0.1%; fever or sore throat: stop the drug, full blood count now, never restart, use radioiodine or surgery -> cards.hyt-complications-04",
+  "Do not just take paracetamol -> cards.hyt-complications-01; blood count today -> cards.hyt-complications-12",
+  "Marrow suppression is one described mechanism (immune destruction is another); hospital and broad-spectrum antibiotics -> https://pmc.ncbi.nlm.nih.gov/articles/PMC4856502",
+  "Neutrophils are short-lived and hold back mouth bacteria -> basic physiology"
+ ],
+ "note": "Hook softened from 'kill him' to 'why today'. The marrow picture simplifies a mechanism that is partly immune.",
+ "reviewed": true
+}

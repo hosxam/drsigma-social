@@ -1,0 +1,17 @@
+{
+ "no": 91,
+ "lesson": 62,
+ "name": "quietbeams",
+ "title": "She tripped on a rug. Why did her wrist snap?",
+ "text": "It was only a rug. She put out a hand, and her wrist snapped. Since when does a rug break bones?\nOpen that bone up. Inside, it isn't solid. It's scaffolding, thousands of tiny beams. And two crews work on it, all your life. One takes old bone away. The other builds new bone.\nFor years, they kept pace. Then came menopause. Her oestrogen fell, and oestrogen was holding the demolition crew back. Now they take out more than anyone puts in. Beams get thinner. Some are gone.\nAnd she felt nothing. Bone doesn't ache while it thins.\nA bad fall, they said. But a fall from standing shouldn't break a healthy wrist. When it does, that break is the diagnosis. Osteoporosis. Even if the bone scan looks better than you feared.\nSo fix the wrist, and then protect the hip. Exercise. Calcium and vitamin D. And usually a tablet that slows the demolition crew.\nRoll up the rug, if you like. It was only the messenger.",
+ "story": "Hook: a foot in a slipper catches a rug edge, a hand shoots out, a clean crack line flashes across a wrist X-ray (0.4 s). Older woman in hijab, hallway at home. Travel into the lower end of the radius (THUMB side of the forearm): honeycomb of beams like a building site. Two crews of cells: large demolition cells dissolving pits, small builders filling them. A golden glow (oestrogen) holds demolition back. Calendar years flip, the glow fades, pits outnumber patches, beams thin and vanish. Score: BONE STRENGTH bar sinking in silence, a flat PAIN line beside it. Card crossed out: IT WAS A BAD FALL. Cast on the wrist, then the camera slides to the hip and spine, same thin beams. DXA scan at the hip. Weights, milk, weekly tablet: demolition slows, bar steadies. End: rug rolled up, unrolls again, slipper approaches.",
+ "facts": [
+  "Silent until it breaks; one fragility fracture (standing height or less) diagnoses it whatever the density -> sum.61-s2-01, cards.bon-definition-04",
+  "A better-than-expected scan does not clear her -> cards.bon-diagnosis-04",
+  "Postmenopausal women are a main risk group -> lesson header (Who gets it line)",
+  "Exercise, calcium, vitamin D, then a bisphosphonate, which slows bone breakdown -> lesson header (Treat line), cards.bon-management-06",
+  "Bone is constantly remodelled, and falling oestrogen speeds up breakdown -> basic physiology"
+ ],
+ "note": "Strengthened the rule: per the lesson a break from a standing-height fall is itself diagnostic, not only 'until checked'. Review: 'Inside' added: the outer shell of bone is solid, only the inner part is scaffolding.",
+ "reviewed": true
+}

@@ -1,0 +1,17 @@
+{
+ "no": 263,
+ "lesson": 165,
+ "name": "threelocks",
+ "title": "She's pushing with all she has. Why won't the head move?",
+ "text": "She's fully open. She's pushing with everything she's got. And the head hasn't moved. What's holding the door?\nThere are three locks on it.\nThe first is power. The womb has to squeeze, strong and often.\nThe second is the passenger. A baby fits best with his chin tucked in. This one is facing the ceiling, chin up. So a wider part of his head has to come through.\nThe third is the passage. The bones of her pelvis, and the room inside them.\nEveryone is shouting, push harder. But that's one key, for one lock.\nSo count the squeezes. Then examine her. Which way is he facing? How low is he? Is his scalp swelling?\nWeak squeezes? A senior may start oxytocin. Strong squeezes, and still stuck? Then more oxytocin is dangerous. It drives him against a wall, and the womb can tear. Call the senior now. He may need help to come out, sometimes a caesarean.\nShe was never pushing badly. Nobody had checked the locks.",
+ "story": "Hook: a heavy door shudders from inside with each push and does not open; match-cut to a labour room, woman in hijab, covered by a sheet, gripping a hand (0.4 s). Three padlocks light up: POWER, PASSENGER, PASSAGE. Side-view section, clean: womb, baby head down, pelvis bones. Lock 1: the womb wall tightens, a contraction counter ticks. Lock 2: baby facing the ceiling (back of his head toward HER back), chin lifts, a ring around the head grows wider; ghost image of a tucked chin fits. Lock 3: pelvic ring glows. Score: HEAD DESCENT ruler that will not move. Card crossed out: PUSH HARDER. A gloved hand turns three question dials. Weak squeezes: oxytocin drip, descent moves. Strong squeezes: drip crossed out, warning glow on the womb wall, senior arrives, theatre doors open. End: baby wrapped, door opens, swings shut, shudders.",
+ "facts": [
+  "Slow labour is power, passenger or passage -> cards.lab-patho-02",
+  "Strong contractions without descent: think passenger or passage -> cards.lab-c21-17",
+  "Second-stage delay: an obstetrician assesses her before oxytocin; check contractions, size, position, station, pelvis -> cards.lab-c21-22",
+  "Caput and molding with no descent suggest obstruction; do not increase oxytocin, risk of uterine rupture, senior review, caesarean if confirmed -> sum.164-s2-10, sum.164-s2-11",
+  "Facing up, the neck is usually deflexed so a larger head diameter must pass; operative or caesarean birth often needed -> https://www.msdmanuals.com/professional/gynecology-and-obstetrics/intrapartum-complications/fetal-presentation-position-and-lie-including-breech-presentation"
+ ],
+ "note": "Rule extended for safety: oxytocin only for weak contractions and after senior assessment, not when the head is blocked.",
+ "reviewed": true
+}

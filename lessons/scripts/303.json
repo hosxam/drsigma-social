@@ -1,0 +1,17 @@
+{
+ "no": 303,
+ "lesson": 196,
+ "name": "smokealarm",
+ "title": "His Heart Is Racing and Every Test Is Normal. What's Happening?",
+ "text": "His heart is pounding. His lips are tingling. And every test is normal. So what's going on?\nPicture a house at night. No smoke. No fire. And the smoke alarm goes off, as loud as it can.\nThat's his brain right now. The fear alarm has fired by mistake. Adrenaline pours out. The heart races. He sweats, shakes, and breathes too fast.\nFast breathing washes out his carbon dioxide. That's the tingling. That's the tight chest.\nThen he notices all of it, and he thinks, I'm dying. And the thought sets it off again.\nThe feeling is real. The danger isn't. It's a panic attack.\nFirst time? Check him properly. A heart attack, or a fast thyroid, can look like this. But once those are clear, and nothing's changed, one more heart tracing won't make it quiet.\nC.B.T. can. It's a talking therapy. It teaches him to hear the alarm, and stay in the room. A daily medicine is another way.\nHis heart is pounding. He looks around. And there's no fire.",
+ "story": "Hook: a ceiling smoke alarm flashes red and the sleeping man jolts upright, hand on his chest, in the first 0.4 seconds. Travel into the brain, built as a quiet house at night with every room dark and safe. The alarm sits deep in the temporal lobe (amygdala). It fires, adrenaline runs down to the heart, sweat, shaking hands. Lungs: carbon dioxide bubbles blow away with each fast breath, lips and fingertips sparkle. Loop drawn as a ring: body feeling, thought, alarm, body feeling, turning faster. Score: ALARM gauge, always visible. Check scene: normal heart tracing, normal thyroid tube, two ticks. Cream card crossed out: IT'S A HEART ATTACK AGAIN. Then a calm chair, a therapist in a hijab, the ring slows and opens, gauge falls. End: alarm rings again, he looks round the safe room, breathes, back to the first frame.",
+ "facts": [
+  "Fear alarm: pounding heart, sweating, shaking, breathlessness; not medically dangerous -> cards.anx-patho-02",
+  "Overbreathing, low CO2, tingling lips and fingers, tight chest -> cards.anx-patho-04",
+  "Sensation read as catastrophe, more adrenaline, loop -> cards.anx-patho-06",
+  "Exclude mimics first (acute coronary syndrome, hyperthyroidism), minimum investigations -> cards.anx-diagnosis-02",
+  "CBT or an SSRI; no benzodiazepines -> cards.anx-management-06"
+ ],
+ "note": "Rule kept. One attack is a panic attack; panic DISORDER needs recurrent attacks plus a month of worry or avoidance, so the script only says panic attack. Review: added 'and nothing's changed', so a new or different pain is still checked.",
+ "reviewed": true
+}

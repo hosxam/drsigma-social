@@ -1,0 +1,17 @@
+{
+ "no": 178,
+ "lesson": 125,
+ "name": "plumankle",
+ "title": "His Ankle Is the Size of a Plum. Why Did They Cancel the X-Ray?",
+ "text": "His ankle is purple, and twice its size. The doctor presses four spots, and cancels the X-ray. Is that careless?\nGo back one hour. He lands on the side of his foot, and it rolls inwards. On the outside, a strap between the bones gets pulled. And some of it tears.\nThat's a ligament. Small blood vessels tear with it. So blood and fluid pour in under the skin. That's your plum.\nIt tells you something leaked. It doesn't tell you that a bone broke.\nBone answers a different question. Press the back edge and tip of each ankle bone. Then two spots in the foot, one on each side. Does the bone itself hurt? And can he take four steps?\nBone hurts, or he can't walk? X-ray. He does both fine, and he can feel his foot? Then a break is very unlikely.\nSo no picture. No cast. A brace for a week or so. And get it moving early.\nPurple is just a colour. Let him walk.",
+ "story": "Hook: a sock is pulled off at 0.2 s and the outer ankle balloons out purple like a plum; a doctor's thumb presses, the X-ray form slides back into the drawer. Rewind: football pitch at dusk, a young man lands, foot rolls inwards. Travel: ankle from the outer side, fibula tip, ligament straps in front of and below it; fibres stretch, fray, tiny vessels open, fluid fills the loose space. Bone stays whole, glowing white. Four thumbprints light up: back edge and tip of the outer ankle bone, the same on the inner one, base of the fifth metatarsal (little toe side), navicular (inner side). Score: STEPS counter 1 to 4 with a green tick. Cream card IT LOOKS BROKEN crossed out; small cards CAST and X-RAY fold away. Brace on, gentle circles. End: he walks off, sock comes up, sock comes down, loop.",
+ "facts": [
+  "inversion loads the outer ligaments, swelling below and in front of the lateral malleolus -> 125 cards.so3-c21-14, sum.124-s2-15",
+  "torn vessels leak blood and fluid -> basic physiology",
+  "Ottawa: bony tenderness at posterior edge or tip of a malleolus, navicular, 5th metatarsal base, or unable to take 4 steps; swelling alone does not count -> 125 cards.so3-diag-02, cards.so3-diag-08",
+  "brace 5 to 10 days, early movement, no cast -> 125 cards.so3-mana-02",
+  "fracture unlikely when the rules are negative -> 125 cards.so3-c21-08, cards.so3-diag-08"
+ ],
+ "note": "Review: normal feeling added: the Ottawa rules are not for people with reduced sensation, or who are drunk; the leaflet at https://www.cem.scot.nhs.uk/adult/ottawa.pdf also excludes under 18s, so the player is now a young man.",
+ "reviewed": true
+}

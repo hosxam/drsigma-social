@@ -1,0 +1,19 @@
+{
+ "no": 294,
+ "lesson": 187,
+ "name": "sparring",
+ "title": "It's only a vaccine. Why was his sister allowed it, and he wasn't?",
+ "text": "His sister had this vaccine last year, and she was fine. So why does the nurse put his back in the fridge?\nSome vaccines are only pieces of a germ. They can't grow. But this one, against measles, is alive. Just weakened.\nIn his sister, it made a few copies. Her guards woke up, cleared it, and remembered its face. It was a practice fight.\nNow go into him. He's on chemotherapy. And the guard posts are empty.\nThe same weak virus walks in. It makes a copy. Then another. And nobody comes. In him, the practice can turn into the real thing.\nSo live vaccines wait, while the defences are badly down. Chemotherapy. High dose steroids, for weeks. H.I.V., when the immune cells are very low. Check the cells, not the label.\nBut don't cancel everything. He can still have the killed ones.\nAnd if you know that chemotherapy is coming? Give the live ones first, at least four weeks before.\nIt's the same vaccine. It just needs somebody to fight.",
+ "story": "Hook: a vaccine vial is lifted, stops in mid air, and the fridge door thuds shut on it (0.4 s); a boy in a soft cap looks up, his sister beside him shows her plaster. Travel into her blood vessel: one pale, sleepy virus makes a few copies, white cells wake, surround it, and hang its portrait on the wall. Score: VIRUS COPIES counter next to GUARDS counter, always visible. Cut to his vessel: same virus, guard posts empty with lights off. Copies double: two, four, eight, nobody comes. Card crossed out: IT'S SAFE FOR EVERYONE. Shelf split in two: LIVE (moving) and KILLED (still pieces); the killed one goes to him. Icons: chemo drip, steroid tablets, a cell gauge marked VERY LOW. Calendar: live vaccine, FOUR WEEKS, then treatment. End: fridge opens, the vial comes out again.",
+ "facts": [
+  "Live germs can multiply, killed and pieces cannot -> cards.pim-definition-07",
+  "No live viral vaccines during chemotherapy -> cards.pim-patho-01",
+  "Mild in healthy, severe in severely immunocompromised -> cards.pim-patho-02",
+  "Prednisone 20 mg or 2 mg/kg daily for 2 weeks or more -> cards.pim-patho-13",
+  "HIV: judge by CD4, not label -> cards.pim-patho-04, cards.pim-patho-07",
+  "Inactivated never waits -> sum.186-s2-06",
+  "Live at least 4 weeks before planned immunosuppression -> cards.pim-patho-16"
+ ],
+ "note": "",
+ "reviewed": true
+}

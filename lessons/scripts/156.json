@@ -1,0 +1,16 @@
+{
+ "no": 156,
+ "lesson": 115,
+ "name": "sealedsoil",
+ "title": "The Surgeon Cleaned the Wound, Then Refused to Stitch It. Why?",
+ "text": "It's a deep cut, and it's full of soil. The surgeon cleans it, puts down the needle, and leaves it open. Did she forget something?\nImagine she had stitched it. A neat line. The farmer goes home happy.\nGo under that line. There's still a little soil in the corner. Beside it, a strip of crushed fat. It's dead. No blood reaches it. White cells travel by blood. So do antibiotics. Neither can get to that strip. But the bacteria are already there, with food. And she has just closed the door for them.\nThey multiply. Pus builds up, and it has no way out. It pushes deeper.\nAntibiotics help. But they can't replace the knife.\nSo first, cut away what's dead. Then wash it, and wash it again. Cover it, and leave it open. Check his tetanus shots. Look again in two days. Clean and pink? Now you stitch.\nShe didn't forget. A dirty wound gets closed twice. Once by a dressing. Then, when it has earned it, by a needle.",
+ "story": "Hook: a needle holder with thread comes down to a forearm, stops at 0.4 s, and is laid back on the tray with a clink. Farmer with a sun hat, date palms outside the clinic window. The wound is a clean stylised cutaway, brown soil grains, no blood. What-if in a cooler colour: stitches zip the line shut, smile fades. Travel under the line: pink living tissue with red vessels, one grey strip with no vessels, soil grains, rod-shaped bacteria. White cells and antibiotic beads ride the vessels and stop at the edge of the grey strip. Bacteria double, pressure pushes down. Score: BACTERIA counter bar. Cream card STITCH IT TIDY crossed out. Rewind: grey strip is cut away to the pink edge, water jet clears grains, bar falls, dressing on, TETANUS SHOT? tile ticked. Two moons pass, 48 H. Pink bed, needle returns and closes. End: needle over the arm again, loop.",
+ "facts": [
+  "dirty wound with soil and devitalised fat; dead tissue lets bacteria hide -> 115 sum.114-s2-01, cards.swd-definition-02",
+  "dead tissue shields bacteria from the drug; antibiotics are an adjunct -> 115 cards.swd-patho-05",
+  "white cells and drugs arrive by blood -> basic physiology",
+  "debride, irrigate, leave open, close at 48 hours; never close a contaminated wound -> 115 cards.swd-management-02, sum.114-s2-02, sum.114-s2-03"
+ ],
+ "note": "Rule says 'days later'; the lesson number is 48 hours, so the script says two days, and only if clean. Review: tetanus check added, missing safety step for a soil wound (https://www.cdc.gov/tetanus/hcp/clinical-guidance/index.html). Two days kept from the lesson; MSD Manual says 3 to 5.",
+ "reviewed": true
+}

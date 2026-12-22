@@ -1,0 +1,19 @@
+{
+ "no": 89,
+ "lesson": 59,
+ "name": "wronglabel",
+ "title": "She's 19 and takes her diabetes tablet. Why is she getting worse?",
+ "text": "She's nineteen, and she takes her diabetes tablet every single day. So why is she getting worse?\nThey saw high sugar, and a few extra kilos. So they wrote type two. That means the insulin is there, but the body isn't listening. And metformin helps it listen.\nNow look inside her pancreas. These cells make her insulin. And that's her own immune system, taking them out, one by one. Soon, there's nothing left to listen to.\nSo the sugar piles up in her blood, and her cells can't take it in. They're starving in a full kitchen. They burn fat instead. And that fills her blood with acid.\nThe weight drops off. She vomits. She breathes deep, and fast.\nThat's type one. You can get it at any age. And being heavy doesn't protect you.\nSo when you see weight loss and ketones, don't trust the label. She needs hospital and insulin, today. Then send the antibodies.\nNo tablet can replace that factory.\nShe never missed a dose. Somebody missed the diagnosis.",
+ "story": "Hook: a label TYPE 2 is slapped onto a patient file, and in the same beat her belt slides loose by three holes (0.4 s). Young woman in a hijab drops a tablet in her mouth. Travel to the pancreas: an islet drawn as a small bright workshop, beta cells passing out insulin keys. T cells arrive and switch the workers off one at a time, lights go out. The metformin tablet rolls in and taps on a cell door, but there are no keys on the belt. Score: INSULIN gauge sinking to zero, while SUGAR rises. Cells dim beside a full pantry of sugar cubes; fat drops burn, orange ketones drift out, breath deepens. Card crossed out: YOUNG AND HEAVY, SO TYPE 2. Insulin pen refills the keys, doors open, ketones fade. Antibody test tube. The TYPE 2 label peels off. End: blank file, hand raises a label, loop.",
+ "facts": [
+  "19-year-old labelled type 2 on metformin, then ketones, vomiting, deep fast breathing -> 59 cards.dmx-definition-01",
+  "Type 1: T cell attack on beta cells, insulin runs out -> 59 cards.dmx-patho-02, dmx-definition-04",
+  "No insulin: unrestrained fat breakdown and ketones -> 59 cards.dmx-patho-13",
+  "Ketoacidosis and weight loss point to type 1; test antibodies -> 59 cards.dmx-definition-08",
+  "Any age -> 59 cards.dmx-definition-07",
+  "Obesity does not exclude type 1 -> https://pmc.ncbi.nlm.nih.gov/articles/PMC9810477",
+  "Tablets cannot replace insulin -> 59 cards.dmx-management-03"
+ ],
+ "note": "Hook 'why is he dying' softened to 'getting worse'. Patient changed to a woman for variety. Insulin on screen should be hospital treatment, since she has ketoacidosis. Review: she is in ketoacidosis, so hospital is now said, not insulin alone.",
+ "reviewed": true
+}

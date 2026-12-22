@@ -1,0 +1,17 @@
+{
+ "no": 321,
+ "lesson": 210,
+ "name": "fiveheads",
+ "title": "p = 0.04. Is there a 96% chance the drug works?",
+ "text": "P equals nought point nought four. So there's a ninety six percent chance the drug works. Right?\nNo. And a coin can show you why.\nPut thirty two people in a room. Give each one an ordinary coin. Everyone tosses five times. On average, one of them gets five heads.\nDoes she have a magic coin? No. Somebody was likely to get lucky. For one person, it happens about three times in a hundred.\nThat's all a P value is. You begin by pretending the drug does nothing. Then you ask, how often would luck alone give me a result at least this big? Here, about four times in a hundred.\nSo it tells you how surprising your data is. It can't tell you the chance that the drug works. You assumed it didn't, at the start.\nAnd it says nothing about how big the effect is, or whether a patient would feel it. For that, look at the size, and the range around it.\nFive heads. Nice. Now toss it again.",
+ "story": "Hook: a coin spins and slaps onto the back of a hand, HEADS, at 0.3 s, a big P = 0.04 stamps behind it. Place: a sports hall seen from a raised angle with EXACTLY 32 small people, each with a coin (count in code). Round by round, those who throw tails sit down: 32, 16, 8, 4, 2, 1 standing. Score: STILL STANDING counter. The last one, a woman in hijab, holds up her coin, it glows gold, then the glow goes out: ORDINARY COIN. Caption 1 IN 32, ABOUT 3 IN 100. Match cut: trial, two groups, tablet and dummy tablet; the drug label fades to DOES NOTHING; 100 replays of the trial as a tile grid, 4 light up. Card crossed out: 96% SURE IT WORKS. Then an effect dot with its range bar: HOW BIG? HOW SURE? End: coin goes up again, loop.",
+ "facts": [
+  "p-value = probability of seeing an effect this big by chance if there were truly no effect -> sum.209-s2-05, cards.sta-definition-05",
+  "It is not the probability that the hypothesis is true -> sum.209-s2-07, cards.sta-definition-07",
+  "The p-value does not show the strength of an effect -> cards.sta-s2-add01",
+  "Read the interval with the p-value -> sum.209-s2-02, cards.sta-c21-03",
+  "Five heads in five fair tosses = 1 in 32 = 3.1% -> arithmetic"
+ ],
+ "note": "Rule holds. Halving 32 each round is the average, shown exactly for clarity. Review: three in a hundred is one person's chance, not the chance that somebody in the room does it.",
+ "reviewed": true
+}

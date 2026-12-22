@@ -1,0 +1,19 @@
+{
+ "no": 32,
+ "lesson": 5,
+ "name": "silentpipe",
+ "title": "He Ran on Sunday. Heart Attack on Monday. Where Was the Warning?",
+ "text": "On Sunday, he ran five kilometres. On Monday, he had a heart attack. What did his body forget to tell him?\nNothing. It didn't know either.\nGo back twenty years, into the wall of one artery. Smoke and pressure have scratched the lining. Tiny cholesterol particles slip underneath. White cells come to clean up. They eat, until they're stuffed with fat. And they stay.\nParticle by particle, year after year, a soft lump grows. But the wall bulges outwards, so the blood still gets through. He runs. He feels great.\nThen on Monday, the thin cap over that lump tears. The blood treats it like a cut, and makes a clot. Twenty years to build. Minutes to block.\nI feel fine, so I'm fine? That's how it feels until the day it closes.\nSo don't wait for pain. Take his pressure. His cholesterol. His sugar. Does he smoke? Work out his risk for the next ten years. And treat that.\nNext Sunday, before the run, ask for your numbers.",
+ "story": "Hook: running shoes slap the corniche at 0.2 s, SUNDAY; hard cut, same shoes stop dead, MONDAY, hand on chest, no fall. Rewind film twenty years. Travel: long section of one heart artery with red cells streaming. Smoke wisps and pressure waves scuff the lining; small yellow particles slip under it; white cells follow, swallow, turn foamy. The lump grows, the wall bulges OUTWARDS and the channel stays open. Score: a year counter running up, beside HOW HE FEELS which stays at a green tick. Cream card I FEEL FINE, SO I'M FINE crossed out when the cap tears, platelets and red clot fill the channel in seconds, flow stops. Then time runs backwards to an ordinary clinic: cuff, blood tube, sugar, a cigarette stubbed out, all four drop into one dial, 10 YEAR RISK. The dial turns down, particles thin out. End: Sunday morning, laces tied, shoes slap, loop.",
+ "facts": [
+  "plaque is silent for decades -> 005 cards.cvr-presentation-02, sum.4-s2-01",
+  "lining injury from pressure and smoke, LDL particles enter the wall -> 005 cards.cvr-patho-02",
+  "macrophages become foam cells -> 005 cards.cvr-patho-04",
+  "artery first enlarges outwards so flow is preserved -> basic pathology textbook",
+  "cap tears, clot, heart attack; can be the first event -> 005 sum.4-s2-03, cards.cvr-complications-02",
+  "pressure, lipids, diabetes, smoking are the core four; score 10-year risk first -> 005 cards.cvr-definition-06, cards.cvr-definition-09, sum.4-s2-05",
+  "treat by risk -> 005 cards.cvr-management-14"
+ ],
+ "note": "",
+ "reviewed": true
+}

@@ -1,0 +1,18 @@
+{
+ "no": 284,
+ "lesson": 177,
+ "name": "coldbaby",
+ "title": "No fever, no crying. Why is everyone rushing to this quiet newborn?",
+ "text": "She's three days old, and she's so quiet. No fever. No crying. So why is the whole team running?\nYesterday, she woke up hungry. Today, she hardly sucks. Her arms hang loose. And her skin is cool.\nGo inside her blood. Bacteria are multiplying. An older child would turn up the heat, and scream. But a newborn's defences are brand new. So instead of getting hot and loud, she fades.\nHer warmth goes. Her sugar can go too. And her breathing may start to pause.\nSomeone checks the thermometer, and relaxes. Don't. In newborn sepsis, fewer than one in ten has a fever. Below thirty six counts, just like above thirty eight.\nSo do it all together. Warm her. Check her sugar, and fix it. Take a blood culture, then give the antibiotics. Don't wait for the results.\nIf she's too sleepy to feed, don't let anyone tell you she's just a good baby. Take her to hospital.\nA newborn who cries is talking to you. Listen to the one who doesn't.",
+ "story": "Hook: a cot in a dim room, everything still; then four pairs of feet rush in and the light snaps on. Newborn wrapped, face peaceful, no distress. Compare yesterday (fists, rooting) with today (loose arm slides off the blanket). Travel into a small vessel: a few bacteria double and double again; only a handful of young white cells appear. A side panel shows an older child: many defenders, heat glow, loud. In the baby three gauges sink quietly: WARMTH, SUGAR, BREATHING. Thermometer reads 35.8 and a hand puts it away: card NO FEVER, NO INFECTION crossed out. Ten cots in a row, fewer than one glows hot. Then together: warmer lamp, sugar drop, culture bottle filled BEFORE the antibiotic drip opens. Gauges climb. She stirs and gives a loud cry, everybody breathes out. Mother in hijab holds her. End: quiet cot again.",
+ "facts": [
+  "Quiet signs: less activity, weak sucking, apnoea, temperature too low or high; fever in under 10% -> sum.176-s2-01, cards.nin-def-02",
+  "Under 36 or over 38 counts -> cards.nin-pre-02",
+  "Low sugar shares the same signs, check glucose in every sick newborn -> cards.nin-pre-05",
+  "Warm, sugar, antibiotics together -> sum.176-s2-02",
+  "Culture before the first dose, do not wait for results -> cards.nin-dia-02",
+  "Newborn immune defences are immature -> basic physiology"
+ ],
+ "note": "Review: Added the action for parents: take her to hospital.",
+ "reviewed": true
+}

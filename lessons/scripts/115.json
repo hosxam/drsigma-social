@@ -1,0 +1,16 @@
+{
+ "no": 115,
+ "lesson": 81,
+ "name": "sleepvirus",
+ "title": "He was top of his class. Now he forgets. Why ask about a rash from years ago?",
+ "text": "Last year he was top of his class. Now he forgets what he just read. Why would a doctor ask about a rash he had as a baby?\nBecause that rash was measles. He got better. Everybody moved on.\nBut look in his brain. A little of the virus got in, and it never left. It hid inside the cells, and crept from one to the next. No fever. No rash. For years.\nThen, often seven to ten years later, the damage shows. His marks fall. He loses his temper. He can't sleep. And people say, he's being difficult.\nThen his arms begin to jerk. That isn't bad behaviour. That's his brain.\nIt's called S.S.P.E. It's rare, and there is no cure yet. So if a child is losing skills he already had, don't punish him. Get his brain checked.\nBut we can prevent it. No measles, no S.S.P.E. In the U.A.E., the vaccine comes at twelve months, and again at eighteen.\nTwo small injections. And a whole class that remembers.",
+ "story": "Hook: a boy of about nine at a school desk, the words on his page fade away one line at a time under his eyes. Rewind through calendar years: the same boy as a baby with a faint rash, a mother's hand on his forehead, the rash fades. Travel into one place: a quiet night city of brain cells with lit windows. One small measles particle, curled up asleep in one window, slips next door, then next door again. Score: YEARS counter, always visible, running to 7 TO 10, while windows go dark one by one. School marks slide down, a pencil jerks across the page. Card crossed out: IT'S BAD BEHAVIOUR. Doctor kneels to his height, brain wave test. Vaccine shield at 12 MONTHS and 18 MONTHS: the particle never gets in, every window stays lit. End: classroom full of raised hands, a page of words, loop.",
+ "facts": [
+  "SSPE 7 to 10 years or more after measles, slow and fatal; risk higher if measles before 5 -> cards.mmr-complications-03",
+  "Child slowly losing skills, rash faded years ago -> cards.mmr-complications-01",
+  "Persistent virus in the brain; first signs poor schoolwork, forgetfulness, tantrums, sleeplessness, then myoclonic jerks; prevented by vaccination; treatment supportive -> https://www.msdmanuals.com/professional/pediatrics/viral-exanthems-in-infants-and-children/subacute-sclerosing-panencephalitis-sspe",
+  "UAE MMR at 12 and 18 months -> cards.mmr-definition-05b"
+ ],
+ "note": "The virus is not truly asleep: it persists and spreads slowly, so the script says it crept from cell to cell. The disease is fatal; the script says only that there is no cure yet.",
+ "reviewed": true
+}

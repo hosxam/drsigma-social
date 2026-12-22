@@ -1,0 +1,17 @@
+{
+ "no": 258,
+ "lesson": 162,
+ "name": "coveredexit",
+ "title": "She's bleeding at 32 weeks. Why must the gloved hand stop?",
+ "text": "She's thirty two weeks pregnant, and there's blood. The glove is already on. So why should that hand stop?\nBecause of where the placenta might be.\nUsually, it sits high up in the womb, out of the way. But sometimes it settles low, right over the way out.\nThen the last months come, and the bottom of the womb begins to stretch. The placenta can't stretch with it. So an edge lifts, and the vessels behind it open. She bleeds. Often, it doesn't hurt at all.\nNow imagine a finger, feeling for the baby's head. It goes through the opening. And there is no head there. There's placenta. One push, and a bleed becomes a flood.\nSo first, look after her. A drip, blood tests, help on the way. Then an ultrasound. A speculum is allowed. The finger waits.\nAnd if the placenta covers the exit, the baby comes out another way. A planned caesarean.\nNo pain doesn't mean no danger. Put the glove down. Pick up the probe.",
+ "story": "Hook: a gloved hand moves toward the camera and a second hand grabs the wrist at 0.3 s. Place: maternity bay, woman in hijab lying on her side, blanket, midwife; blood only as a small red patch on a pad. Travel into a clean side view of the womb: first a normal womb with the placenta high, then hers with a dark red placenta lying OVER the inner opening of the cervix, baby's head kept up above it. Baked steps: lower wall stretches, placenta edge lifts, small vessels open. Score: BLOOD LOSS bar, low and steady. Hypothetical ghost finger (blue outline) touches placenta: bar floods, then rewinds. Card crossed out: EXAMINE HER NOW. Order: 1 MOTHER, 2 SCAN. Ultrasound sector shows the edge over the opening; speculum gets a tick, finger a WAIT sign. End: glove drops, probe lifts, back to the hand, loop.",
+ "facts": [
+  "Bleeding from 24+0 weeks: mother first, no digital exam until ultrasound excludes praevia; speculum fine -> sum.161-s2-01, cards.bld-diagnosis-04",
+  "A finger can turn a bleed into a flood -> cards.bld-definition-06",
+  "Low placenta bleeds as the lower uterus stretches in the third trimester -> cards.bld-c21-06",
+  "Painless bleeding; pain is a pointer, not proof -> cards.bld-presentation-02, cards.bld-c21-10",
+  "Covering the os: planned caesarean -> cards.bld-management-09"
+ ],
+ "note": "'Never use a finger' softened to 'not until a scan has excluded a low placenta', as the lesson says.",
+ "reviewed": true
+}

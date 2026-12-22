@@ -1,0 +1,18 @@
+{
+ "no": 46,
+ "lesson": 16,
+ "name": "loudfilm",
+ "title": "Her X-ray looks awful. So why is she still in class?",
+ "text": "Her chest X-ray looks awful. So why is she sitting in class?\nShe's seventeen. Two weeks of dry cough, a headache, a sore throat. She's tired. But she caught the bus.\nGo down into her airway. Tiny hairs line the wall, sweeping germs out. But one germ holds on, with a sticky tip. The broom can't move it. It's called Mycoplasma. It irritates the lining, so she coughs, and almost nothing comes up.\nIt's pneumonia, but she's still walking. A loud picture, and a quiet patient. That's a clue.\nSo, amoxicillin? It's a good drug. It wrecks the wall that bacteria build around themselves.\nNow look at this one. No wall. The hammer swings, and there's nothing to hit.\nShe needs a drug that gets inside, and stops the germ making its proteins. A macrolide, like azithromycin.\nBut a clue isn't proof. And if she's breathless, or confused, she's not a walking case any more.\nSo don't only read the film. Look up. She's packing her bag.",
+ "story": "Hook: a chest X-ray slaps onto a lightbox, cloudy streaks and patches low in both lungs, then the camera drops below it: a schoolgirl in hijab looks up from her notebook and gives one dry cough. Travel down the windpipe into a small airway: a carpet of waving hairs, a tiny flask-shaped germ gripping between them by its tip, sweep after sweep fails, hairs thin out, lining irritated. Score: two bars, FILM high and PATIENT low. Hammer labelled AMOXICILLIN: smashes the brick wall of an ordinary round germ, then swings through empty air round the Mycoplasma, which has only a soft skin. A macrolide bead slips inside and jams its protein machine; the germ lets go. Cards crossed out: TREAT THE X-RAY and AMOXICILLIN WILL DO. Small card: BREATHLESS OR CONFUSED? HOSPITAL. End: school bell, she packs her bag, the film slaps up, loop.",
+ "facts": [
+  "Teens and young adults, gradual, headache, sore throat, persistent dry cough, still up and about -> sum.15-s2-13, cards.pnu-presentation-05",
+  "Sticky tip, mucus clearance cannot sweep it away -> cards.pnu-patho-08",
+  "Symptoms and physical findings often correlate poorly with the film -> https://pmc.ncbi.nlm.nih.gov/articles/PMC3286761/",
+  "No cell wall, so beta-lactams fail -> cards.pnu-patho-06, cards.pnu-s4-aud05",
+  "Macrolide first; it blocks the ribosome -> cards.pnu-management-31, cards.pnu-management-26",
+  "Patterns raise suspicion, they do not prove the bug -> cards.pneumo-s2-add03"
+ ],
+ "note": "Rule softened: the mismatch is a clue, not proof. The lesson says typical and atypical features overlap, so a warning about severe signs was added.",
+ "reviewed": true
+}

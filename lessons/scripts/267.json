@@ -1,0 +1,19 @@
+{
+ "no": 267,
+ "lesson": 167,
+ "name": "somersault",
+ "title": "The baby is bottom first. Can you turn him from outside?",
+ "text": "Thirty seven weeks, and the baby is sitting the wrong way up. Can you turn him, from the outside?\nA trained doctor can. With two hands.\nBy now, most babies are upside down, head at the door. This one is sitting on the door instead. Breech.\nIt matters, because the head is the widest part. When the bottom goes first, the way may not open enough. And the head comes last.\nSo book a caesarean? There's a step before that.\nShe lies back. They check his heartbeat. A medicine may relax the womb. One hand lifts his bottom. The other guides his head. And slowly, he rolls.\nIt works about half the time. It's offered from thirty seven weeks, or thirty six in a first pregnancy. In a hospital, with a theatre ready.\nIt isn't for everyone. Not with recent bleeding, broken waters, or a placenta blocking the exit.\nAnd if he stays put? Then you plan the birth, together.\nTwo hands, one slow roll. It's worth asking.",
+ "story": "Hook: a round belly under a light cloth, two hands land on it and a baby shaped bulge shifts under them (0.4 s). Mother in a hijab, calm. Womb section: baby sitting bottom down, knees straight up, head under the ribs, cord loose, placenta high on the back wall and out of the way. Compare in two small panels: head first opens the ring wide; bottom first opens it less, head still waiting above. Card crossed out: BOOK A CAESAREAN, with a sticky note NOT YET. The turn: heartbeat trace on, womb wall softens, one hand scoops the bottom up out of the pelvis, the other tips the head down, a slow forward roll in six baked poses. Score: a dial around the baby from HEAD UP to HEAD DOWN. Coin flip for ABOUT HALF. Three small stop signs. End: dial slides back, hands land again, loop.",
+ "facts": [
+  "Breech is head-up with bottom or feet leading -> 167 cards.bre-def-02",
+  "The bottom is a poor dilating wedge, head can be trapped -> 167 cards.bre-pat-02",
+  "Offer ECV from 37 weeks, 36 in first pregnancies -> 167 cards.bre-man-02",
+  "Succeeds about 50% -> 167 cards.bre-def-08",
+  "Womb relaxant may help; only with monitoring and surgical delivery available -> 167 cards.bre-man-06",
+  "Not with recent bleeding, ruptured membranes, major placenta praevia -> 167 cards.bre-dia-07, bre-dia-09",
+  "If it fails: counsel on vaginal breech versus caesarean -> 167 cards.bre-man-12"
+ ],
+ "note": "Rule completed: from 36 weeks in a first pregnancy, success about half, and it is not for everyone. Review: 'You can try' could invite a parent to try at home.",
+ "reviewed": true
+}

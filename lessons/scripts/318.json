@@ -1,0 +1,17 @@
+{
+ "no": 318,
+ "lesson": 209,
+ "name": "guestlist",
+ "title": "32 wedding guests are sick. Why should you question the healthy ones?",
+ "text": "Sixty guests at a wedding. By midnight, thirty two of them are sick. Which dish did it?\nEveryone blames the chicken. And most of the sick ones did eat it.\nBut walk over to the guests who feel fine. They ate the chicken too.\nWe only question the sick. But half of the answer is sitting with the healthy.\nSo take the guest list. Ask everyone, about every dish. Then split the room in two. Ate it. Didn't eat it.\nTry the chicken. Both sides are just as sick. So it walks free.\nNow the potato salad. Forty people ate it, and thirty are sick. Twenty never touched it, and only two are sick.\nThree in four, against one in ten. Those are attack rates. That's your suspect.\nThe clock agrees. Sick within a few hours? Think of a toxin, already waiting in the food.\nYou don't need the lab to act. Stop serving the salad, keep a sample, and report it now.\nSixty guests. One bowl. And the chicken was innocent.",
+ "story": "Hook: a wedding hall from above; a plate drops, one guest doubles over and sick guests light up amber in a wave across six tables. A hand stamps the chicken platter IT WAS THE CHICKEN; the platter sweats. Camera glides to the healthy tables: chicken bones on their plates too. The card is crossed out. The guest list unrolls and all 60 guests walk into two glass rooms, ATE IT and DIDN'T. Chicken round: both rooms equally amber. Potato salad round: exactly 40 left with 30 amber, 20 right with 2 amber; count them in code. Score: two attack rate bars, 75 against 10. A small clock runs a few hours, toxin specks glint in the creamy bowl. A gloved hand covers the bowl, a phone lights up: REPORT. No vomiting shown, women in hijab. End: the hall again, chicken platter with a tiny halo, a plate about to drop.",
+ "facts": [
+  "Compare ate with did not eat: 30 of 40 (75%) vs 2 of 20 (10%), strong suspect; no denominator, no attack rate -> cards.epi-diagnosis-08, sum.208-s2-22",
+  "Short incubation points to a preformed toxin, potato salad, S. aureus 1 to 6 hours -> cards.epi-diagnosis-10, sum.208-s2-24",
+  "Start control before the investigation is complete, do not wait for the lab -> sum.208-s2-23, cards.epi-management-01",
+  "Food poisoning is Appendix 1, report by phone (0 to 8 hours) -> cards.epi-s4-add02",
+  "Equal illness in both chicken groups is an illustration of the same method, no number given"
+ ],
+ "note": "Hook changed from 40 sick guests to 60 guests with 32 sick, so the lesson's own worked numbers (30 of 40, 2 of 20) add up. Review: 'take it away' could mean the bin; the leftovers are the evidence, so a sample is kept. Kept meals can be tested in an outbreak: CDC Model Food Safety Practices for Correctional Facilities, 2025.",
+ "reviewed": true
+}

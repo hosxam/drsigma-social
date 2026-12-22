@@ -1,0 +1,18 @@
+{
+ "no": 43,
+ "lesson": 15,
+ "name": "emptyroad",
+ "title": "Every corner of her lung is full of air. So why is she suffocating?",
+ "text": "She breathes in, and every corner of her lung fills with air. So why is she suffocating?\nShe had a baby three weeks ago. This morning, she can't catch her breath.\nHer chest sounds clear. Her X-ray looks clear. So is she fine?\nThe air is fine. Come down to the smallest sac. It's open. It's dry. It's full of oxygen. Like a shop, with full shelves, and the door wide open.\nNow look for the customers. Blood should be streaming past. But the road is empty. Because further back, a clot is sitting in the artery.\nSo the oxygen waits. And she breathes it out again.\nA clear chest isn't good news here. It's the clue. When her oxygen is low, and the X-ray can't tell you why, think of a pulmonary embolism.\nWork out how likely it is. Then it's a blood test, or straight to the scan. It's a clot? Thin the blood.\nFull shelves. An empty road. Go and find what's blocking it.",
+ "story": "Hook: a woman in hijab stands up beside a cot, gasps, and the oxygen number drops in the first 0.4 seconds while her lungs fill bright with air. Stethoscope and X-ray: both clean. Travel into one place: a single air sac, drawn like a small lit shop, oxygen beads stacked on its shelves, door open. Beside it the capillary: an empty, dim road. Compare briefly with a neighbour sac where red cells stream past and carry beads away. Follow the empty road back upstream to a dark clot wedged in a branch of the pulmonary artery. Score: OXYGEN chip, always visible, falling. Card crossed out: CLEAR CHEST, NOTHING WRONG. Two doors: BLOOD TEST and SCAN; scan shows a dark gap in a bright artery. End: beads still on the shelf, she breathes in, loop. Keep it different from the finished pe video: no leg, no journey.",
+ "facts": [
+  "Six weeks after delivery is a risk factor; sudden breathlessness, low oxygen -> sum.14-s2-01",
+  "Blocked artery, open airway: air but no blood, oxygen drops -> cards.pem-patho-08",
+  "Clear film with unexplained low oxygen points toward PE -> cards.pem-presentation-08",
+  "Estimate probability, then D-dimer or straight to CTPA -> cards.pem-diagnosis-02",
+  "Confirmed PE: anticoagulate -> cards.pem-management-02",
+  "Oxygen moves from air sac to passing blood -> basic physiology or anatomy, any textbook"
+ ],
+ "note": "The finished video 'pe' covers the clot's journey, so this one stays in the air sac.",
+ "reviewed": true
+}

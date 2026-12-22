@@ -1,0 +1,18 @@
+{
+ "no": 306,
+ "lesson": 197,
+ "name": "unsentorder",
+ "title": "Her scan is normal, but her leg won't move. Which one is right?",
+ "text": "Her scan is normal. Her leg won't move. Which one is telling the truth?\nFollow the wire. Brain. Spine. Nerve. Muscle. Nothing is cut.\nBut a wire isn't enough. To move a leg, the brain has to launch the order. And in her, the launch keeps failing. She really tries. And nothing sets off.\nNow watch this. She lies on her back. My hand goes under the heel of the weak leg. Push down, I say. Nothing.\nThen I ask her to lift the other leg, against my other hand. And the weak heel presses down, on its own. When one leg lifts, the other pushes, without being asked.\nSo she's faking? No. She isn't doing this on purpose. It's called functional neurological disorder. After a proper work up, this sign points to it. Not the scan alone.\nSo show her, gently. That leg still has power. Tell her it's real, and that it has a name. Then physiotherapy, and for some, talking therapy.\nThe scan told the truth. So did she.",
+ "story": "Hook: a scan sheet snaps onto a light box, NORMAL, and at 0.4 s a young woman in hijab on a bed grips her knee; the leg stays still. Travel along one gold line: brain, down the spine, out the nerve, to the thigh. The line is whole. At the launch point a spark swells, shivers and sinks back. Bedside test, side view, sides must stay the same: RIGHT leg weak, examiner's hand under the RIGHT heel, a small pressure dial on that hand reads zero when she pushes. She lifts the LEFT leg against the other hand and the dial under the RIGHT heel jumps, with a spark running down a second, lower road. Score: that dial. Card crossed out: SHE'S FAKING. The doctor shows her the dial. Parallel bars, first step. End: spark at the launch point, back to the light box, loop.",
+ "facts": [
+  "symptoms unconscious, real, not faked -> cards.som-definition-08",
+  "brain networks work differently without structural damage; physical therapy and psychotherapy are main treatments -> https://www.ninds.nih.gov/functional-neurologic-disorder",
+  "Hoover's sign -> cards.som-diagnosis-05",
+  "automatic hip extension when the other hip flexes; showing it can support recovery if done kindly -> https://litfl.com/wp-content/uploads/2019/07/Pract-Neurol-2001-Stone-50-3.pdf",
+  "full work-up first, then positive signs -> sum.196-s2-09",
+  "legitimate diagnosis, validate; CBT for some -> sum.196-s2-10"
+ ],
+ "note": "'Points to it' rather than 'proves it': Hoover's sign can coexist with organic disease and cannot by itself separate feigning.",
+ "reviewed": true
+}

@@ -1,0 +1,19 @@
+{
+ "no": 230,
+ "lesson": 150,
+ "name": "quietcell",
+ "title": "She feels wonderful. So why test a few of her cells?",
+ "text": "Nothing hurts. She's thirty four, and she feels wonderful. So why does anyone want a few of her cells?\nBecause of a virus she may have met years ago. It's common, and it's called H.P.V. It gets into a cell at the neck of her womb. Most of the time, the body clears it, in a year or two. She would never know.\nBut sometimes, it stays. It rewrites the cell's instructions. The cell divides. Its copies divide. And slowly, layer by layer, they take over the lining.\nNo pain. No bleeding. It usually takes fifteen to twenty years to become a cancer.\nThat silence is the danger. It's also the chance. All that time, it can be found, and watched, or removed.\nSo if she waits for a symptom, she may be waiting too long.\nIn Abu Dhabi, the test starts at twenty five, and runs to sixty five. At least every five years. A small brush. A few minutes.\nShe feels wonderful. That's exactly the right day to look.",
+ "story": "Hook: a smiling woman in hijab closes her front door, a calendar page snaps down in front of her: TEST DUE. No exam scene; the brush is shown only against the tissue. Travel into the cervix (womb silhouette, cervix is the narrow lower end) and down to its lining, a brick wall of cells. A small round virus enters one cell at the base. First version: the body clears it, wall clean. Second version: it stays, the nucleus darkens, copies fill the wall from the bottom layer to the top. Score: a YEARS counter running to 15 to 20 beside a SYMPTOMS bar that stays at zero. The floor under the wall holds: NOT CANCER YET. Card crossed out: NO SYMPTOMS, NO TEST. Brush lifts a few cells, lamp glows, the dark patch is removed. Card: 25 TO 65, EVERY 5 YEARS. End: her front door again, loop.",
+ "facts": [
+  "Screening looks for precancer in women without symptoms -> cards.cvx-definition-02",
+  "Most HPV clears in a year or two, the danger is persistence -> cards.cvx-patho-06",
+  "HPV is common -> WHO HPV fact sheet, basic textbook",
+  "CIN: abnormal cells replace more and more of the lining -> cards.cvx-definition-08",
+  "Invasive cancer usually takes 15 to 20 years -> cards.cvx-c21-05",
+  "Low grade is observed, high grade is excised -> cards.cvx-management-11, cards.cvx-management-02",
+  "Abu Dhabi: 25 to 65, HPV DNA test, at least every 5 years -> sum.149-s2-01"
+ ],
+ "note": "UAE figure used (Abu Dhabi DoH 2025). 'Watched or removed' because low-grade change is observed, not treated. Review: tense fixed, so it does not state that she is infected.",
+ "reviewed": true
+}

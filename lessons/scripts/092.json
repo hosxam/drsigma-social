@@ -1,0 +1,18 @@
+{
+ "no": 92,
+ "lesson": 63,
+ "name": "doorframe",
+ "title": "He Keeps Bumping Into Door Frames. His Glasses Are Fine.",
+ "text": "That's the third door frame this week. But he reads the whole eye chart. What isn't he seeing?\nCover the outer edge of each eye. That's his world. And he hasn't noticed.\nGo in behind the eyes. Two cables run back towards the brain. And here, they meet, and half of the wires cross over. The wires that cross are the ones that carry the outer view. From both sides.\nJust underneath sits a gland, the size of a pea. The pituitary. In him, something is growing on it. It pushes up. And right above it, is that crossing.\nThe edges go dark. Left and right.\nNew glasses? They sharpen the middle. His middle is perfect.\nSit in front of him. Wiggle a finger, out at the side. Does he see it?\nBoth outer sides gone? Scan the pituitary. And check his prolactin, because one common type can shrink with a tablet. If his sight is fading fast, call the surgeon.\nNow he turns his head at every door.",
+ "story": "Hook: a man walks through a doorway and his shoulder thumps the frame at 0.3 seconds; the frame slides out of a black edge he could not see. Point of view shot: both outer edges of the picture fade to dark, the centre stays sharp. Travel behind the eyes, seen from above: two optic nerves meet at the chiasm; the inner (nasal) wires cross, the outer ones stay on their own side. Side view: the pituitary hangs in its bony saddle directly under the chiasm; a smooth growth swells upward and bends the crossing. Crossing wires dim, uncrossed wires stay lit. Score: a two-eye VISUAL FIELD chart whose outer halves go black. Cream card crossed out: HE NEEDS NEW GLASSES, beside a perfect eye chart. Finger-wiggle test, then MRI side slice with the mass, prolactin tube. End: he reaches the next door and turns his head, loop.",
+ "facts": [
+  "Chiasm above the pituitary; compression gives bitemporal hemianopia -> cards.pit-presentation-02",
+  "Bumping into things on both sides, headaches -> cards.pit-presentation-01",
+  "Pituitary tumours commonest cause of chiasm compression in adults -> cards.prolac-s2-add01",
+  "MRI with contrast -> cards.pit-diagnosis-07",
+  "Check prolactin; cabergoline shrinks prolactinoma; surgery for rapidly progressive visual loss -> cards.pit-presentation-09, cards.prolac-s4-add01, cards.pit-management-cl1",
+  "Nasal retinal fibres cross and carry the outer field -> basic anatomy"
+ ],
+ "note": "",
+ "reviewed": true
+}

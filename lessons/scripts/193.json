@@ -1,0 +1,19 @@
+{
+ "no": 193,
+ "lesson": 132,
+ "name": "softscream",
+ "title": "She's screaming, but her belly is soft. Why is that worse?",
+ "text": "She's screaming. But her belly is soft. So everyone relaxes. Should they?\nStart in her heart. For years, it has beaten out of rhythm. The top chambers only quiver. So blood sits in a corner, and sets. And this morning, a piece let go.\nRide with it. Down the biggest artery in the body. Then a turn, into the branch that feeds the gut. The pipe narrows. And the clot jams.\nBeyond it, the bowel is starving. That's the scream.\nNow press on her belly. Soft. Because your hand can only feel trouble once it reaches the outer wall. And it hasn't. Not yet.\nSo soft doesn't mean safe. It means you may still have time. But bowel can start to die after just six hours. And when her belly turns hard, that's the bowel dying.\nHer lactate is normal? That can rise late, too.\nHuge pain, soft belly, irregular pulse. Don't watch her. Get a C.T. angiogram, now. And call the vascular surgeon.\nHer belly is whispering. Believe the scream.",
+ "story": "Hook: an older woman in hijab folds on a trolley, a doctor's hand presses her belly and it sinks in like a cushion, PAIN bar slams to full. Travel into the heart: left atrium quivering, a clot in the small side pocket (left atrial appendage), it breaks off. Ride it: left ventricle, up over the arch, down the aorta, forward turn into the superior mesenteric artery, jam. Bowel loops beyond it fade from pink to dusky (clean, no gore) from the inner lining outward. Score: two bars side by side, PAIN full, BELLY SIGNS near zero, plus a clock to 6 H. When the dusky colour reaches the outer wall, the belly goes hard. Cards crossed out: SOFT BELLY, NOT SERIOUS and NORMAL LACTATE. CT angiogram lights the artery with a sharp cut-off. End: the hand presses the soft belly again, loop.",
+ "facts": [
+  "Severe pain with minimal findings, embolic source most often AF, urgent CT angiography -> sum.131-s2-09, cards.sab-presentation-05",
+  "Embolus from the heart is the leading cause -> cards.sab-patho-09",
+  "Early gut is starving, not yet inflamed; peritonitis comes when bowel is dying -> cards.sab-presentation-02",
+  "Necrosis can start as soon as 6 hours after symptoms -> cards.sab-c21-07",
+  "Lactate rises late, a normal one does not clear her -> cards.sab-presentation-07, cards.sab-c21-15",
+  "Vascular surgical input -> sum.131-s2-10",
+  "Soft belly is the trap -> cards.sab-presentation-13"
+ ],
+ "note": "Review: lesson says necrosis can start as soon as 6 hours after symptoms, not within them.",
+ "reviewed": true
+}

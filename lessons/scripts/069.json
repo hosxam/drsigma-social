@@ -1,0 +1,18 @@
+{
+ "no": 69,
+ "lesson": 43,
+ "name": "hungrycity",
+ "title": "A seizure on the floor. Why is the medic pricking a finger?",
+ "text": "She's on the floor of the supermarket, shaking. Someone shouts, get her a brain scan. So why is the medic pricking her finger?\nThink of the brain as a city that runs on sugar. It has almost no storage. It lives on deliveries, minute by minute, through the blood.\nNow the deliveries slow down. She sweats. She's confused. The lights flicker. And then whole districts start firing at once, out of control. That's the seizure.\nFrom the outside, it looks like any other. The same fall. The same jerking. But a scanner is a long way off, and the city is starving now.\nA drop of blood takes seconds. If the sugar is low, put it back, straight into the vein. No line yet? Glucagon, by injection. And nothing in her mouth. She can't swallow safely.\nAnd this isn't epilepsy. It was a hungry brain.\nSugar normal? Keep looking. And at five minutes of shaking, she needs a benzodiazepine.\nGet the scan, if she needs one. But first, get the finger.",
+ "story": "Hook: shopping basket hits the floor, oranges roll, a woman in a hijab lies on her side with her arm trembling, face turned away, dignified (0.4 s). A bystander points off screen, a medic kneels and takes her finger. Place: a night city shaped like a brain, seen from above; small sugar trucks drive in along glowing arteries. Trucks thin out, street lights flicker, then districts flash together in waves. Score: SUGAR gauge falling, plus a seizure clock running to 5 MIN. Split screen: long corridor to a scanner against one drop on a strip, seconds. Card crossed out: SCAN HER NOW. Low reading, no number: LOW. Glucose into a vein, trucks return, lights steady. Small icons: glucagon injection, crossed-out juice cup. Second branch, SUGAR NORMAL: ECG, bloods, benzodiazepine at five minutes. End: city calm, a hand picks up an orange, it drops again, loop.",
+ "facts": [
+  "Fingerprick glucose before CT -> cards.epi-diagnosis-01; first seizure order -> cards.epi-diagnosis-cl4",
+  "Brain depends on blood glucose with little store -> basic physiology",
+  "Provoked seizure from low glucose is not epilepsy: fix the trigger -> cards.epi-definition-04, cards.epi-definition-01",
+  "Nothing by mouth, glucagon if unresponsive -> https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/",
+  "IV glucose for severe hypoglycaemia -> standard treatment, JBDS guideline https://www.mkuh.nhs.uk/wp-content/uploads/2021/03/JBDS_HypoGuideline_4th_edition_FINAL.pdf (listed in search, not opened)",
+  "Benzodiazepine at 5 minutes -> sum.42-s2-25, sum.42-s2-26"
+ ],
+ "note": "Patient changed to a woman, so the card should read SCAN HER NOW.",
+ "reviewed": true
+}

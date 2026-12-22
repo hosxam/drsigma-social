@@ -1,0 +1,18 @@
+{
+ "no": 245,
+ "lesson": 156,
+ "name": "slackhammock",
+ "title": "She leaks when she laughs. Why won't a bladder tablet fix it?",
+ "text": "She laughs at a joke, and she leaks. Her friend has a tablet for that. So why won't it work for her?\nUnder the bladder, there's a hammock. It's made of muscle, from the front of the pelvis back to the tailbone. And the pipe from the bladder runs down through it.\nWhen she laughs, her belly pushes down on the bladder. Hard, and all at once. At that moment, the hammock should tighten, and help hold the pipe shut.\nHers was stretched by childbirth. So it sags, and a little slips out. That's stress incontinence.\nHer friend has the other kind. A bladder that squeezes too early. That's the squeeze a tablet can calm. But this bladder isn't squeezing.\nSo train the hammock. With a trained teacher, for at least three months. And tighten it, just before you cough.\nCheck a urine sample first. And blood in it, or leaking all day long? That needs a different search.\nIt's common. It's treatable. And she doesn't have to stop laughing.",
+ "story": "Hook: two friends in hijab at a cafe table burst out laughing (0.4 s), one stops, crosses her knees, eyes to the side; nothing wet is shown. Travel into the pelvis, side view, clean and anatomical: pubic bone in front, bladder behind it, womb above and behind, tailbone at the back, muscle hammock slung between, the short pipe passing down through it. A laugh is a wave pushing down from above. Healthy: hammock snaps tight, pipe closes. Hers: hammock sags, pipe opens, one drop. Score: PUSH bar against HOLD bar. Split view: friend's bladder wall squeezes by itself, tablet beads calm it; the same beads land on a bladder that is already calm, nothing changes. Card crossed out: BLADDER PILLS. Calendar 3 MONTHS, hammock thickens step by step, HOLD rises. Urine dipstick chip. End: next joke, hammock snaps tight, laugh again.",
+ "facts": [
+  "Weak support cannot hold a sudden pressure rise; childbirth a main cause -> cards.mnp-c21-09",
+  "Stress versus urgency -> cards.mnp-c21-18, cards.mnp-c21-10",
+  "Supervised pelvic floor training at least 3 months -> cards.mnp-management-23",
+  "Anticholinergic is for urgency, after bladder training -> cards.mnp-management-30, cards.mnp-s4-aud02",
+  "Dipstick; haematuria and continuous leakage are red flags -> sum.155-s2-09, sum.155-s2-11",
+  "Sling from tailbone to pubic bone, contracts on cough, tighten before coughing -> https://oxfordhealth.nhs.uk/leaflets/title/womens-guide-to-the-pelvic-floor-muscles/"
+ ],
+ "note": "",
+ "reviewed": true
+}

@@ -1,0 +1,18 @@
+{
+ "no": 242,
+ "lesson": 155,
+ "name": "latebubble",
+ "title": "A 5 cm cyst at 23, and the best plan is to do nothing. Really?",
+ "text": "She's twenty three. There's a five centimetre cyst on her ovary. And the right treatment is nothing. How can that be safe?\nEvery month, her ovary grows a small bubble of fluid, with an egg inside. A follicle. It swells, it lets the egg go, and it shrinks away.\nThis month, one of them just kept growing. That's her cyst. It's a normal job, running late.\nOn ultrasound it looks like a soap bubble. A thin, smooth wall. Nothing solid. No blood flow inside. That's a simple cyst, and it's almost always harmless.\nCut it out? That's surgery, for something that usually leaves by itself. A needle? It fills up again. The pill? It won't shrink it.\nBefore menopause, five centimetres or less, leave it. Bigger, up to ten, scan again in eight to twelve weeks. Solid parts, or even bigger? Refer her.\nAnd tell her one thing. Sudden, severe pain means come back now.\nOtherwise, give it a few months. The best treatment was nothing. And soon, that's usually what's left.",
+ "story": "Hook: an ultrasound screen, a black circle blooms on it, callipers snap to 5 CM; young woman in hijab, eyes wide (0.4 s). Travel to the ovary beside the womb: small follicles like bubbles under the surface. Month one: a bubble swells, opens, a tiny egg drifts to the tube, the bubble shrinks. Month two: one bubble keeps swelling. Score: SIZE ruler in centimetres with a line at 5, plus a calendar. Close-up of the cyst: clear fluid, thin smooth wall, a magnifier ticks NOTHING SOLID, NO FLOW. Card crossed out: CUT IT OUT, with scalpel, needle and pill strip pushed away one by one; the needled cyst refills. Three doors: UP TO 5 LEAVE IT, OVER 5 RESCAN 8 TO 12 WEEKS, SOLID PARTS OR 10 AND OVER REFER. Red phone: SUDDEN PAIN, COME BACK. Calendar flips, bubble shrinks. End: clear screen, then the black circle blooms again.",
+ "facts": [
+  "Functional cyst: a follicle keeps growing -> cards.ovn-c21-01; usually resolves on its own -> cards.ovn-patho-02",
+  "Simple cyst: thin smooth wall, no solid parts, no flow, almost always benign -> cards.ovn-c21-02",
+  "Premenopausal: 5 cm or smaller nothing more; over 5 and under 10 cm rescan in 8 to 12 weeks -> cards.ovn-management-02, cards.ovn-management-11b",
+  "Aspiration recurs, the pill has no effect -> cards.ovn-management-06",
+  "Complex or suspicious: refer; pain: act -> cards.ovn-management-32, cards.ovn-complications-12",
+  "Follicle normally shrinks after releasing the egg and can enlarge if it does not -> https://www.msdmanuals.com/home/women-s-health-issues/noncancerous-gynecologic-abnormalities/noncancerous-ovarian-growths"
+ ],
+ "note": "Exactly 5 cm sits on the line: the lesson says no action (O-RADS), while MSD would rescan. Lesson card ovn-patho-02 says the follicle grows after egg release; MSD says it is when no egg is released. Worth checking; the script avoids the point. Review: the plan had no answer for cysts of 10 cm or more; now referred (the rescan band in the lesson stops under 10 cm).",
+ "reviewed": true
+}

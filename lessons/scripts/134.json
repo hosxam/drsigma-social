@@ -1,0 +1,19 @@
+{
+ "no": 134,
+ "lesson": 100,
+ "name": "honeycrust",
+ "title": "Honey-coloured crusts under her nose. Why not give her a tablet?",
+ "text": "Three little crusts under her nose, the colour of honey. So why not give her an antibiotic to swallow?\nShe's four. She has no fever, and she's busy drawing on the wall.\nGet close to one crust. Bacteria, usually staph, have slipped into the top layer of her skin. It's thinner than paper. They lift it into a blister. It bursts, and the fluid dries.\nSo where is the enemy? Right there, on the surface.\nNow follow the medicine she swallows. Through the stomach. Into the blood. Down to her toes, and past every friendly germ in her gut. And only a little of it ever gets to her nose.\nAn antibiotic ointment lands on the target. Five to seven days. And don't give both.\nWhen does she need to swallow one? If there are a lot of patches, or big blisters. If she's unwell, or her defences are weak.\nIt's called impetigo. It's catching, so wash those hands.\nThree small spots, on the outside. Treat them from the outside.",
+ "story": "Hook: a wax crayon squeaks across a wall, a small girl spins round at 0.3 s and three honey-gold crusts catch the light under her nose. She is cheerful. No hijab needed, she is four. Zoom into one crust: skin in cross-section, the top layer thin as a sheet, clusters of round gold staph just beneath it. They lift the sheet, clear blister, it pops, fluid dries to amber. Scale marker: deeper layers untouched. Split journey: a large capsule falls through stomach, gut (friendly germs scatter), bloodstream, toes, and one last bead reaches the nose. Score: ON TARGET bar, almost empty for the capsule, full for one dab of ointment. Card crossed out: ORAL ANTIBIOTICS FOR ALL. Then a second card, not crossed: MANY PATCHES, BIG BLISTERS, UNWELL. Hands under a tap. Crusts fade over a small day counter, 5 to 7. End: clean nose, the crayon squeaks again, loop.",
+ "facts": [
+  "impetigo is an epidermal infection, usually staph and or strep, highly contagious -> cards.sin-definition-04",
+  "vesicles rupture into honey crust -> cards.sin-presentation-02",
+  "localised: topical antibiotic, 5 to 7 days -> cards.sin-management-02",
+  "never combine topical and oral -> cards.infect-s4-add01",
+  "oral for numerous lesions, immunocompromise -> cards.sin-management-02",
+  "oral for bullous or unwell -> cards.sin-management-04b",
+  "an oral drug spreads through the whole body and gut flora -> basic pharmacology"
+ ],
+ "note": "Follows the lesson's newest line (AFP 2026, topical antibiotic). The older NICE 2020 line starts with hydrogen peroxide cream.",
+ "reviewed": true
+}

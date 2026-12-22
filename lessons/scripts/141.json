@@ -1,0 +1,17 @@
+{
+ "no": 141,
+ "lesson": 105,
+ "name": "sofachildren",
+ "title": "He sees children on the sofa. Why could the usual drug harm him?",
+ "text": "There are three children on his sofa. Only he can see them. So why could the drug for visions be the worst thing to give him?\nWatch him for a week. One day he's sharp. The next, he's lost for hours. He's stiff, he shuffles, and at night he fights in his dreams.\nGo into his brain cells. Small clumps of protein are sitting in them. Lewy bodies. Some are where he thinks. Some are where he moves. And there, dopamine, the oil of movement, is down to the last drops.\nThen somebody gives him haloperidol. It blocks dopamine. So even the last drops can't get in. And he can lock up, from head to foot.\nSo first, look at the pattern. Dementia, with good days and bad days, visions, and stiffness? Think Lewy body.\nIs he in pain? Is there an infection? Fix that first. If he needs a medicine, donepezil or rivastigmine can help.\nThe children are still on the sofa. They don't scare him. Let them sit.",
+ "story": "Hook: an older man offers a plate of dates to an empty sofa; three soft, translucent children flicker into view and out (0.4 s). Calm, warm living room, nothing spooky. His week as seven windows, some bright, some foggy; he shuffles, stooped; at night his blanket jumps. Travel into the brain: neurons with round pale clumps INSIDE the cell bodies, in the cortex and in a dark band in the brainstem (substantia nigra). Dopamine as golden oil drops landing in cups on the next cell. Score: DOPAMINE gauge, already low. Haloperidol tablets sit in the cups like lids; drops bounce off; his whole body stiffens, colour drains to grey, hand frozen above the plate. Card crossed out: HALOPERIDOL. Rewind: tablets lift off, he moves. Checklist: pain, infection. Then a gentler medicine box. His daughter in hijab sits beside him. End: the plate is offered, children flicker.",
+ "facts": [
+  "Core features: fluctuating cognition, visual hallucinations, REM sleep behaviour disorder, parkinsonism -> cards.dem-presentation-08",
+  "Lewy bodies are protein clumps inside neurons, also in the substantia nigra -> cards.dem-patho-06a",
+  "Haloperidol can worsen movement and cause severe sensitivity reactions; look for pain and delirium first -> cards.dem-management-09, cards.dem-presentation-08b",
+  "Donepezil or rivastigmine offered -> sum.104-s2-13",
+  "Haloperidol blocks dopamine receptors; dopamine is reduced in the nigra -> basic pharmacology"
+ ],
+ "note": "Wording kept to 'can lock up': the reaction is a risk, not certain in every patient.",
+ "reviewed": true
+}

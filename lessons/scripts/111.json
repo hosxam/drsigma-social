@@ -1,0 +1,19 @@
+{
+ "no": 111,
+ "lesson": 80,
+ "name": "floorhole",
+ "title": "One needle could give the answer. So why could it kill her?",
+ "text": "One needle in her back could give the answer. So why could it kill her?\nShe's thirty. Fever, a stiff neck, and a headache that won't let go. The infection is in the fluid around her brain. That fluid runs down her spine. A few drops, from low in the back, can name the germ. In most patients, that's safe.\nBut she's hard to wake. And one eye won't follow.\nHer skull is a closed box, and the brain inside is swelling. There's one big hole, in the floor.\nNow open a tap at the bottom. The pressure below drops. The pressure above doesn't. So the brain slides down, into the hole. Right where her breathing is controlled.\nWith danger signs, the needle waits. Very drowsy. A stuck eye. A first seizure. One weak side. Weak immunity. Scan before you tap.\nBut treatment doesn't wait. Take blood, and give the antibiotic, within the hour.\nNo danger signs? Skip the scan.\nThe needle was never the problem. It was the pressure above it.",
+ "story": "Hook: a clean needle tip touches the low back (side view, clothed drape, no wound) at 0.3 s, and high above, the brain drops one notch. Place: a side section of head and spine as one connected column of blue fluid, tap at the bottom. Woman in hijab, eyes half shut, one eye not turning outward. Swelling in baked steps: brain fills the box, fluid spaces shrink. Tap opens: lower pressure bar falls, upper bar stays high, brain slides into the opening in the skull floor beside the brainstem. Score: two PRESSURE bars, ABOVE and BELOW. Cream card crossed out: NEEDLE FIRST. Then order tiles: 1 BLOOD, 2 ANTIBIOTIC, 3 SCAN, 4 NEEDLE, with a clock under 1 H. Anatomy: needle in the lower lumbar spine, well below the end of the cord; herniation at the skull base. End: rewind, brain back in place, needle hovering over the back, loop.",
+ "facts": [
+  "Fever, headache, stiff neck, altered consciousness -> sum.79-s2-01, cards.cns-presentation-02",
+  "LP can push the brain down through the skull in the wrong patient -> cards.cns-diagnosis-01, sum.79-s2-17",
+  "Bacterial meningitis: the brain swells; herniation is the commonest acute cause of death -> cards.cns-patho-04b",
+  "Scan first and hold LP for GCS under 10, focal signs, cranial nerve palsy, papilloedema, new adult seizure, severe immunocompromise -> cards.cns-diagnosis-04",
+  "Do not routinely scan before LP -> sum.79-s2-01",
+  "Blood cultures, IV antibiotics within 1 hour -> sum.79-s2-02, cards.cns-management-02",
+  "CSF surrounds brain and spinal cord; breathing centres sit in the brainstem at the skull opening -> basic anatomy"
+ ],
+ "note": "Rule sharpened: 'treat now' made explicit (blood, antibiotic within the hour), and a line added that without danger signs no routine scan is needed, per lesson. Review: danger signs completed with cranial nerve palsy and immunocompromise (lesson cards.cns-diagnosis-04), because the script then says to skip the scan if there are none.",
+ "reviewed": true
+}

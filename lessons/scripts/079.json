@@ -1,0 +1,17 @@
+{
+ "no": 79,
+ "lesson": 51,
+ "name": "meltingline",
+ "title": "He feels fine. Why is the nurse running for calcium?",
+ "text": "He walked in on his own. He's telling the nurse a joke. So why is she running for the calcium?\nHe missed his dialysis. Healthy kidneys throw out potassium. His can't. So it piles up in his blood.\nNow look at one heart cell. It's a tiny battery, with potassium packed inside, and very little outside. Fill up the outside, and it can't hold its charge. The signal drags.\nHe can't feel that. But the tracing can. First, the T waves rise into sharp tents. Then the beats grow wide. Then the whole line melts into one slow wave. And after that, it can stop.\nNo symptoms, so it can wait? High potassium is usually silent, until the rhythm goes.\nSo calcium first. It doesn't remove any potassium. It steadies the heart, for half an hour at most. Insulin with glucose pushes potassium into the cells. Then a binder, or dialysis, takes it out. And check again, because it creeps back.\nHe's finishing his joke. Good. That's the calcium talking.",
+ "story": "Hook: man in a chair laughing mid-joke; behind him the monitor's T waves shoot up into sharp tents, a nurse in hijab spins and runs (0.4 s). Calendar: DIALYSIS, one day missed. Travel to a kidney with its potassium gate shut, purple beads piling up in the blood. Then one heart muscle cell as a battery: beads packed inside, few outside; the outside fills, the charge meter sags, the spark crawls. Score: the ECG strip, always visible, in this order: tall narrow T waves, P wave gone and wide QRS, sine wave. Freeze before a flat line. Card crossed out: NO SYMPTOMS, IT CAN WAIT. Steps: 1 CALCIUM, shield over the cell, bead count UNCHANGED, half hour timer; 2 INSULIN WITH GLUCOSE, beads move into cells; 3 OUT, binder or dialysis; 4 CHECK AGAIN. Strip narrows back. End: he reaches the punchline, tents rise.",
+ "facts": [
+  "Potassium is usually silent until an arrhythmia -> cards.pot-def-05; skipped dialysis, looks fine -> cards.pot-def-01",
+  "ECG order: peaked T waves, wide QRS, sine wave, then VF or asystole -> cards.pot-dx-04",
+  "Calcium first for any ECG change; works in minutes, does not lower potassium, lasts 20 to 30 minutes -> sum.50-s2-02, cards.pot-mgmt-04",
+  "Insulin with glucose shifts, binder or dialysis removes -> sum.50-s2-02; recheck for rebound -> cards.pot-comp-04",
+  "High outside potassium partly depolarises the cell and slows conduction -> basic physiology"
+ ],
+ "note": "",
+ "reviewed": true
+}

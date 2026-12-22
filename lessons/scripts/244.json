@@ -1,0 +1,18 @@
+{
+ "no": 244,
+ "lesson": 156,
+ "name": "falsefire",
+ "title": "The Office Is Freezing. Why Is She On Fire?",
+ "text": "The office is freezing. Everyone's in a jacket. So why is she fanning herself with a folder?\nDeep in the brain, there's a thermostat. Next to it, nerve cells that can shout, too hot. For years, one hormone kept them calm. Oestrogen.\nShe's fifty one now. The hormone is dropping. And those cells get jumpy.\nOne shouts. The thermostat believes it.\nThe vessels in her skin fly open. Sweat pours out. Her body is fighting a fire that was never there.\nIs it a fever? No. In a fever, the body holds on to heat. She's throwing hers away. That's a hot flush.\nIf it's ruining her sleep, giving the hormone back works best. But ask first. Breast cancer, or a clot before? Hormones may not suit her. Other treatments exist. And does she still have her womb?\nOestrogen alone makes the lining grow. So with a womb, she needs a second hormone to protect it. Without one, usually oestrogen alone.\nThe office is still freezing. Now she'd like her jacket back.",
+ "story": "Hook: cold office, colleagues in jackets; at 0.3 s a woman in hijab flushes red and a folder starts flapping. Travel: into the hypothalamus, a small control room at the base of the brain with a wall thermostat and a row of nerve cells beside it. Gold oestrogen beads rest on the cells like hands on shoulders. Beads thin out, cells start to twitch, one hits TOO HOT. Thermostat needle jumps although the room gauge stays normal. Skin cutaway: vessels open wide, sweat glands pour. Score: two gauges, BRAIN SAYS (jumps) and REAL TEMPERATURE (flat). Cream card IT'S A FEVER crossed out: split picture, fever holds heat in, flush lets it out. Small card first: BREAST CANCER OR A CLOT BEFORE? ASK. Then two doors: WITH A WOMB, two hormone beads, the second one keeps the lining thin; NO WOMB, one bead. Cells settle. End: her face cools, she reaches for her jacket, folder rests on the desk, loop.",
+ "facts": [
+  "flushes come from vasomotor instability and oestrogen loss -> 156 cards.mnp-patho-04, cards.mnp-patho-02",
+  "nerve cells beside the thermostat become overactive when oestrogen falls and trigger skin vasodilation and sweating -> https://pmc.ncbi.nlm.nih.gov/articles/PMC12051537/",
+  "fever raises the set point and conserves heat; a flush loses heat -> basic physiology",
+  "HRT most effective for bothersome flushes -> 156 cards.mnp-management-02",
+  "womb: oestrogen plus progestogen to protect the lining; total hysterectomy: oestrogen alone -> 156 cards.mnp-management-05",
+  "alternatives exist if HRT unsuitable -> 156 cards.mnp-s4-add01"
+ ],
+ "note": "'Usually' oestrogen alone without a womb, because after hysterectomy for endometriosis the lesson prefers combined HRT (cards.mnp-c21-24). Review: Added the missing safety question before HRT: breast cancer or a clot (lesson mnp-management-14, mnp-c21-28). 'May not suit': a patch can still be considered with clot risk.",
+ "reviewed": true
+}

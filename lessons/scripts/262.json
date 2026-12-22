@@ -1,0 +1,19 @@
+{
+ "no": 262,
+ "lesson": 165,
+ "name": "slowdoor",
+ "title": "She's been 5 cm for four hours. Why isn't she stuck?",
+ "text": "Five centimetres. Four hours later, still five. So why isn't she stuck?\nGo down to the door of the womb. When labour starts, that door is long, thick, and closed. Before it can open, it has to soften, and thin out. That's real work, and the number on the chart hardly moves.\nThen the contractions find their rhythm. They pull the door up, around the baby's head. That's the fast part. And it doesn't start at the same number for every woman.\nSo one flat line isn't a reason to operate. If mother and baby are well, it's a reason to look again. In two hours.\nIs the womb squeezing hard enough? How is the baby lying? Is there room?\nLess than one more centimetre? Now it's a delay. A senior doctor examines her. They may break the waters, or start a drip to strengthen the contractions. A caesarean comes later, if at all.\nTwo hours pass. Seven centimetres. The door was never stuck. It was getting ready.",
+ "story": "Hook: a round dial marked 5 CM drops in and its needle stays frozen at 0.3 s while a wall clock spins four hours. Woman in hijab on a labour bed, calm, midwife beside her. Travel down to the cervix, clean cutaway: a long thick collar below the baby's head (head down). Baked steps: collar softens, shortens, thins, while the CM dial barely moves. Then the womb wall squeezes from the top and draws the collar up around the head. Score: CM dial plus a steady baby heart trace, both always visible. Three women's dials speed up at different numbers. Card crossed out: CAESAREAN NOW. Clock: LOOK AGAIN, 2 HOURS. Icons: SQUEEZE, BABY, ROOM. Branch card UNDER 1 CM = DELAY, senior doctor walks in, waters, drip. End: needle jumps to 7, dial resets to 5, loop.",
+ "facts": [
+  "Slow latent phase then faster active phase; NICE 4 cm, WHO 5, ACOG 6 -> cards.lab-definition-02",
+  "Cervix softens and thins in the latent phase -> cards.lab-s3-add01",
+  "Slower rate alone is not a reason to intervene; before 5 cm labour may not speed up -> cards.lab-definition-11",
+  "Recheck 2 hours later; under 1 cm more = delay -> sum.164-s2-05, cards.lab-c21-04",
+  "First-time mother at 5 cm, reassuring trace: not confirmed arrest, reassess -> cards.lab-s0-aud02",
+  "Power, passenger, passage -> cards.lab-patho-02",
+  "Delay: obstetric review, amniotomy, oxytocin; caesarean reviewed later -> sum.164-s2-06, sum.164-s2-07"
+ ],
+ "note": "Under NICE 5 cm is already established labour (from 4 cm), so four flat hours IS suspected delay. Rule changed from 'check the stage' to 'look again in 2 hours before calling it a delay'.",
+ "reviewed": true
+}

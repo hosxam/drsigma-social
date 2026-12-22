@@ -1,0 +1,19 @@
+{
+ "no": 170,
+ "lesson": 122,
+ "name": "chairwire",
+ "title": "He fell asleep in a chair. So why won't his hand lift?",
+ "text": "He fell asleep in a chair. So why won't his hand lift this morning?\nHe can touch his thumb to his little finger. But the hand just hangs, like a wet flag.\nFollow the wire. One nerve leaves the armpit, and winds around the upper arm bone. Just nerve, on bone.\nLast night, that arm hung over the back of the chair. The edge pressed in, for hours. He slept too deeply to feel it.\nSo the wire isn't cut. It's bruised. The order leaves his brain, reaches that spot, and stops.\nHe's sure it's a stroke. But his face is even, and his speech is clear. And there's one numb patch, on the back of the hand, by the thumb. That's one nerve. The radial. Not sure? Call an ambulance.\nKeep the pressure off. Keep the hand moving. Check him again. A bruised nerve usually comes back, in six to eight weeks.\nA torn nerve is different. That needs a surgeon.\nHe woke up hours ago. His hand is still asleep.",
+ "story": "Hook: a man in an armchair at dawn lifts both arms at 0.3 s; one hand rises, the other flops down. Place: inside the upper arm, a gold nerve spiralling round the BACK of the humerus. Arm over the wooden chair back, edge presses, nerve flattens between wood and bone in baked steps, clock runs. Orders shown as light pulses from the brain: they reach the squeeze and go out. Score: SIGNAL chip at the wrist, 0 to full. Then the hand map: small numb patch glows on the back of the hand between thumb and index; thumb still meets little finger. Cream card crossed out: IT'S A STROKE (face even, speech clear beside it). Calendar runs 6 to 8 WEEKS, sheath plumps up, pulses pass, hand lifts. Short aside: cut nerve, surgeon's light. Same arm throughout. End: he dozes off in the chair, arm slides over the back, loop.",
+ "facts": [
+  "Radial nerve pressed on the humerus by sleeping with the arm over a chair -> cards.snv-s1-add01",
+  "Wrist and finger extensors weak, numb dorsal first web space -> cards.snv-presentation-04c",
+  "Thumb opposition still works -> cards.snv-s2-add03",
+  "Neurapraxia: bruised, conduction blocked, not permanently injured -> cards.snv-definition-02",
+  "Complete recovery in about 6 to 8 weeks; watch with serial exams and graded physiotherapy -> cards.snv-patho-09b, cards.snv-management-03b",
+  "Torn nerve does not heal alone, needs a surgeon -> cards.snv-definition-02, cards.snv-management-07",
+  "Radial nerve winds behind the humerus -> basic anatomy, cards.snv-patho-08c"
+ ],
+ "note": "Rule narrowed: only bruised nerves recover on their own, so the torn nerve exception is spoken. Review: a small stroke can also cause an isolated wrist drop (https://pmc.ncbi.nlm.nih.gov/articles/PMC7802476), so doubt now means an ambulance.",
+ "reviewed": true
+}

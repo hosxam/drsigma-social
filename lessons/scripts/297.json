@@ -1,0 +1,17 @@
+{
+ "no": 297,
+ "lesson": 190,
+ "name": "firstdomino",
+ "title": "Everyone's Heart Stops. So Why Can't You Write That?",
+ "text": "Everyone who dies has a heart that stopped. So why can't you write that on the form?\nIt's two in the morning. A young doctor picks up the pen. Cause of death. Cardiac arrest. Done.\nBut read it again. It says, he died, because he died.\nThink of a row of dominoes. The last one to fall is the one you saw. But something pushed the first. That's what the form is asking for.\nSo walk back along the row. He died of sepsis. Why sepsis? Pneumonia. And before that? Nothing. That's the first domino.\nNow write. Top line, sepsis. Below it, pneumonia. Each line, because of the one under it. The lowest started it all.\nOld age? That's not a disease. Short forms? Spell them out. In Dubai, a form like that comes back, and his family waits.\nAnd if you truly don't know? Don't guess. Refer it.\nHis daughter will read this one day. Not that his heart stopped. She knows. Tell her why.",
+ "story": "Hook: a pen slams a line through the words CARDIAC ARREST on a cream form at 0.4 seconds. One place: a quiet hospital office at night, desk lamp, young doctor, no body shown. The form's lines rise off the paper and become a row of tall dominoes on the desk. The last domino (HEART STOPPED) is already down; the camera walks backwards along the row: SEPSIS, then PNEUMONIA, whose back is untouched. Score: a WHY? counter that ticks each step back until it reads START. Dominoes slot back into the form: line (a) SEPSIS on top, line (b) PNEUMONIA below, arrows labelled DUE TO pointing down. Cream cards crossed out: CARDIAC ARREST, then OLD AGE. Stamp RETURNED on a bad form. Unknown cause: form goes into a tray marked REFER. End: a daughter in a hijab reads the page by a window, folds it, pen comes down again, loop.",
+ "facts": [
+  "Everyone's heart stops; write the disease, never the mode of dying -> cards.fdt-definition-06",
+  "Line (a) sepsis, line (b) pneumonia, each due to the one below; lowest line is the underlying cause -> cards.fdt-patho-02, sum.189-s2-01",
+  "Old age and abbreviations are faults -> sum.189-s2-03, cards.fdt-c21-26",
+  "Dubai rejects and returns inaccurate certificates; burial waits -> cards.fdt-complications-02",
+  "No supported cause: do not guess, refer (police, forensic pathway in the UAE) -> sum.189-s2-06"
+ ],
+ "note": "",
+ "reviewed": true
+}

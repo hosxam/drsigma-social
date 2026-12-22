@@ -1,0 +1,18 @@
+{
+ "no": 234,
+ "lesson": 151,
+ "name": "bothnames",
+ "title": "A year of trying for a baby. Who did they forget to test?",
+ "text": "A year of trying, and every test has her name on it. Who did they forget?\nMaking a baby is a relay race, and it has two teams. On hers, an egg has to be released, a tube has to be open, and the womb has to be ready.\nOn his, sperm have to be made, travel through two long, thin pipes, and swim the rest. Drop the baton anywhere, and nobody finishes.\nShe's had blood tests, scans, and advice from every aunt. He's in the waiting room, feeling fine. That proves nothing. Many men with a sperm problem have no symptoms at all.\nA simple sample can show too few, or none. Even then, a specialist can often collect sperm directly, and place one inside an egg.\nSo is it her? Is it him? Nobody knows, until you look at both.\nAfter one year of trying, test them together. After six months, if she's thirty five or older. Sooner, if there's a known problem.\nTwo people are waiting. Call both names.",
+ "story": "Hook: a tall pile of test folders, all with the same woman's name tab, thumps on a desk and slides, revealing a man alone in a waiting room chair behind it (0.4 s). Place: a split-screen race track made of anatomy, drawn as clean diagrams, no nudity. Her lane: ovary releases an egg, fallopian tube, womb lining. His lane: testis, epididymis, the two vasa deferentia as long thin pipes, then the swim. A glowing baton runs each lane. Score: a CHECKED board, her boxes full, his box empty. The baton drops, the finish stays dark. Card crossed out: IT'S HER. Microscope view: many sperm, few, none. A fine glass needle places one sperm into one egg, it glows. Calendar: 12 MONTHS, and 6 MONTHS IF SHE IS 35 OR OLDER. Couple sit side by side, she wears a hijab, both boxes ticked. End: nurse calls, folder lands again, loop.",
+ "facts": [
+  "Test both partners: ovulation, tubes, semen, uterus -> cards.inf-c21-26, cards.inf-definition-05",
+  "12 months, or 6 months if 35 or older -> cards.inf-definition-04",
+  "Many men have no symptoms -> cards.inf-c21-17",
+  "Too few or no sperm on semen report -> cards.inf-c21-05",
+  "Sperm can often be retrieved directly for ICSI -> cards.inf-c21-32; one sperm into each egg -> cards.inf-management-24",
+  "Sperm transport through two vasa -> basic anatomy"
+ ],
+ "note": "Hook 'Why test him first?' corrected: the lesson says test both together, not him first. Review: Added earlier testing when a problem is already known (https://www.nhs.uk/conditions/infertility/).",
+ "reviewed": true
+}

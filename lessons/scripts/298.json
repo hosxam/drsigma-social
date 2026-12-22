@@ -1,0 +1,19 @@
+{
+ "no": 298,
+ "lesson": 191,
+ "name": "brothercall",
+ "title": "He says he's her brother. He only wants to know how she is. Can you tell him?",
+ "text": "The phone rings on the ward. I'm her brother, he says. How is she? Why can't you tell him?\nIt feels like the hospital's file. But what's in it belongs to her.\nNow look down the phone line. You can't see him. He may be her brother. He may be her boss. He may be the one person she's hiding from.\nAnd if he really is her brother? She's an adult. Being family doesn't open the file. She does.\nYou could say, don't worry, she's doing well. It sounds kind. But then he knows she's here, and you can't take it back.\nTry this. I can't discuss any patient without their permission. But I can take your name and number.\nThen walk to her bed, and ask her. If she says yes, write it down, and call him.\nThe law does have a few exceptions. A worried voice isn't one of them.\nThe phone rings again. How is she? That's her answer to give.",
+ "story": "Hook: a ward phone jumps on its hook, a hand grabs it, and a patient file on the desk snaps shut by itself. One place: the nurses' desk at night. Travel once, down the phone cord, into the dark at the other end: a silhouette whose outline changes three times, a brother with flowers, a man with an office tie, a still figure in a doorway. The file has a small gold lock with HER name plate blank; the family tree key does not fit, only a key in her own hand does. Score: a lock icon, always visible, OPEN or SHUT. Card crossed out: SHE'S DOING WELL, words run down the cord and cannot be pulled back. Second try: polite face, notepad with name and number. The woman in hijab thinks, nods; the lock opens, a pen writes it down. End: phone rings again, file snaps shut, loop.",
+ "facts": [
+  "Information belongs to the patient, consent needed -> cards.fcf-def-02",
+  "Brother on the phone, caller unknown -> cards.fcf-def-01",
+  "Next of kin have no automatic right; family is not a legal basis -> cards.fcf-def-07",
+  "Politely decline, offer to ask the patient -> cards.fcf-c21-15, sum.190-s2-02",
+  "Check consent, exceptions, minimum, document -> cards.fcf-c21-13",
+  "UAE law lists a short set of exceptions -> cards.fcf-def-04, cards.fcf-c21-02",
+  "Neither confirming nor denying she is a patient follows from the same duty -> cards.fcf-def-02"
+ ],
+ "note": "Rule kept but softened: say nothing about her without her permission, apart from the few exceptions the law lists. Review: 'So you say' sounded like the correct advice; now clearly the mistake.",
+ "reviewed": true
+}

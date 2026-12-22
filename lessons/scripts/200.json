@@ -1,0 +1,17 @@
+{
+ "no": 200,
+ "lesson": 135,
+ "name": "ductclimbers",
+ "title": "Three months of cream on one sore nipple. Why won't it heal?",
+ "text": "Three months of cream, and one nipple still won't heal. What is the cream missing?\nFrom outside, it looks like eczema. Red. Scaly. So she got a steroid cream.\nBut go in through the nipple. Behind it are the milk ducts, thin tunnels, deep into the breast. And in one, some cells have stopped obeying.\nThey fill the tunnel. They creep along it, towards the light. And then they slip into the skin of the nipple itself.\nSo the rash isn't a skin problem. It's the top end of something deeper. It's called Paget disease of the nipple, and it often sits over a breast cancer.\nThe clue? Eczema usually starts on the darker ring around. This starts on the nipple. And it stays on one side.\nNo lump? That doesn't clear her. Many have none.\nSo put the cream down. Image the breast, and take a tiny piece of that skin.\nOne nipple that won't heal, isn't asking for cream. It's asking for a biopsy.",
+ "story": "Hook: a cream tube is squeezed flat and drops onto a pile of empty tubes; a calendar flips three months. Never show a bare breast: use a woman in hijab holding a towel, then a clean anatomical cross-section only. Section: nipple at the top like a small hill, milk ducts running down to lobules like tunnels. In one duct dull purple cells crowd, fill it, and climb towards the nipple; a few slip between the skin cells, the surface turns red and scaly. Cream spreads on top as a white layer and stops at the surface; the purple cells below do not change. DEPTH marker follows the camera. Card IT'S ECZEMA crossed out. Simple diagram: eczema starts on the ring, this starts on the nipple, one side only. Mammogram plate, then a tiny round skin sample under a microscope. End: hand reaches for a cream tube, and puts it back.",
+ "facts": [
+  "Persistent change of one nipple, scaly and red, needs imaging and biopsy, no steroid cream -> sum.134-s2-13, sum.134-s2-14, cards.sbr-pres-12",
+  "Often sits over an in situ or invasive cancer -> cards.sbr-def-08",
+  "50 to 60% have a lump, so many have none -> cards.sbr-pres-12",
+  "Extension of a ductal carcinoma into the nipple skin; resembles dermatitis, does not respond to steroid -> https://www.msdmanuals.com/professional/oncology/breast-cancer/paget-disease-of-the-nipple",
+  "Starts on the nipple, eczema usually on the areola; usually one side; punch biopsy -> https://breastcancernow.org/about-breast-cancer/diagnosis/types-of-breast-cancer/pagets-disease-of-the-breast"
+ ],
+ "note": "Rule widened to imaging plus biopsy, as in the lesson.",
+ "reviewed": true
+}

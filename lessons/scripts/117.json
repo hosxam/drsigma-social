@@ -1,0 +1,17 @@
+{
+ "no": 117,
+ "lesson": 83,
+ "name": "lockedjaw",
+ "title": "His throat hurts on one side. So why won't his jaw open?",
+ "text": "His throat hurts on one side. So why won't his jaw open?\nHe's nineteen. It started as an ordinary sore throat. Now his voice is thick, and he can barely fit a spoon between his teeth.\nShine a light in. One tonsil isn't only red. It has moved.\nBehind it, a pocket is filling with pus. It has no way out. So it pushes. The tonsil slides towards the middle. And the little tag at the back gets shoved to the other side.\nRight next door are the muscles that work the jaw. The inflammation reaches them. They tighten, and they hold on.\nSo, stronger tablets, and home? A tablet travels in the blood. And no blood flows through a pool of pus.\nSend him to hospital. A needle, or a small cut, and the pocket empties. Antibiotics clear up the rest.\nDrooling, or struggling to breathe? Airway first.\nSore on both sides, and he opens wide? Probably a plain sore throat. One side, and a locked jaw? Let the pus out.",
+ "story": "Hook: a young man tries to bite a sandwich at 0.3 s; the jaw stops after a finger's width and the sandwich bumps his teeth. Place: inside the mouth, looking at the back of the throat, lit by one torch beam. A sealed pocket behind and above ONE tonsil fills in baked steps with pale yellow, tonsil slides to the midline, uvula swings to the OPPOSITE side. Next door the jaw muscle glows, shortens and clamps. Score: MOUTH OPENING gauge, shrinking. Tablets travel in the vessels, reach the edge of the pocket and stop; cream card crossed out: MORE ANTIBIOTIC TABLETS. Needle tip touches the pocket, it flattens, uvula returns to the middle, muscle lets go, gauge opens; antibiotic beads sweep the rim. Clean, no blood. Keep the bad side the same all through. End: he lifts the sandwich again, loop.",
+ "facts": [
+  "One-sided awful sore throat, bulge above the tonsil, uvula pushed across, marked trismus, teenager or young adult -> sum.82-s2-13",
+  "Must be drained, plus antibiotics covering aerobes and anaerobes; refer to hospital -> sum.82-s2-14",
+  "Can follow a strep throat -> cards.strep-patho-05b",
+  "Pus sits beside the tonsil; trismus from inflamed pterygoid muscles; muffled voice; drooling and airway warning -> https://www.ncbi.nlm.nih.gov/books/NBK519520/",
+  "Antibiotics penetrate a walled-off pus collection poorly -> basic pharmacology"
+ ],
+ "note": "",
+ "reviewed": true
+}

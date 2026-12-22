@@ -1,0 +1,15 @@
+{
+ "no": 292,
+ "lesson": 185,
+ "name": "slowengine",
+ "title": "She has Down syndrome and feels well. Why a blood test every year?",
+ "text": "She's nine, she has Down syndrome, and she just scored a goal. So why does she need a blood test every single year?\nBecause of a small gland in the front of her neck. The thyroid. It sets the speed for the whole body, like the idle of an engine. And in people with Down syndrome, it's more likely to slow down.\nIt doesn't happen with a bang. Her skin gets dry. Her hair gets thin. She's constipated.\nAnd everyone around her has the same kind answer. That's just part of Down syndrome.\nThat's the trap. The signs of a slow thyroid look like things people already expect. So nobody asks.\nBut her brain has noticed. When the gland can't keep up, the brain shouts at it. That shout is what we measure. T.S.H.\nAt birth. At six months. At one year. Then every year, even when she looks well.\nAnd if it's slow, a daily tablet replaces what's missing.\nSame girl, same smile, full speed. Now, who's in goal?",
+ "story": "Hook: a girl of nine with Down syndrome kicks a ball straight at the camera, net shakes at 0.3 s. Portray her warmly and accurately, strong and joyful, never as a patient first. Place: a school football pitch in evening light. Travel to the FRONT of the neck, below the voice box: butterfly-shaped gland, humming, sending small gold beads into the blood; every cell has a tiny wheel turning. Baked steps: beads get fewer, wheels slow, colours fade. Small icons: dry skin, thin hair, tummy. Card crossed out: IT'S PART OF THE SYNDROME. Up to the base of the brain: a small gland sends blue messengers down, then many more. Score: TSH gauge climbing while the gold beads fall. Calendar strip: BIRTH, 6 MONTHS, 1 YEAR, EVERY YEAR. One tablet a day, wheels speed up, gauge settles. End: goal, ball rolls back to her foot, loop.",
+ "facts": [
+  "TSH at birth, 6 months, 12 months, then every year -> cards.chr-mg-02, sum.184-s2-02",
+  "Hypothyroidism is more common in Down syndrome at all ages; signs overlap (dry skin, thin hair, constipation) so clinical diagnosis is unreliable -> https://www.dsmig.org.uk/information-resources/by-topic/thyroid-disorder/",
+  "TSH rises when the thyroid underperforms; replacement is a daily tablet -> basic physiology and pharmacology"
+ ],
+ "note": "Rule holds. The overlap of signs is not in the lesson: sourced from the Down Syndrome Medical Interest Group (UK).",
+ "reviewed": true
+}

@@ -1,0 +1,18 @@
+{
+ "no": 152,
+ "lesson": 114,
+ "name": "turnedpage",
+ "title": "Same patient, same fever. Why is Friday so much worse than Monday?",
+ "text": "Same patient. Same fever. On Monday it can wait. By Friday, it can't. Why?\nOn Sunday, a surgeon took out a piece of her bowel, and sewed the two ends together.\nMonday, she's warm. An operation is an injury, and the body answers with heat. Her pulse is calm. Her belly is soft. Most fevers this early settle by themselves.\nSo check her over. If she looks well, get her walking. No antibiotics.\nNow turn the calendar. Three days. Four. Five.\nDeep inside, the old edges are being cleared away, and the new tissue isn't strong yet. The join has never been weaker. And if it opens, the bowel leaks into her belly.\nHer pulse races. The pain climbs. And the cut on her skin? Clean. Perfect. It fools everyone.\nFever, fast pulse, growing pain. That's a leak, until you prove it isn't. Call the surgeon.\nAnd from day five on, check the chest, the urine, and the wound too.\nThe thermometer gives you a number. The calendar gives you a name.",
+ "story": "Hook: a wall calendar page rips off from MONDAY to FRIDAY while the thermometer beside the bed stays on the same number. Room: a woman in hijab in a ward bed. Go through the blanket to a clean bowel join with a neat row of stitches. Day 1: warm glow over the whole body, calm pulse line, she breathes deeply and walks. A bag marked ANTIBIOTICS FOR EVERY FEVER is crossed out. Pages flip 3, 4, 5: tiny cells carry old edge tissue away, new threads are thin, a JOIN STRENGTH gauge dips to its lowest. One stitch gap opens, cloudy fluid seeps out, pulse line speeds up. Cut to skin: closed perfect wound. Surgeon's phone rings. Later pages show lungs, bladder, wound icons in turn. No gore. End: hand on the calendar, page about to rip again.",
+ "facts": [
+  "Day one fever is commonly the inflammatory response to surgery; most in the first 48 hours settle without antibiotics -> cards.sbp-patho-02, cards.sbp-presentation-02b",
+  "Re-examine; antibiotics low-yield if stable -> cards.sbp-s4-aud02",
+  "Early mobilisation -> cards.sbp-management-13",
+  "Join weakest days 3 to 5, inflammatory phase -> cards.sbp-patho-07",
+  "Fever, tachycardia, rising pain is a leak until proven otherwise, even with a clean wound -> sum.113-s2-05, cards.sbp-complications-09",
+  "Day 5 onwards chest, urine, wound -> cards.sbp-presentation-05"
+ ],
+ "note": "Rule kept. Day one is told as the stress response, not as lungs causing the fever, because the lesson links atelectasis to low oxygen rather than fever. Review: 'No antibiotics' on day one now depends on her looking well (lesson: stable vital signs, no localising signs).",
+ "reviewed": true
+}

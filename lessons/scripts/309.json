@@ -1,0 +1,20 @@
+{
+ "no": 309,
+ "lesson": 200,
+ "name": "kneepill",
+ "title": "He took a pill for his knee. Why is his lithium toxic?",
+ "text": "For six years, his lithium level was perfect. Then he hurt his knee. So why can't he hold a cup?\nLithium keeps his mood steady. But it has only one real way out. His kidneys.\nLook at one tiny filter. Blood comes in through a gate. The kidney treats lithium a lot like salt. It keeps some, and lets the rest go. Every day, balanced.\nNow, the pill for his knee. Ibuprofen, no prescription. It calms the pain. But it also narrows that gate. Less blood comes in. Less gets filtered. And the lithium stays.\nSame dose, every night. And the level climbs.\nHis hands shake. His stomach turns. His vision blurs. He gets sleepy.\nBut his last level was fine? That was before the pill.\nSo, hospital, today. They stop both pills, and check the level, and his kidneys.\nAnd if you take lithium, ask before you buy a painkiller. Fever, or too little water, can do the same.\nHis knee feels better. His cup is on the floor.",
+ "story": "Hook: a cup rattles in a man's hand and falls (0.4 s), tea splashes. Rewind: a neat row of six yearly level cards, all in the green zone. Travel into one kidney filter: the incoming small artery (afferent arteriole) is the gate, the ball of vessels is the sieve, a tube leads down. Lithium drawn as small silver beads mixed with white salt grains; some are taken back, the rest go out in urine. A round tablet lands: the gate narrows, flow thins, beads pile up in the blood. Score: LITHIUM gauge, green zone to red, climbing while the DOSE chip never changes. Card crossed out: HIS LEVEL WAS FINE (dated before the pill). Signs: tremor, stomach, blurred clock, heavy eyelids. Blood tube and kidney test, TODAY. Heat and an empty water bottle narrow the flow as well. End: cup back on the table, his hand reaches, loop.",
+ "facts": [
+  "Lithium is first-line long term -> cards.bip-c21-03",
+  "Kidneys are the only real exit; NSAIDs raise the level -> cards.bip-patho-05, cards.bip-management-14",
+  "Kidney handles lithium much like sodium; NSAIDs lower prostaglandins, narrow the afferent arteriole, cut filtration and lithium excretion -> https://www.nps.org.au/australian-prescriber/articles/lithium-therapy-and-its-interactions",
+  "Toxicity: nausea, tremor, blurred vision, drowsiness -> cards.bip-complications-04",
+  "Withdraw lithium immediately -> cards.bip-c21-24",
+  "Recheck level and kidney function after a new drug -> cards.bip-management-14",
+  "Over-the-counter NSAID warning -> cards.bip-management-16",
+  "Dehydration, fever and other illness raise levels -> cards.bip-c21-06, cards.bip-management-14"
+ ],
+ "note": "'Stop the lithium' is told as urgent care for toxicity, as the lesson says, not as general advice to stop. Review: the ibuprofen has to stop as well, and stopping is now done by the hospital, so a listener does not stop lithium alone (sudden stopping risks relapse, cards.bip-complications-06).",
+ "reviewed": true
+}

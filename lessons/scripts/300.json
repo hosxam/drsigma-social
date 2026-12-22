@@ -1,0 +1,17 @@
+{
+ "no": 300,
+ "lesson": 193,
+ "name": "mondaytablet",
+ "title": "New tablet on Monday. Shaking and sweating by Friday. Is it panic?",
+ "text": "On Monday he got a new diabetes tablet. On Friday he's shaking, he's soaked in sweat, and he's sure something terrible is coming. Is it panic?\nPrick his finger. Two point four. That's not fear. That's a brain running out of sugar. The shaking is adrenaline, pulling the fire alarm.\nSo who took the sugar? Go into his pancreas. These cells wait for a meal, and then let out insulin. But this tablet holds the button down. It's called a sulfonylurea. Food or no food, the insulin keeps coming. And he skipped lunch.\nSo give him sugar, into a vein if he's drowsy. He smiles. He wants his coat.\nNot yet. Look at his kidneys. When they're weak, some of these tablets stay in the body for much longer. The sugar you gave runs out, and the tablet is still pressing. So keep him, and keep checking.\nRead his whole drug list. What's new? And can his kidneys clear it?\nNothing was wrong with his nerves. Monday's tablet was still at work.",
+ "story": "Hook: a man's hand holding a coffee cup shakes so hard it spills, sweat drops fall (0.4 s). Calendar behind him: MONDAY circled, a new tablet box. Finger prick, meter flashes 2.4 mmol/L. Travel to the pancreas: a round cluster of beta cells, each with a button and a small gate. Normal: food arrives, button pressed, insulin beads leave, gate shuts. Then the tablet sits on the button and will not lift; beads pour out beside an empty plate. Score: BLOOD SUGAR bar, always visible: falls, rises with the sugar drip, then sinks again. Card crossed out: IT'S ANXIETY. Second card crossed out: SEND HIM HOME. Kidneys (two, behind the belly) with a slow filter; tablet beads queue up and drift back into the blood. Bedside chair, repeated finger pricks, bar settles. Drug list with NEW circled. End: calendar Monday, cup in a steady hand, then the shake.",
+ "facts": [
+  "Sweating, clammy, anxious, fast heart, confused, glucose 2.4 after a new tablet; missed meal is the recipe -> sum.192-s2-14, cards.fmd-presentation-02",
+  "Sulfonylureas release insulin whatever the meal brings -> cards.fmd-patho-14",
+  "In severe renal failure an episode may be prolonged and can recur, monitor closely -> sum.192-s2-15",
+  "Some of the class (glibenclamide) builds up with poor kidney function -> https://www.hsa.gov.sg/announcements/recommendations-to-avoid-use-of-glibenclamide-in-the-elderly-and-renal-impaired/",
+  "New symptom after a new drug: check the drug list first -> cards.fmd-presentation-10"
+ ],
+ "note": "Dropped 'interaction' from the rule: the lesson has no sulfonylurea interaction, only the missed meal and the kidneys. Review: safety exception added: no sugar by mouth in a drowsy patient. Unit added to the meter, because UAE listeners may use mg/dL. Filler cut to fit.",
+ "reviewed": true
+}

@@ -1,0 +1,17 @@
+{
+ "no": 257,
+ "lesson": 161,
+ "name": "stillflicker",
+ "title": "She's bleeding at 10 weeks. Why is there still hope?",
+ "text": "She's ten weeks pregnant, and she's bleeding. She's sure it's over. Is it?\nShe can't look at the screen. So look for her.\nThis is the sac. And here, between the sac and the wall of the womb, is a dark pocket. That's blood. Some leaked out.\nNow look inside the sac. See that flicker? That's a heartbeat.\nThe blood is on one side. The baby is on the other.\nNow check the neck of the womb. Think of it as a door. If it's opening, the pregnancy can't be kept. Hers is closed.\nA heartbeat, and a closed door. The name for this is threatened miscarriage. Threatened. Not lost.\nSo don't book a procedure. There's nothing to empty. And don't order bed rest. It hasn't been shown to help. If she's had a miscarriage before, offer progesterone.\nBe honest with her. It could still go wrong. But many of these pregnancies carry on. Heavier bleeding, or bad pain? Come straight back.\nThen ask if she'd like to look now.",
+ "story": "Hook: a scan screen flickers on in a dark room and a woman in hijab turns her face away (0.4 s); a hand holds hers. No blood shown on her or on cloth. Travel into the screen, which becomes a soft real view of the womb: thick warm wall, a round sac, a dark crescent between sac and wall. A thin dark line runs down toward the neck of the womb. Move through the sac wall: a tiny curled shape, simple, with one flicker of light. Score: the FLICKER pulse line, steady along the bottom from now on. Down to the neck of the womb, drawn as a closed door; ghost image of an open door for contrast. Card crossed out: BOOK THE EVACUATION. Second card: BED REST. Progesterone chip with LOST ONE BEFORE. End: she turns her head back, light on her face, screen flickers.",
+ "facts": [
+  "Heartbeat plus closed cervix is threatened, nothing to evacuate -> cards.sab-definition-10",
+  "Open cervix means inevitable -> cards.sab-definition-07, cards.sab-c21-23",
+  "No evidence for bed rest -> cards.sab-patho-09",
+  "Progesterone with bleeding, confirmed intrauterine pregnancy and a previous miscarriage -> cards.sab-c21-44",
+  "Blood between womb wall and membranes; most such pregnancies continue; return for heavy bleeding or pain -> https://www.chelwest.nhs.uk/your-visit/patient-leaflets/womens-services/subchorionic-haematoma"
+ ],
+ "note": "Worded 'many carry on', no percentage. Not every threatened miscarriage shows a pocket of blood on scan; this woman's does.",
+ "reviewed": true
+}

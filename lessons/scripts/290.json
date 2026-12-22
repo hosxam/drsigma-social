@@ -1,0 +1,18 @@
+{
+ "no": 290,
+ "lesson": 183,
+ "name": "fadingvolume",
+ "title": "He passed the newborn hearing test. Why check his hearing again?",
+ "text": "He passed his hearing test, the week he was born. He's two now, and he has ten words. Could it still be his ears?\nA child learns a word by catching it. Cup. Cup. Cup. Again and again, until he can throw it back.\nThat first test was a photo of one day. That day, he could hear. Then, slowly, the volume went down. Sometimes the tiny sensing cells deep in the ear are fading. Sometimes thick fluid is sitting behind the drum.\nHe can't tell you. A door slams, and he turns, so everyone relaxes. But cup arrives as a blur. And you can't say a word you never caught.\nSo the family finds reasons. He hears two languages. But that doesn't cause this. And an old pass doesn't rule it out.\nNo single words by sixteen months? No two word phrases by two years? Don't wait and see. Book a full hearing test, and a speech therapist, together.\nHe passed. That was two years ago. Ask his ears today.",
+ "story": "Hook: a stamp slams PASSED onto a newborn card, then the ink fades as a two-year-old boy's back appears, not turning when called (0.5 s). Place: his ear, from outside in: canal, drum, three small bones, snail-shaped cochlea. A word, CUP, travels as a golden wave and lands as a clear picture in the brain's word shelf. Score: VOLUME slider, always visible, sliding down over two birthdays. Two causes side by side: hair cells in the cochlea dimming, or amber fluid behind the drum so the bones barely move. A slammed door is a huge wave that still gets through, he turns; CUP arrives as grey blur, shelf stays at ten words. Card crossed out: HE PASSED. Two speech bubbles in two languages get a green tick, not guilty. Audiology headphones and a speech therapist with a cup, both at once. End: volume rises, the card is stamped again, loop.",
+ "facts": [
+  "Passed newborn screen, two years later ten words -> cards.dev-diagnosis-01",
+  "Hearing loss can start after birth; any speech delay needs a formal hearing test -> cards.dev-diagnosis-02",
+  "Glue ear can cause hearing loss -> cards.dev-diagnosis-10; sensory cell loss -> basic physiology",
+  "Bilingualism does not cause delay -> cards.dev-patho-08",
+  "Dubai red flags at 16 months and 2 years -> cards.dev-presentation-17",
+  "Audiology and speech therapy together, no watchful waiting -> cards.dev-diagnosis-07"
+ ],
+ "note": "Uses the Dubai (DHA) red-flag ages from the lesson.",
+ "reviewed": true
+}

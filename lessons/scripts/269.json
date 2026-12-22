@@ -1,0 +1,17 @@
+{
+ "no": 269,
+ "lesson": 168,
+ "name": "loanedshield",
+ "title": "He's one hour old and needs two needles. His mother feels fine. Why?",
+ "text": "He's one hour old, and he's about to get two needles. His mother feels perfectly well. So what's the hurry?\nThere's a virus in her blood. Hepatitis B. And during the birth, a little of it can reach him.\nA grown body usually fights it off. His is brand new. It doesn't know an enemy yet. So if the virus gets into his liver, it stays. In about nine out of ten babies.\nSo it's a race.\nThe first needle is the vaccine. It shows his body one harmless piece of the virus, and his body learns to build its own shield. A strong one. But that takes weeks.\nThe second needle is a shield that's already made. Antibodies, borrowed from other people. They work right now. But they fade.\nOne covers him today. One covers him later.\nSo don't say, vaccine next month. Both needles. Two different places. Within twelve hours of birth.\nThen the other doses, on time.\nTwo small needles. One shield he borrows. One he keeps.",
+ "story": "Hook: a clock starts at birth, a newborn swaddled in a blanket sleeps on a warmer, and two syringes slide into frame, left and right, with a soft clink. His mother in hijab smiles beside him, healthy. Travel: a few spiky virus balls drift from her blood to his, toward his liver (upper RIGHT of his belly). Adult body for a moment: guards chase the virus out. Baby: guards asleep, virus sits down in the liver; ten cots, nine glow amber. Score: 12 HOUR clock and a SHIELD bar over the liver. Needle one, VACCINE: a harmless piece is shown to a guard, who starts forging a gold shield, slowly, calendar weeks. Needle two, HBIG: silver ready-made shields pour in at once, then slowly fade as the gold one takes over, no gap. Card crossed out: VACCINE LATER. One needle in each thigh. End: clock resets, loop.",
+ "facts": [
+  "Vaccine and HBIG both within 12 hours at different sites -> sum.167-s2-29, https://www.cdc.gov/hepatitis-b/hcp/perinatal-provider-overview/index.html",
+  "Vaccine builds lasting protection, HBIG gives instant antibodies -> cards.ppc-man-02",
+  "About 90 percent of infected infants become chronic, about 95 percent of adults recover -> same CDC page",
+  "Series completed with later doses -> same CDC page",
+  "Vaccine is a surface protein that takes weeks to raise antibodies, donor antibodies fade -> basic immunology"
+ ],
+ "note": "Hook said both parents are fine. The mother is HBsAg positive, so it now says she feels well. The UAE DHA standard also expects HBV antibody and the vaccine (cards.ppc-c21-14).",
+ "reviewed": true
+}

@@ -1,0 +1,18 @@
+{
+ "no": 283,
+ "lesson": 176,
+ "name": "soapbubbles",
+ "title": "She grunts with every breath. What is she holding open?",
+ "text": "She's one hour old, she came eleven weeks early, and she grunts with every breath. What is she trying to hold open?\nHer lungs are made of tiny bubbles, and every bubble is wet inside. That water tugs inwards, and tries to snap each bubble shut.\nA finished lung has an answer. It makes a kind of soap, called surfactant. The soap breaks the pull, and the bubbles stay open.\nBut lungs don't make enough until thirty four to thirty six weeks. She came before the soap.\nSo each time she breathes out, bubbles collapse. And each breath in has to peel them open again.\nAnd she does something brilliant. She half closes her throat, and breathes out against it. That keeps a little pressure inside. And it makes that sound.\nShe isn't crying. She's holding up her own lungs.\nSo take over. Gentle air pressure through the nose, called C.P.A.P. And when she needs it, surfactant, straight into the lungs.\nEvery grunt was a question. Can somebody hold this for me?",
+ "story": "Hook: a tiny newborn in an incubator, hat on, chest dips, a short grunt shown as a sound ring at 0.3 s, and we dive in on that ring. Place: a cluster of air sacs like wet soap bubbles, a water film drawn as small blue hands pulling inwards. Healthy lung first: gold surfactant beads slip between the hands, the bubble stays round. Then hers: few beads, bubbles snap shut on the breath out and peel open on the breath in. Score: OPEN BUBBLES counter, dropping with each breath out. Calendar: 29 WEEKS, SOAP READY 34 TO 36 WEEKS. Side view of the throat: vocal cords half closed on the way out, pressure ring held, counter falls less. Card crossed out: SHE'S JUST CRYING. Nasal CPAP prongs, steady soft arrows, counter climbs; then gold beads delivered down the airway, bubbles round. End: calm breath, then the first grunt again, loop.",
+ "facts": [
+  "29-week baby grunts to hold alveoli open -> cards.nrs-patho-01; mechanism of grunt -> cards.nrs-presentation-02",
+  "Surfactant lowers surface tension and stops collapse -> cards.nrs-patho-02",
+  "Not adequate until 34 to 36 weeks -> cards.nrs-definition-02",
+  "Collapse, stiff lungs, more work -> cards.nrs-patho-04",
+  "CPAP rather than intubation in a breathing preterm -> cards.nrs-management-11; CPAP keeps alveoli open -> cards.nrs-s4-aud01",
+  "Surfactant -> cards.nrs-management-13"
+ ],
+ "note": "Baby changed to a girl, so the card should read SHE'S JUST CRYING. Surfactant worded as 'when she needs it': CPAP comes first.",
+ "reviewed": true
+}

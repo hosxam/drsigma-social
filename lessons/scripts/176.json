@@ -1,0 +1,20 @@
+{
+ "no": 176,
+ "lesson": 124,
+ "name": "icecreamhip",
+ "title": "His knee hurts, but the knee X-ray is perfect. Why check his hip?",
+ "text": "He's thirteen, he limps, and he points at his knee. The knee X-ray is perfect. So why is his hip the emergency?\nThe hip and the knee share nerves. So the hip hurts, and the knee gets the blame.\nGo up to the hip. There's a ball, on the neck of the thigh bone. Between them is a growth plate, softer than bone. And he's carrying a lot of weight.\nSo it starts to give. Picture a scoop of ice cream, sliding off its cone. Except here, the scoop stays put. It's the cone that slips.\nEvery step pushes it further. And if the ball loses its blood supply, the bone can die.\nA normal knee film, so rest and physio? No. Bend his hip. If the leg swings outwards by itself, that's the clue.\nX-ray both hips, two views. And until you know, he doesn't put that foot down. If it has slipped, a screw holds it where it is.\nThe knee did its job. It passed on the message.",
+ "story": "Hook: an ice cream scoop tips on its cone at 0.3 s, held by a limping boy who grabs his knee. Knee film: perfect. A gold nerve line runs from the knee up to the hip and lights it. Hip joint, front view, sides fixed: his LEFT hip, on the viewer's right. Round head deep in the socket, growth plate as a pale soft band, neck below. With each step the band shears and the NECK slides up and forward while the head stays in the socket. Score: SLIP gauge, one notch per step. Vessels to the head dim. Card crossed out: THE KNEE FILM IS NORMAL. Bedside: hip bends, knee swings outward. Both hips on X-ray, a line along the top of the neck misses the head on the slipped side. Wheelchair, then one screw in place, gauge stops. End: a new scoop, upright, starts to tip, loop.",
+ "facts": [
+  "knee pain, limp, normal knee film: examine the hip -> sum.so2-summary-01, cards.so2-pres-08",
+  "hip and knee share nerve supply (obturator, femoral) -> basic anatomy",
+  "weak growth plate under load, neck slides forward and up off the epiphysis; obesity a risk -> cards.so2-path-06",
+  "avascular necrosis if blood supply is compromised -> cards.so2-c21-15",
+  "obligate external rotation on flexion -> cards.so2-c21-23",
+  "AP and frog-leg films of both hips -> cards.so2-diag-02",
+  "no weight-bearing, screw in situ -> cards.so2-mana-02",
+  "no traction, forced reduction or physio first -> cards.so2-s4-aud02"
+ ],
+ "note": "Ice cream image corrected in the script: the ball stays in the socket and the neck slips.",
+ "reviewed": true
+}

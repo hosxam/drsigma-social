@@ -1,0 +1,19 @@
+{
+ "no": 68,
+ "lesson": 41,
+ "name": "fadedstripe",
+ "title": "His hand shakes in his lap, then stops when he reaches. Why?",
+ "text": "His hand shakes in his lap. He reaches for his tea, and it stops. Isn't that backwards?\nGo down, to the middle of the brain. There should be a dark stripe here, on each side. The cells that make dopamine hold a black pigment.\nIn him, the stripe has gone pale. Those cells are dying.\nWithout dopamine, movement gets slow. And the circuits that should be quiet at rest slip into a beat. About five times a second. The thumb rolls on the finger. Then he reaches, a real movement takes over, and the beat fades.\nBut don't stop at the shaking. Plenty of tremors aren't Parkinson's. If a hand shakes while it's holding the cup, think of something else first.\nAsk him to tap his finger and thumb. Big and fast. Watch the taps get slower, and smaller. His writing shrinks too.\nThat slowness is the disease. No slowness? Then don't call it Parkinson's.\nSome patients never shake at all. So don't watch the hand in his lap. Watch it tap.",
+ "story": "Hook: close on an old man's hand trembling on his lap, thumb rolling on index finger; it reaches for a tea glass and goes still in mid-air. Travel down through the brain to a midbrain slice: two dark curved stripes, seen first healthy, then fading to pale in baked steps, the side opposite the shaking hand paler. Dopamine sparks run up to the striatum and thin out. A resting circuit begins to pulse, about five beats a second, and the hand follows; a reach signal sweeps in and the pulse fades. Score: DOPAMINE gauge falling. Second person whose hand shakes only when holding a cup. Card ALL TREMORS ARE PARKINSON'S crossed out. Finger taps drawn as arcs getting smaller, handwriting shrinking along a line. Healthy taps stay full-sized for contrast. End: hand returns to the lap and the trembling starts again.",
+ "facts": [
+  "Rest tremor, pill-rolling, 4 to 6 Hz, fades on reaching -> sum.40-s2-01, cards.par-presentation-02, cards.par-presentation-04",
+  "Dark stripe is neuromelanin in dopamine neurons and turns pale -> cards.par-patho-cl1, cards.par-patho-06",
+  "Bradykinesia with decrement is required, plus rest tremor or rigidity (2026 UAE guideline) -> cards.par-diagnosis-02, cards.par-diagnosis-06",
+  "Action tremor of both arms suggests essential tremor -> cards.par-definition-09",
+  "Small writing, masked face -> cards.par-presentation-08",
+  "Tremor is optional, bradykinesia is not -> lesson 41 header Trap",
+  "Circuits falling into a beat without dopamine -> basic physiology, simplified"
+ ],
+ "note": "The exact origin of rest tremor is debated; the script keeps it to circuits falling into a rhythm. Review: 'it isn't' became 'don't call it', because slowness can appear later; the lesson says no parkinsonism yet (cards.par-diagnosis-06).",
+ "reviewed": true
+}

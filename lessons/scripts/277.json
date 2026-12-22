@@ -1,0 +1,18 @@
+{
+ "no": 277,
+ "lesson": 172,
+ "name": "quietsmile",
+ "title": "He's Smiling, With a Fever. Why Won't She Let Him Go Home?",
+ "text": "He's seven weeks old. He's drinking his milk, and he's smiling at the doctor. So why won't she let him go home?\nBecause of one number. Thirty eight.\nIn an older child, a face tells you a lot. But at seven weeks, his immune system is still learning the job. A germ can get into his blood, and all you see is a warm baby.\nLook where it often starts. Not the throat. Not the ears. The urine. Bacteria climb into his bladder, then his kidney. And from there, the blood is one thin wall away.\nHe can't tell you that it burns. He doesn't point. He just gets warm, and he smiles.\nLooking fine isn't a test result.\nSo under three months, with thirty eight or more, he goes to hospital. However good he looks. Check his urine. Check his blood. And at three weeks old or less, he gets the full work up, and antibiotics into the vein.\nIt's a lovely smile. Enjoy it. Then send the urine.",
+ "story": "Hook: a thermometer beeps 38.0 at 0.2 s beside a baby who breaks into a wide smile; the father already has the car seat in hand, doctor's palm goes up gently. Travel: into the baby, soft glow, a small guard post with a very young guard reading a manual (immune system still learning). Down to the bladder: a few rod bacteria climb the ureter to the kidney; a thin wall, a red vessel behind it, one slips through. Outside picture never changes: same smile. Score: two bars, HOW HE LOOKS (stays green) and GERMS (climbs). Cream card HE LOOKS FINE crossed out. Age ruler: 3 WEEKS OR LESS, UNDER 3 MONTHS, OLDER; marker at seven weeks. Hospital cot, urine pot, blood tube, no needle shown in the baby. Germ bar falls. End: he smiles again, both bars green, thermometer beeps, loop. Bladder low in the midline, kidneys on both sides.",
+ "facts": [
+  "7-week-old, smiling, fever: age first -> 172 cards.fev-pre-01, cards.fev-pre-07",
+  "under 3 months with 38 or more: hospital however well -> 172 sum.171-s2-03, cards.fev-def-07",
+  "urine infection is the leading hidden serious cause -> 172 cards.fev-def-04",
+  "immature immune system -> https://www.msdmanuals.com/home/children-s-health-issues/symptoms-in-infants-and-children/fever-in-infants-and-children",
+  "good appearance does not exclude invasive infection -> https://www.msdmanuals.com/professional/pediatrics/miscellaneous-bacterial-infections-in-infants-and-children/occult-bacteremia-and-fever-without-apparent-source-in-infants-and-young-children",
+  "21 days or younger: full septic work-up and IV antibiotics -> 172 cards.fev-man-10"
+ ],
+ "note": "Review: one sentence made clear on first hearing.",
+ "reviewed": true
+}

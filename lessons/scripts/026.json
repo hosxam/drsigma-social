@@ -1,0 +1,19 @@
+{
+ "no": 26,
+ "lesson": 1,
+ "name": "stillpond",
+ "title": "Her heart never hurt and never raced. So how did it give her a stroke?",
+ "text": "Her heart never hurt. It never raced. So how did it give her a stroke?\nPut two fingers on her wrist. The beat has no pattern at all. Now go in, to the top of the heart. This chamber should squeeze. Hers only shivers. That's atrial fibrillation.\nIn the corner of it, there's a small pocket. A good squeeze washes it out. But when the chamber shivers, the blood in there sits. Like a pond, beside a river. And blood that sits, can set.\nSo a clot grows. Quietly. Then it slips out, into the river. Up the neck, into the brain, until the pipe is too small.\nYou can slow her pulse, and you often should. But the pond is still there.\nSo count her stroke risk. Her age, her blood pressure, diabetes, her heart, any stroke before. Two points or more? She needs a blood thinner. A real one. Aspirin can't do this job.\nIt never hurt. It never raced. But two fingers could have felt it.",
+ "story": "Hook: a woman of about seventy in hijab waters a plant, the cup slips from her right hand and falls. Rewind: two fingers on her wrist, beats as dots with uneven gaps. Travel into one place: the LEFT atrium (on the right of the picture in front view), its wall shivering like jelly, a small pouch, the appendage, off its side. Red cells stream past like a river; in the pouch they stop and darken into a clot. Score: a ripple meter for the pouch, STILL, plus the uneven pulse line. The clot slips out: left atrium, left ventricle, aorta, neck artery, LEFT side of the brain, stops, a patch dims (left brain, right hand). Card crossed out: TREAT THE PULSE ONLY. Points drop on a scale to 2, blood thinner beads keep the pond clear. End: two fingers on the next wrist, cup back in her hand, loop.",
+ "facts": [
+  "AF: atria quiver, pulse irregularly irregular -> cards.af-definition-02",
+  "Clot forms in still blood in the left atrial appendage and travels to the brain -> cards.af-patho-06",
+  "AF can be silent, first sign a stroke -> cards.af-presentation-07, cards.af-presentation-08",
+  "CHA2DS2-VA items, 2 or more anticoagulate -> cards.fibril-s4-add04",
+  "Rate control for stable AF -> ##001 header",
+  "Aspirin is no substitute -> cards.fibril-s4-add06",
+  "Feel the pulse even without palpitations -> cards.af-presentation-08"
+ ],
+ "note": "",
+ "reviewed": true
+}

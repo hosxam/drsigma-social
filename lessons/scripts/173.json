@@ -1,0 +1,17 @@
+{
+ "no": 173,
+ "lesson": 123,
+ "name": "farend",
+ "title": "His X-ray is clean. So why is a piece of his wrist running out of blood?",
+ "text": "He fell on his hand, and the X-ray is clean. So why is a piece of his wrist running out of blood?\nStick your thumb out. Under the small hollow at its base sits a bone, the size of a cashew. The scaphoid.\nAnd it has a strange supply line. Most of its blood comes in at the far end, near the thumb, and runs backwards. So the end near the arm gets whatever makes it through.\nNow he falls. A crack, across the middle, as thin as a hair. And the pipe is cut.\nOne half still gets its blood. The other half waits. And that piece can die.\nAnd the X-ray? On day one, the halves may not have moved. So there's no gap to see.\nBut press into that hollow. He pulls his hand away. That matters more than a clean picture.\nNo fracture, go home? No. Treat it as broken. A thumb splint, and an early M.R.I.\nThe picture said nothing. His face said everything.",
+ "story": "Hook: a young delivery rider lands on an outstretched hand; match-cut to an X-ray clipped on a light box, clean, green tick. Travel into one place: the wrist from the back of the hand, thumb side, tendons framing the hollow (snuffbox), the scaphoid beneath it, cashew next to it for size. Blood drawn as a bright stream entering the bone at the DISTAL end, the thumb side, and running back toward the forearm end (proximal pole). Hairline crack across the waist: stream stops there, distal half stays pink, proximal half fades to grey in steps. Score: a BLOOD bar for each half, always visible. X-ray again: no gap, crack invisible. Card crossed out: NO FRACTURE, GO HOME. A thumb presses the hollow, he flinches. Splint wraps wrist and thumb, M.R.I. ring lights the crack, stream returns slowly. End: X-ray back on the light box, hand hits the ground, loop.",
+ "facts": [
+  "Scaphoid, small thumb-side wrist bone, most injured carpal -> cards.so1-c21-07",
+  "Break can cut blood supply to the proximal scaphoid, osteonecrosis common -> cards.so1-c21-13",
+  "Snuffbox tenderness; film may be normal on day one -> cards.so1-presentation-04",
+  "Normal film does not exclude it: thumb spica splint plus early MRI -> cards.so1-diagnosis-10, cards.so1-management-11",
+  "Main supply enters distally and runs back to the proximal pole -> basic physiology or anatomy, any textbook"
+ ],
+ "note": "Hook softened: the bone is at risk of dying, not already dying on day one.",
+ "reviewed": true
+}

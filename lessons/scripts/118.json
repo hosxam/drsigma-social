@@ -1,0 +1,19 @@
+{
+ "no": 118,
+ "lesson": 84,
+ "name": "buffetclock",
+ "title": "Lunch at one. Sick by four. How can a germ work that fast?",
+ "text": "Lunch at one. By four, he's on the bathroom floor. How can a germ work that fast?\nIt can't. A germ has to move in, and multiply. That often takes a day, or more.\nGo back to the buffet. That morning, a cook's hand touches a bowl of creamy salad, and leaves a few bacteria behind. Staph.\nThe bowl sits out, in the warm. A few become millions. And as they grow, they make a poison.\nHe takes one spoonful. The poison is ready. It hits his gut, the gut signals the brain, and the brain has one answer. Everything out.\nSomeone says, stomach virus. Look at the clock. The usual one takes a day or two.\nCould they have reheated it? Heat kills the germ. This poison survives.\nAntibiotics? There's no infection to treat. Small sips of fluid. Most people are better in a day or so.\nA fever, blood, or he can't keep water down? Get him checked.\nSick within hours? He didn't catch it. It was served.",
+ "story": "Hook: a spoon goes into his mouth, clock hands spin from 1 to 4 in 0.4 s, he folds over holding his belly (clothed, no vomit shown). Place: inside the salad bowl, a creamy landscape. Rewind to the morning: a hand leaves a few round golden bacteria in grape-like clusters; the sun patch crosses the table, clusters double and double, purple poison beads collect between them. Score: two bars, GERMS and POISON, plus the clock. He eats: beads reach the gut wall, a nerve pulse runs up to the brain, one red button. Cream card crossed out: IT'S A STOMACH VIRUS, with its clock showing 1 TO 2 DAYS. Reheating: germs burst, beads stay. Antibiotic capsule finds nobody. Small sips of water, calendar turns one page, colour returns. Anatomy: signal goes from the upper gut to the brainstem. End: a fresh spoon dips into the bowl, loop.",
+ "facts": [
+  "Preformed toxin: S. aureus from a food handler's skin multiplies at room temperature and makes toxin in food -> cards.dia-patho-07",
+  "Ill without being infected -> cards.dia-definition-04b",
+  "Staph food poisoning 30 min to 8 h after meat, dairy, eggs; no fever; better within a day -> cards.dia-presentation-04",
+  "Settles within 36 hours, antibiotics do nothing -> cards.dia-patho-10b, cards.dia-management-11",
+  "Toxins heat-stable and trigger the vomiting centre -> cards.dia-patho-10",
+  "Norovirus 24 to 48 h, Salmonella 12 to 48 h, Campylobacter 2 to 5 days -> cards.diarrh-s2-add01",
+  "Fever or blood needs prompt evaluation -> sum.83-s2-15"
+ ],
+ "note": "Review: dehydration safety line added.",
+ "reviewed": true
+}

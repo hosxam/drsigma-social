@@ -1,0 +1,18 @@
+{
+ "no": 211,
+ "lesson": 139,
+ "name": "leakyladder",
+ "title": "Three creams, eight months, same ulcer. Why won't it close?",
+ "text": "Three creams. Eight months. The same hole above his ankle. Why won't it close?\nThey're all treating the skin. The trouble is behind it.\nBlood in the leg has to climb, all the way up to the heart. So every time you walk, your calf squeezes it upward. And little doors shut behind it, so it can't fall back.\nHis doors are broken. An old clot did that. And he's a barber. He stands all day. So the blood falls straight back down, and leans on his ankle.\nThe skin swells, turns brown, and starves. Then one small knock, and it opens.\nNo cream can hold up a column of blood. But a bandage can. Firm layers, up the leg, that push back.\nOnly, check the arteries first. Compare the pressure at the ankle with the arm. Far too low? Don't squeeze. That leg needs every drop.\nIf it's good, wrap it. Not healing after twelve weeks? Take a biopsy.\nStop painting the hole. Take the weight off it.",
+ "story": "Hook: three cream tubes land one after another beside a barber's shoe, a trouser leg lifts, and the same small clean ulcer sits above the INNER ankle, brown skin round it (a simple pale patch, no gore). Travel into the leg vein: a tall ladder of blood with paired valve doors. Healthy leg: calf squeezes, blood steps up, doors shut. His leg: doors torn and gaping, blood drops back to the ankle each time he stands. Score: ANKLE PRESSURE gauge, always visible, rising with the shop clock. Fluid seeps out, ankle swells, skin browns, thins, opens after a light knock. Card crossed out: A NEW CREAM. Two cuffs, arm and ankle, give a green light; a flash of the red light version with the bandage barred. Layers wind from the foot up to below the knee, gauge falls, patch closes. End: healed ankle, then a cream tube lands, loop.",
+ "facts": [
+  "Valve failure, often after a DVT, gives high vein pressure, swelling, low oxygen, ulcer -> cards.svb-pat-08",
+  "Calf pump failure and long standing keep pressure high -> cards.surg-svb-patho-r15-01",
+  "Brown skin, ankle swelling, ulcer above the inner ankle -> cards.svb-c21-04",
+  "ABPI before any bandage, below 0.5 no compression -> cards.svb-dia-11",
+  "Multilayer compression heals it, not a cream -> cards.svb-man-01, cards.svb-man-02",
+  "No improvement after 12 weeks: biopsy referral -> cards.surg-svb-presentation-r15-02"
+ ],
+ "note": "Rule changed from 'good pulses' to 'check the ankle pressure (ABPI) first': the lesson requires it before any bandage.",
+ "reviewed": true
+}

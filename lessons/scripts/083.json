@@ -1,0 +1,19 @@
+{
+ "no": 83,
+ "lesson": 55,
+ "name": "latebill",
+ "title": "His sore throat healed. Two weeks later, why is his urine like cola?",
+ "text": "He's seven. His sore throat healed two weeks ago. So why is his urine the colour of cola?\nThat was strep. His body fought it, and won. But small pieces of the germ stuck in his kidney's filter.\nHis immune system came looking. It attacked them right there, on the wall. Lumps built up. The filter swelled. It began to leak.\nNow red cells squeeze through. The urine turns brown. Meanwhile, less water gets out. So his eyes are puffy in the morning, and his blood pressure climbs.\nA urine infection? There's no germ in there to kill. By now, antibiotics don't change its course.\nLook in the blood instead. One defence protein, called C three, is low. It's been used up in the fight. Recent strep, and a low C three? You have your answer.\nSo go easy on salt and fluid. Control the pressure. Watch the kidneys. Most children heal. But cola urine needs a doctor today.\nThe throat had the party. Two weeks later, the kidney got the bill.",
+ "story": "Hook: a clear sample cup on a school-nurse counter turns cola brown in 0.4 s. Boy of seven, football shirt, slightly puffy eyelids, puzzled. Rewind calendar two weeks: red throat, small chains of round strep (beads in chains). They are beaten, crumbs drift down the bloodstream to a kidney, into one filter: a ball of looped capillaries in a cup. Crumbs lodge on the OUTER side of the filter wall as humps. Y-shaped antibodies and gold C3 sparks land on them, the wall swells, red cells squeeze through and come out dented. Score: a gold C3 bar draining as the lumps grow, and a pressure dial rising. Card crossed out: URINE INFECTION, with an antibiotic capsule bouncing off. Salt shaker and water glass made smaller, cuff on his arm. The lumps fade, the C3 bar refills, urine clears. End: a new cup is set on the counter, loop.",
+ "facts": [
+  "child 3 to 15, 6 to 21 days after strep, cola urine, oedema, hypertension -> cards.nit-presentation-02",
+  "strep antigens bind the filter, complement used up, C3 falls -> cards.nit-patho-cl3",
+  "humps and granular deposits -> cards.nit-patho-02",
+  "dysmorphic red cells, low C3 plus strep essentially confirms -> sum.54-s2-01, cards.nit-diagnosis-02",
+  "antibiotics do not change the renal course -> cards.nit-s4-aud01",
+  "restrict salt and fluid, control pressure, follow kidney function -> cards.nit-management-02",
+  "most recover -> cards.nit-complications-04"
+ ],
+ "note": "Review: Added that cola urine needs a doctor today, so nobody manages it at home with salt and fluid advice.",
+ "reviewed": true
+}

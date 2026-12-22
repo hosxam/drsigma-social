@@ -1,0 +1,19 @@
+{
+ "no": 286,
+ "lesson": 179,
+ "name": "emptyshelves",
+ "title": "She drinks a litre of milk a day. So why is she so pale?",
+ "text": "She drinks a litre of milk a day. So why is she so pale?\nShe's two. And everyone tells her mother how healthy that is.\nVisit the marrow, where blood is made. A factory, turning out red cells, day and night. And every red cell needs iron, to hold the oxygen.\nNow watch the deliveries. Milk. Milk. More milk. Hardly any iron. By dinner she's full, so the meat and lentils go back to the kitchen.\nFor a while, the factory lives off its stores. Then the shelves are bare. The cells come out small, and pale. So does she.\nShe's tired, cranky, and chewing paper.\nA multivitamin? Not enough iron. Cut the milk, to half a litre at most. Food first. And give real iron, dosed by weight, once a day, with a little orange juice.\nWeeks later, her cheeks are pink, and her blood count is normal. Don't stop. The shelves are still filling. At least three months. Then check the stores.\nHer bottle was full. Her shelves were empty.",
+ "story": "Hook: a toddler tips up a huge milk bottle at 0.3 s and, as the white level drops, the pink drains from her cheeks. Place: the bone marrow as a night-shift factory, conveyor belt, shelves of small rust-red iron bricks. Delivery hatch opens: milk crate, milk crate, milk crate; plate of meat and lentils is turned away at the door because the tummy is full. Score: IRON STORES shelf bar, falls first; second bar BLOOD falls later. Cells on the belt become small and pale in baked steps. Clue tile: she nibbles paper. Cream card crossed out: MILK IS HEALTHY, replaced by HALF A LITRE AT MOST. Iron drops and orange slice, belt turns red, BLOOD bar full while shelves are still half empty; calendar to 3 MONTHS, shelves full. Mother in hijab. End: she reaches for a small cup, tips it, loop.",
+ "facts": [
+  "Too much cow milk fills the child and leaves no room for iron-rich food -> cards.ida-definition-04, cards.ida-patho-06",
+  "Cow's milk is low in iron -> https://pubmed.ncbi.nlm.nih.gov/22043881/",
+  "Stores empty first without anaemia, then small pale cells -> cards.ida-patho-02, cards.ida-patho-04",
+  "Pica such as paper is a clue -> cards.ida-presentation-02",
+  "Milk limit 500 mL a day (RCH), under 24 ounces (AAP) -> cards.ida-management-15",
+  "Iron once daily with vitamin C, multivitamins not enough -> cards.ida-s4-add01, cards.ida-management-02",
+  "At least 3 months, then ferritin; stores lag behind the haemoglobin -> cards.ida-management-04, cards.ida-management-09"
+ ],
+ "note": "Crossed-out card is only half wrong: milk is fine in smaller amounts after 12 months, so the storyboard swaps it for a limit. Review: 'dosed by weight' added (lesson 3 mg/kg); iron overdose is dangerous in toddlers.",
+ "reviewed": true
+}

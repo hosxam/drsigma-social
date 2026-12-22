@@ -1,0 +1,15 @@
+{
+ "no": 248,
+ "lesson": 157,
+ "name": "thinnerblood",
+ "title": "Her blood count fell, and nothing is wrong. How?",
+ "text": "Her blood count has dropped. She hasn't lost any. In fact, she has more than ever. How?\nShe's five months pregnant. And there's a placenta to feed. So her body turns up the volume.\nWatch the river. The water rises first, by almost half. The red cells rise as well, but they're slower to make. So there are more boats than before, on a much wider river.\nNow scoop up one cup, and count. Fewer boats. And one cup is all the lab ever sees.\nSo the number falls, while the baby still gets its oxygen. It looks like she's bleeding. She isn't. She's diluted.\nBut that doesn't excuse every low number. A baby uses up her iron too. So there's a line. Haemoglobin below eleven, in the first or last three months. Below ten and a half, in the middle. Under that line, it isn't just water. Look for the cause, and treat it. Usually, it's iron.\nA lower number, in a bigger river. Count the cup. But remember the river.",
+ "story": "Hook: a lab arrow on a report drops with a clunk while, behind it, a river swells and lifts everything on it. A pregnant woman in hijab, side view, hand on her belly, calm. Travel into a vessel drawn as a river with small red round boats (red cells). A placenta opens as a new harbour. Clear water pours in quickly, banks widen by almost half; new boats launch slowly from the marrow dock, so total boats go up but spacing widens. Two counters stay visible: TOTAL BOATS rising, PER CUP falling. A glass cup scoops: fewer boats inside. Card SHE'S BLEEDING crossed out. Then a clear line across the gauge: 11, 10.5, 11 for the three trimesters. A second cup falls under the line: boats are small and pale, an iron crate arrives. End: river swells again, arrow drops.",
+ "facts": [
+  "Plasma volume rises close to 50%, more than red cell mass, haemoglobin diluted -> cards.ant-c21-07",
+  "Red cell mass rises 15 to 25%, oxygen carrying capacity stays normal, cut-offs 11, 10.5 and 11 g/dL, iron deficiency commonest pathologic cause -> https://www.msdmanuals.com/professional/gynecology-and-obstetrics/pregnancy-complicated-by-disease/anemia-in-pregnancy",
+  "Pregnancy raises iron demand -> lesson 65 cards.ida-patho-09"
+ ],
+ "note": "Cut-offs are not in lesson 157. No UAE pregnancy cut-off turned up in a brief look at two DHA documents, so the MSD Manual numbers are used. Review: named haemoglobin, so 'eleven' has a meaning on first hearing.",
+ "reviewed": true
+}

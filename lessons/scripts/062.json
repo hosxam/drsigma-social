@@ -1,0 +1,18 @@
+{
+ "no": 62,
+ "lesson": 36,
+ "name": "sidestreet",
+ "title": "His liver is the problem. So why is he vomiting blood?",
+ "text": "His liver is the problem. So why is he vomiting blood?\nNearly all the blood from his gut has to cross the liver. Think of a city, where every road leads over one bridge. After years of damage, that bridge is full of scar.\nThe traffic backs up. The pressure climbs. And the blood starts looking for a side street.\nIt finds one, at the bottom of the food pipe. Small veins, with thin walls, never built for this. They stretch. They bulge. And tonight, one bursts.\nHis pressure is falling. Someone hangs up litres of salt water. Look at the vein. More volume, more pressure, and it opens again.\nGo gently. Just enough blood to keep him safe. Then a drug that lowers the pressure behind the bridge. Like terlipressin. And an antibiotic, early.\nProtect his airway. Then, within twelve hours, a camera goes down, and a tiny rubber band closes the vein.\nThe blood came from his food pipe. But the traffic jam was in his liver.",
+ "story": "Hook: a bulging blue vein pops at 0.3 s and a basin is held up (blood only suggested by a red glow, no spray, no gore). Place: a night city of blood vessels, red cells as car lights, all roads crossing one bridge that is the liver. Baked steps: the bridge fills with pale scar, lights queue, a narrow lane up the food pipe fills and swells. Score: PRESSURE gauge for the portal vein. Vein bursts. Litres of saline pour in, gauge jumps, the vein opens again; cream card crossed out: FILL HIM WITH SALINE. Rewind: one small blood bag, drug beads narrow the inflow and the gauge drops, antibiotic tile, airway tile, clock 12 H, scope light, a rubber band snaps round the vein. Anatomy: varices in the lowest part of the gullet, liver on the patient's right. End: pull up from the bridge to the vein, bulging, loop.",
+ "facts": [
+  "Scar resists flow, portal pressure rises, blood backs up -> cards.cir-patho-02",
+  "Detours in the gullet swell into varices -> cards.cir-patho-04",
+  "Lower gullet veins burst; endoscopy within 12 hours once resuscitated -> sum.35-s2-13",
+  "Big fluid volumes can restart bleeding and raise mortality -> cards.cir-management-09, sum.35-s2-15",
+  "Restrictive transfusion, vasoactive drug, IV antibiotic, band ligation -> cards.cir-management-08",
+  "Intubate before endoscopy if confused or actively vomiting blood -> cards.cirrho-s4-add04"
+ ],
+ "note": "Hook 'his liver failed' softened to 'his liver is the problem': the bleed comes from portal pressure, not from liver failure itself.",
+ "reviewed": true
+}

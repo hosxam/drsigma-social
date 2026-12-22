@@ -1,0 +1,17 @@
+{
+ "no": 165,
+ "lesson": 120,
+ "name": "cupboarddoor",
+ "title": "He bumped his head a month ago. Why is he confused today?",
+ "text": "A month ago, he knocked his head on a cupboard door. Everyone forgot. So why are his keys in the fridge today?\nWith age, the brain shrinks a little, and leaves a gap under the skull. Thin veins stretch across it, like old rubber bands.\nOne small knock, and one can leak. It's slow. And there's room. So he feels nothing.\nBut the old blood doesn't clear. The body wraps it in a skin, and that skin grows tiny, leaky vessels of its own. A little more comes in. Week after week.\nThen the gap is full. Now it leans on the brain. A headache that keeps building. Clear in the morning, sleepy by lunch, lost by dinner.\nHis family says he's just getting old. But old age doesn't arrive in a week.\nSo ask about a fall, even a silly one. Ask about blood thinners. And scan his head, today. If it's pressing, a surgeon can wash it out.\nIt looked just like dementia. It was a cupboard door.",
+ "story": "Hook: a cupboard door swings and knocks an older man's head, tiny bump, he shrugs (0.4 s). Calendar flips four weeks: his hand puts keys beside the milk. Travel under the skull, front-on section: brain slightly shrunken, a clear gap, thin blue bridging veins stretched across it. One leaks, drop by drop, dark, never spurting. A thin membrane wraps the pool; small new vessels sprout on its OUTER side and ooze. Score: SPACE LEFT gauge, draining from full to zero as calendar pages fall. At zero the crescent presses the brain and the midline shifts slightly. His day in three panels: clear, sleepy, lost. Card crossed out: HE'S JUST OLD. Questions as icons: fall, blood thinner tablets. CT: DARK crescent along the inside of the skull, not a lens. Small hole, fluid washed out, gauge refills. End: keys in his hand, the cupboard door swings.",
+ "facts": [
+  "Weeks after a trivial, forgotten bump: growing headache, fluctuating drowsiness, confusion that mimics dementia; dark on CT -> sum.119-s2-13",
+  "More in older people, brain atrophy, blood thinners -> cards.sn1-patho-06",
+  "Surgical drainage may be needed -> sum.119-s2-14",
+  "Shrinking brain stretches the crossing vessels, sealed-off blood enlarges over weeks to months, washed out through burr holes -> https://www.cuh.nhs.uk/patient-information/chronic-subdural-haematoma-csdh/",
+  "Outer membrane has thin leaky capillaries that keep feeding it -> https://pmc.ncbi.nlm.nih.gov/articles/PMC5450087"
+ ],
+ "note": "Plain slow drip was too simple: added the leaky membrane that keeps the collection growing. Rule kept to new confusion plus asking about a fall and blood thinners. Review: urgency added: 'today'.",
+ "reviewed": true
+}

@@ -1,0 +1,19 @@
+{
+ "no": 237,
+ "lesson": 153,
+ "name": "onedrop",
+ "title": "One drop of blood, ten years after her last period. Why can't it wait?",
+ "text": "It was one drop of blood. Ten years after her last period. So why is her doctor booking a scan today?\nShe's sixty. It didn't hurt, and it stopped by itself.\nCome inside the womb. After menopause, the lining should be thin and quiet.\nBut sometimes, something makes it grow. Estrogen, with nothing to balance it. Body fat makes some. So the lining thickens, layer on layer. And in a crowded lining, cells can start to change.\nThe new vessels are fragile. One breaks. One drop.\nMost of the time, the cause is harmless. But from outside, a harmless drop and a cancer look exactly the same.\nSo don't wait for a second one. It only costs her time.\nScan the lining, and take a small sample. Most women need both. The scan shows how thick it is. Only the sample shows what it is.\nAnd a normal smear doesn't count. That test looks at the neck of the womb.\nOne drop. Caught early, that drop is a gift.",
+ "story": "Hook: a single red drop falls on white cloth and freezes; a calendar behind it spins back ten years. Tasteful, only the drop is shown. A 60 year old woman in hijab folds the cloth away, hesitates, then picks up the phone. Travel into a front-view womb: thin calm lining like a still shore. Gold estrogen beads drift in from fat tissue; the lining rises layer by layer, LINING gauge climbs past a 4 MM mark. In the crowd a small patch turns dull purple; a fragile vessel opens, one drop forms. Two identical drops side by side, one from a harmless source, one from the patch. Card SEE IF IT HAPPENS AGAIN crossed out as calendar pages burn. Ultrasound beam measures, then a thin soft tube takes a sample to a microscope. Smear brush touches only the cervix. End: the drop hangs, about to fall.",
+ "facts": [
+  "Bleeding 12 or more months after the last period; one bleed is enough -> sum.152-s2-19, cards.aub-presentation-11",
+  "Scan plus sampling in most patients -> cards.aub-diagnosis-06",
+  "Unopposed estrogen, obesity, drives hyperplasia then cancer -> sum.152-s2-11, sum.152-s2-17",
+  "6 to 19% have cancer, most bleeding benign, cannot tell which -> cards.aub-presentation-08",
+  "Scan measures thickness, only tissue shows the cells -> cards.aub-c21-26",
+  "Pap smear does not clear the lining -> sum.152-s2-21",
+  "Fat tissue makes estrogen after menopause; tumour vessels are fragile -> basic physiology"
+ ],
+ "note": "",
+ "reviewed": true
+}

@@ -1,0 +1,18 @@
+{
+ "no": 215,
+ "lesson": 141,
+ "name": "lunchdate",
+ "title": "His stones are made of calcium. So why the glass of milk?",
+ "text": "His kidney stones are made of calcium. So why is the doctor telling him to keep drinking milk?\nThis stone needs two partners. Calcium, and something called oxalate. That's in spinach, in nuts, in tea. Apart, they stay dissolved. Together, they lock into a crystal.\nSo what matters is where they meet.\nHe has milk with his lunch. They meet in his gut. They lock. And most of what's locked can't get through the wall. So it leaves, the usual way.\nNow, take the milk away. The oxalate has no partner. It slips through the wall, into the blood, and down to the kidney. And in the urine, calcium is waiting. Now they meet in there.\nSo stopping dairy can backfire.\nKeep the calcium normal, from food, with meals. Cut the salt, because salt pulls more calcium into the urine. And drink. Enough to pass two and a half litres a day, unless he's told to limit fluids.\nSame two partners. They were always going to meet. Make sure it's over lunch.",
+ "story": "Hook: a jagged little stone clinks onto a plate, and a glass of milk is slammed down next to it (0.4 s). A man of about 45 at a lunch table stares at both. Travel into the gut: white round CALCIUM beads and green spiky OXALATE beads tumble in; they click into pairs, bounce off the gut wall and roll on. Second run: milk glass crossed off, green beads alone slide through the wall, ride the blood to the kidney filter and into the urine, where white beads wait; click, a crystal, then a pile growing on the kidney's inner wall. Score: OXALATE IN URINE gauge, low in run one, high in run two. Card crossed out: STOP DAIRY. Salt shaker tips, extra white beads pour into the urine; water flushes and the crystals thin out. Chips: NORMAL CALCIUM, LESS SALT, WATER. End: glass refilled at lunch, stone clinks, loop.",
+ "facts": [
+  "Calcium oxalate is a main stone type -> cards.su1-def-05",
+  "Do not restrict calcium, dietary calcium and stones are inversely related -> cards.su1-patho-10",
+  "Dietary calcium binds oxalate in the gut and lowers urine oxalate, best with meals; sodium raises urine calcium -> https://kidneystones.uchicago.edu/2016/10/28/the-three-diet-keys-to-stone-prevention-and-good-health",
+  "Adults: normal calcium intake, salt no more than 6 g, plenty of water -> https://www.nice.org.uk/guidance/NG118/chapter/Recommendations",
+  "Urine volume above 2.5 litres in 24 hours -> cards.su1-man-25",
+  "Spinach, nuts and tea contain oxalate -> basic textbook"
+ ],
+ "note": "True for calcium oxalate stones, so the script says 'this stone'. Milk stands for normal dietary calcium, not extra. Review: added the exception for people on a fluid limit (for example heart or kidney failure).",
+ "reviewed": true
+}

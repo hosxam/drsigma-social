@@ -1,0 +1,16 @@
+{
+ "no": 322,
+ "lesson": 211,
+ "name": "movedstart",
+ "title": "His survival went from 3 years to 10. He died on the same day. How?",
+ "text": "A new test took his survival from three years to ten. And he died on the very same day. How?\nLet's run his life twice.\nThe first time, there's no test. At sixty seven, he starts to cough. They find the cancer, and somebody starts a stopwatch. He dies at seventy. Three years.\nNow rewind. Same man, same cancer. But this time he's screened at sixty. He feels fine, and they find it anyway. Start the stopwatch. He dies at seventy. Ten years.\nIt looks like a miracle. But go and stand at the finish line. It hasn't moved. Only the starting line did. He didn't get seven more years of life. He got seven more years of knowing.\nThat gap has a name. Lead time.\nSo when somebody shows you better survival, ask them one thing. Did fewer people die? Compare those who were offered the test, with those who weren't. Some screening passes that. Some doesn't.\nA stopwatch can't tell you how long he lived. Only when you pressed it.",
+ "story": "Hook: a hand slams a stopwatch, number flips 3 YEARS to 10 YEARS at 0.4 s, while the finish tape stays still. Place: a running track seen from the side, age marks 60, 67, 70 along the ground, a man walking it. Lane 1: he coughs at 67, start line drops there, walks to 70, stopwatch reads 3. Film rewind. Lane 2 directly under it: a scanner arch stands at 60, start line drops there, same finish at 70, stopwatch reads 10. Score: a stopwatch above each lane. The two finish tapes line up on one vertical gold line. The 7-year stretch glows: LEAD TIME. Card crossed out: BETTER SURVIVAL = IT WORKS. Then two equal crowds, TEST and NO TEST, with a deaths counter for each: FEWER DEATHS? Respectful: at 70 he simply sits down on a bench. End: thumb over the stopwatch, loop.",
+ "facts": [
+  "Lead time = gap between early detection and usual diagnosis; survival grows even if death is the same day -> sum.210-s2-32, cards.scr-complications-02",
+  "Preclinical phase: disease present, no symptoms, test can catch it -> cards.scr-patho-02",
+  "Judge screening by mortality, not survival -> sum.210-s2-33, cards.scr-complications-08",
+  "Ages 60, 67, 70 are an illustration, plain arithmetic"
+ ],
+ "note": "Crossed-out card changed from SCREENING WORKS to BETTER SURVIVAL = IT WORKS: some screening does save lives, and the UAE runs such programmes.",
+ "reviewed": true
+}

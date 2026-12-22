@@ -1,0 +1,17 @@
+{
+ "no": 311,
+ "lesson": 202,
+ "name": "emptyguards",
+ "title": "It's Only a Sore Throat. Why Does He Need a Blood Test Today?",
+ "text": "It's a sore throat. Anyone else would get honey and a day in bed. He gets a blood test, today. What's different about him?\nOne tablet. For years, he heard voices, and two other medicines didn't help enough. This one, clozapine, gave him his life back.\nBut follow it into his bones. This is where white cells are made. The guards. Billions, every day. And in a few people, clozapine shuts that factory down.\nNothing hurts. He feels well. The guards in his blood wear out, and nobody replaces them.\nThen an ordinary germ lands in his throat. There's no one at the gate.\nHere's the trap. Somebody says, take paracetamol, and come back next week. That cools the fever. It doesn't bring back a single guard.\nClozapine, with a fever or a sore throat? Count the white cells today. If they're too low, the doctor stops clozapine, and he's treated in hospital.\nThat's why his blood is tested every week at the start.\nA sore throat. Just count the guards first.",
+ "story": "Hook: a man in a scarf swallows and winces at 0.3 s; a jar of honey slides in, a doctor's hand moves it aside and puts down a blood tube. Travel: tablet dissolves, beads ride the blood into the marrow of a hip bone, a bright factory with a line of round white guards with lobed nuclei marching out. Beads settle, the belt slows, stops, lamps go out. Vessel view: guards fade one by one. Throat gate: a germ walks in past an empty sentry box. Score: GUARDS counter bar falling while a small face icon stays calm. Cream card GIVE HIM PARACETAMOL crossed out: thermometer drops, guard bar stays empty. Blood tube under a counter, bar read out, tablet box closed, hospital bed, factory lamps come back. Weekly calendar ticks. He is shown as an ordinary, dignified man at work. End: sentry box manned again, scarf, swallow, loop.",
+ "facts": [
+  "clozapine after at least two other antipsychotics fail -> 202 cards.apx-def-07",
+  "can cause severe neutropenia, potentially fatal, may show only as infection -> 202 cards.apx-cmp-02, cards.apx-c21-20",
+  "neutrophils made in marrow in huge numbers, short-lived -> basic physiology",
+  "fever or sore throat: urgent blood count, not antipyretics and review in a week -> 202 cards.apx-cmp-04, cards.apx-cmp-12",
+  "stop below the threshold; weekly counts for 18 weeks, then at least every 4 weeks -> 202 cards.apx-mgt-13"
+ ],
+ "note": "Hook 'could be fatal' softened to a question about the blood test, to avoid frightening people who take clozapine. 'Treated in hospital' for febrile severe neutropenia is standard practice, not a lesson line. Review: Sore throat alone also triggers the count (lesson apx-cmp-04); the doctor stops the drug, not the patient; 'a few people' because severe neutropenia is uncommon.",
+ "reviewed": true
+}

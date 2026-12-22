@@ -1,0 +1,18 @@
+{
+ "no": 251,
+ "lesson": 158,
+ "name": "acidbucket",
+ "title": "She can't stop vomiting. Why does her blood turn alkaline?",
+ "text": "The bucket beside her bed is filling with acid. So what is that doing to her blood?\nShe's nine weeks pregnant. She can't keep a meal down, and she's losing weight. This isn't just morning sickness. It's hyperemesis.\nYour stomach makes acid. And for every drop it makes, it sends a drop of the opposite, alkali, into your blood. Later, in the gut, the two meet again, and cancel out.\nBut her acid is in the bucket. So the alkali stays behind. Bucket after bucket, her blood turns alkaline.\nAnd she's drying out. So her kidneys cling to salt and water. The price they pay is potassium. It leaves in her urine, and her muscles go weak.\nSo give her salt water, into the vein, with potassium in it, guided by her blood tests.\nAnd give thiamine. She's hardly eaten, and without it, her brain is at risk. It goes in before any sugar.\nThen medicine for the vomiting.\nNow the bucket stays empty. And her blood finds its balance.",
+ "story": "Hook: a bucket is set down hard beside a bed and green-yellow drops of light, not vomit, splash up inside it (0.4 s); a pale woman in hijab leans back on the pillow. Travel into the stomach wall: one cell sends an ACID bead up into the stomach and an ALKALI bead down into the blood, always in pairs. Healthy: the pair meets in the gut and vanishes. Hers: acid beads fly out to the bucket, blue alkali beads pile up in the vessel. Score: a BLOOD balance scale tipping toward ALKALINE. Kidney: gates pull salt and water in and push purple POTASSIUM beads out; a second bar, POTASSIUM, falls, her arm sinks. Card crossed out: IT'S JUST MORNING SICKNESS. Order: 1 fluid with potassium, 2 thiamine before a sugar bag held back, 3 antiemetic. Scale levels, bucket empty. End: bucket set down again.",
+ "facts": [
+  "Severe vomiting before 16 weeks, dehydration, weight loss -> cards.med-definition-02",
+  "Alkalosis, low chloride, low potassium -> cards.med-complications-02",
+  "Stomach acid made with alkali to the blood -> basic physiology",
+  "Volume loss, aldosterone, kidney loses potassium; weakness from low potassium -> https://www.msdmanuals.com/professional/nephrology/acid-base-regulation-and-disorders/metabolic-alkalosis",
+  "Saline with potassium by daily electrolytes, thiamine, antiemetics -> sum.157-s2-21, cards.med-complications-07",
+  "Thiamine before dextrose -> https://rightdecisions.scot.nhs.uk/media/uohhpife/the-management-of-nausea-and-vomiting-in-pregnancy-1158.pdf"
+ ],
+ "note": "",
+ "reviewed": true
+}

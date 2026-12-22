@@ -1,0 +1,18 @@
+{
+ "no": 109,
+ "lesson": 79,
+ "name": "burningtoes",
+ "title": "The TB drug is working. So why are her feet burning?",
+ "text": "Her T.B. is getting better. So why have her feet started to burn?\nShe's pregnant. She's three weeks into her treatment, and she hasn't missed a tablet. The cough is fading. But at night her toes sting, like hot sand.\nYou could blame the T.B. Look at the tablet instead.\nOne of her drugs is called isoniazid. It's very good at killing this germ. But it also grabs hold of vitamin B six, and locks it away.\nNow follow one nerve, from her back, all the way down to her toe. It needs that vitamin. And when it runs short, the longest cables suffer first. So it starts in the feet.\nMany people have enough to spare. Some don't. Pregnancy, diabetes, H.I.V., kidney failure, alcohol, poor food, old age.\nThey should get B six with the drug, from day one.\nAnd now? She doesn't just quit her T.B. treatment. She tells her doctor, and the vitamin goes back in.\nFour drugs for her lungs. One small vitamin, for her toes.",
+ "story": "Hook: bare feet touch a cool tiled floor and the toes flare orange as if on hot sand, she pulls them back (0.4 s). Pregnant woman in a hijab sits on the bed edge at night. Inside: isoniazid tablets dissolve; its beads hit TB rods, which fade, then turn and clamp onto yellow B6 beads, locking them in little cuffs. Travel along one nerve from the lower back down the leg to the big toe: a long cable with lamps every few steps, fed by yellow beads. Beads run short, and the lamps at the toe end go out first. Score: B6 jar level falling beside a calendar, WEEK 3. Card crossed out: IT'S THE TB. DAY ONE: tablet plus B6 together, jar stays full. Then B6 returns, lamps relight from the back downwards. End: feet on the floor again, loop.",
+ "facts": [
+  "Isoniazid depletes B6 and causes neuropathy -> 79 cards.tb-management-05, tb-s5-aud01",
+  "Burning feet three weeks in -> 79 cards.tb-management-01",
+  "Isoniazid forms complexes with B6 -> https://www.ncbi.nlm.nih.gov/books/NBK554500/",
+  "At risk: pregnancy, diabetes, HIV, alcohol, poor nutrition, kidney failure, old age -> 79 cards.tb-management-05",
+  "B6 prevents and treats it -> 79 cards.tb-s4-aud01",
+  "Longest nerves suffer first in this type of neuropathy -> basic physiology"
+ ],
+ "note": "Patient changed to a pregnant woman, an at-risk group in the lesson. Added that she should not stop TB treatment herself.",
+ "reviewed": true
+}

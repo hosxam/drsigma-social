@@ -1,0 +1,18 @@
+{
+ "no": 164,
+ "lesson": 119,
+ "name": "laststrand",
+ "title": "His bladder is full. Why is a quick catheter the wrong move?",
+ "text": "His bladder is full, and he can't pass a drop. So why did the surgeon just stop the catheter?\nHe came off his motorbike, and his pelvis broke. The tube that drains the bladder, the urethra, runs through that ring of bone. When the ring shifted, the tube was pulled. And it tore.\nBut not completely. One strand is still holding.\nNow somebody says, just a quick catheter. Follow the tip. It reaches the tear, and there's no wall left to guide it. So it pushes. And the last strand snaps. One damaged tube has become two loose ends.\nThere was a warning. One drop of blood, at the opening. After a pelvic fracture, that says stop. No blood doesn't rule it out.\nSo take a picture first. Dye goes in gently from below, then an X-ray. If the dye escapes, there's your tear.\nAnd the full bladder? Go in from above. A small tube through the lower belly, straight in.\nHe needs draining. He doesn't need that last strand broken.",
+ "story": "Hook: a gloved hand moves a catheter forward, a second hand grabs the wrist at 0.4 s. Drape everything, no genitals: show only a blue sheet and a line diagram. Place: side section of a male pelvis as a clean blueprint: bladder (swollen, gold) above, prostate under it, then the urethra passing through the pelvic floor behind the pubic bone. Crash as a short flash: the bone ring shifts, the tube just below the prostate stretches, tears, one strand left. Score: STRANDS HOLDING, 1. Card crossed out: JUST A QUICK CATHETER, while a ghost version shows the tip pushing and the strand snapping, then rewinds. One red drop on white gauze, STOP sign. Dye (white) runs up, leaks beside the tube on the X-ray. Then a small tube through the lower belly wall into the bladder, gauge falls from FULL. End: strand intact, hand lifts the catheter again, loop.",
+ "facts": [
+  "Posterior tears occur almost only with pelvic fracture -> cards.st3-definition-08b",
+  "A blind catheter can make a partial tear complete -> cards.st3-patho-11, 12b",
+  "Meatal blood is the key sign -> cards.st3-presentation-02; its absence does not rule it out -> 02b",
+  "Can't void plus distended bladder -> cards.st3-presentation-04",
+  "Retrograde urethrogram before any catheter -> cards.st3-diagnosis-02",
+  "Partial or complete tear: suprapubic tube -> cards.st3-s4-add01, cards.st3-management-02"
+ ],
+ "note": "Kept to a man who is otherwise stable; the lesson allows a different route in an unstable patient (cards.st3-s4-add01b). Review: stray comma removed for the voice, no medical change.",
+ "reviewed": true
+}

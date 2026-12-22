@@ -1,0 +1,18 @@
+{
+ "no": 184,
+ "lesson": 127,
+ "name": "woodenbelly",
+ "title": "Ten minutes ago it was indigestion. Why is his belly hard as wood?",
+ "text": "Ten minutes ago, he had indigestion. Now his belly is as hard as a table. What just happened?\nHe's a taxi driver with a bad back, and for weeks he's lived on ibuprofen. All that time, just past his stomach, a small sore was digging into the wall. Layer after layer. And tonight, it came out on the other side.\nSo the acid has a way out. It sprays into the belly, onto a thin lining that feels everything.\nHis muscles slam shut over it, like a metal shutter. He can't let go. And he lies very still, because every movement burns.\nSomeone says gastritis, and reaches for an antacid. But you can't settle a hole.\nTake an X-ray with him upright. A dark line of air, under the diaphragm, means the gut has leaked. No air? With a belly like this, that doesn't clear him.\nFluids. Antibiotics. And a surgeon, now. Don't send a camera down to hunt for the hole.\nIndigestion doesn't turn a man to wood.",
+ "story": "Hook: a hand presses a man's belly through his shirt and it gives a wooden knock, no dent (0.3 s). Rewind TEN MINUTES: he's in his taxi, ibuprofen on the dashboard. Place: first part of the duodenum just past the stomach, FRONT wall, in section: a sore deepens layer by layer until a pinhole of light appears. Yellow-green fluid sprays into the dark clean belly space and over a shiny lining, which flares. Belly wall muscles above drop like a metal shutter. Score: WALL LEFT, layers counting down to zero, then a LEAK clock. Card crossed out: IT'S GASTRITIS, an antacid tablet falling uselessly through the hole. Upright chest X-ray: thin dark crescent between the diaphragm and the liver, on the patient's RIGHT; second film with no crescent, NOT CLEARED. Drip, antibiotic, a neat patch closes the hole. End: hand on the belly, soft again, then the knock, loop.",
+ "facts": [
+  "Indigestion, ten minutes later a board -> cards.sgs-presentation-01",
+  "NSAID use, sudden pain, rigid belly -> cards.sgs-presentation-02",
+  "Erodes through, leaks onto the peritoneum, mostly anterior duodenal wall -> cards.sgs-patho-04",
+  "Involuntary guarding and lying still in peritonitis -> basic physiology",
+  "Free air on upright film -> cards.sgs-diagnosis-07; a clear film does not exclude -> cards.sgs-presentation-09",
+  "Resuscitate, antibiotics, surgery -> cards.sgs-management-18; do not scope for the hole -> cards.sgs-s4-add03"
+ ],
+ "note": "",
+ "reviewed": true
+}

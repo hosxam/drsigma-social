@@ -1,0 +1,18 @@
+{
+ "no": 144,
+ "lesson": 107,
+ "name": "twostrips",
+ "title": "Same racing heart. Why shock one man, and not the other?",
+ "text": "Two hearts, both racing at a hundred and ninety. One man gets a shock. The other is asked to blow into a syringe. Why?\nIt's the same rhythm. A short circuit in the middle of the heart, and the beat keeps running round it.\nNow, a heart fills between beats. At this speed, there's hardly any between. So every squeeze sends out less.\nThe first man copes. He's warm, he's talking, it feels like a bird in his chest. He has time. So he blows hard, then lies flat, with his legs up. That wakes the nerve that slows the heart, and it can break the circuit. If it doesn't, adenosine.\nThe second man isn't coping. He's grey. He's confused. His pressure is seventy, and some of the drugs would drop it further.\nHe still has a pulse. So sedate him if he's awake, and give a shock, timed to his own beat.\nSame number. Same line on the screen. The answer was never on the screen. It was in the bed.",
+ "story": "Hook: two identical green ECG strips slam in side by side, both 190; paddles light up under the right one only. Left man warm, chatting; right man grey, slumped. Travel into the heart: a glowing spark circles a small loop at the AV node, between upper and lower chambers. The chambers fill less with each faster beat; blood jet out of the aorta shrinks. Score: BLOOD PRESSURE bar under each man, left steady, right falling to 70. Left man blows into a syringe, then lies flat, legs raised; vagus nerve lights up, the spark dies, strip slows. Adenosine waits as step two. Right: pads on, sedation, a marker sits on each tall R wave, the shock lands exactly on one. Cream card crossed out: TREAT THE MONITOR. Regular NARROW beats on both strips. End: both strips calm, camera drops from screens to beds, then the racing strips slam in again.",
+ "facts": [
+  "Adverse signs (shock, syncope, heart failure, ischaemia) decide: unwell means act now -> cards.arr-definition-08, sum.106-s2-08",
+  "Circuit through the AV node; Valsalva raises vagal tone and can end it; modified version adds lying flat with legs raised -> cards.arr-patho-06b",
+  "Stable: vagal manoeuvre first, then adenosine -> sum.106-s2-13",
+  "Unstable regular narrow SVT, systolic 70, confused, 190: synchronised shock, sedate if awake -> cards.arr-management-11, cards.arr-management-22",
+  "Verapamil and diltiazem can worsen hypotension -> sum.106-s2-10",
+  "Faster rate shortens filling, so less is pumped per beat -> basic physiology"
+ ],
+ "note": "Both strips must be a regular narrow SVT: that is what makes the vagal manoeuvre right for the stable man.",
+ "reviewed": true
+}

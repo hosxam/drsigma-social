@@ -1,0 +1,19 @@
+{
+ "no": 250,
+ "lesson": 158,
+ "name": "tabletfortwo",
+ "title": "Five weeks pregnant and feeling fine. Why does her pill go up today?",
+ "text": "Five weeks pregnant, and she feels fine. So why does her thyroid pill go up today?\nThe baby is about the size of a sesame seed. And it's already starting to build a brain. For that, it needs thyroid hormone.\nBut it has no working thyroid yet. Not for about three months. So it borrows. Every drop comes across from her.\nMost mothers don't notice. Their own gland turns itself up.\nHers can't. It's underactive. All she has is one tablet a day, measured for one person. And now, two are drinking from the same glass.\nSo the level sinks, quietly.\nWait for the blood result? This hormone moves slowly. Wait, and the dose stays too low for weeks.\nSo her doctor raises it on the day the test turns positive. About a quarter more. Then check her blood every four weeks, until halfway.\nAfter the birth, she goes back to the old dose.\nTwo lines on a test. One tablet, now big enough for two.",
+ "story": "Hook: two lines appear on a pregnancy test at 0.3 s and the pill beside it grows by a quarter. Woman in hijab at a kitchen table, morning light. Place: the placenta border, her vessel on one side, a sesame-seed embryo on the other. Hormone as warm gold beads in one glass; two straws. Healthy mother: butterfly-shaped gland in the neck turns itself up, glass refills. Hers: gland pale and still, one tablet drops in, level sinks. Score: HORMONE level in the glass, always visible. Fetal brain sparks dim slightly as it sinks. Cream card crossed out: WAIT FOR THE RESULT, with calendar weeks sliding by. Dose up a quarter: level climbs back. Calendar ticks every 4 weeks. Anatomy: thyroid low in the front of the neck. End: glass full, camera back to the two lines, loop.",
+ "facts": [
+  "Positive test: raise levothyroxine about 25% (20 to 30%) now -> cards.med-management-25, sum.157-s2-10",
+  "Long half-life: waiting for the lab means weeks of underdosing -> cards.med-c21-11, sum.157-s2-11",
+  "Fetal brain development depends on T4 -> sum.157-s2-11, cards.med-s4-aud02",
+  "Fetal thyroid starts working around weeks 12 to 14, before that it depends on maternal T4 -> https://pmc.ncbi.nlm.nih.gov/articles/PMC7576916",
+  "TSH about every 4 weeks until mid-pregnancy -> cards.med-c21-15",
+  "After delivery return to the pre-pregnancy dose, recheck at 6 weeks -> cards.med-management-35",
+  "Embryo is about 2 mm at 5 weeks -> basic embryology"
+ ],
+ "note": "Review: dose change is now made by her doctor, so listeners do not change it alone.",
+ "reviewed": true
+}

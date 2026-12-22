@@ -1,0 +1,17 @@
+{
+ "no": 182,
+ "lesson": 126,
+ "name": "longwire",
+ "title": "His cancer is in the food pipe. So who took his voice?",
+ "text": "The cancer is in his food pipe. Nobody touched his throat. So where did his voice go?\nYour voice box is run by a wire. You'd expect it to come straight down from the brain. It doesn't.\nOn the left, that nerve runs right past the voice box. Into the chest. It hooks under the biggest artery in the body. And then it climbs all the way back up.\nAnd it passes right beside the food pipe.\nNow look at the cancer. It has reached the glands along that road. They swell. And they squeeze the wire. The signal stops. One vocal cord hangs still, and the other has nothing to meet. Air leaks between them. All that's left is a whisper.\nYou could call it laryngitis. But food has been sticking, he's losing weight, and now he's hoarse. It means the cancer has probably spread nearby. So scan him again, before anyone plans an operation.\nHis voice didn't fail in his throat. The line went dead in his chest.",
+ "story": "Hook: a man of sixty three opens his mouth to call someone; his voice is drawn as a bright wave that crumbles into dust. Follow a gold wire from the brain down the left neck, PAST the voice box, into the chest, hooking under the aortic arch from front to back, then climbing in the groove between windpipe and food pipe to the voice box. Patient's left is screen right. Signal pulses travel the whole loop. Beside it the food pipe with a rough tumour in its middle third; swollen glands along the wire press it flat, pulses stop. Voice box from above: right cord moves, left cord stays still, a gap leaks air. VOICE bar falls. Card HE HAS LARYNGITIS crossed out with honey and a clock. Scanner ring passes over the chest, glands light up; surgical plan is put on hold. End: he opens his mouth again.",
+ "facts": [
+  "Hoarseness in oesophageal cancer is the recurrent laryngeal nerve; tumour or nodes along it paralyse the cord -> cards.sgo-complications-02",
+  "Usually nodes; regional spread until proven otherwise, restage -> cards.sgo-s5-add01",
+  "Left nerve loops under the aortic arch, close to the mid-oesophagus -> cards.sgo-complications-06",
+  "Dysphagia and weight loss -> cards.sgo-presentation-04",
+  "One still cord leaves a gap and a weak voice -> basic anatomy"
+ ],
+ "note": "Rule softened: hoarseness means regional spread until proven otherwise and needs restaging, not certain spread. Review: the nerve is pressed or invaded, not cut.",
+ "reviewed": true
+}

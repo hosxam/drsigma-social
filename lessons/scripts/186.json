@@ -1,0 +1,17 @@
+{
+ "no": 186,
+ "lesson": 129,
+ "name": "leaningpipe",
+ "title": "He's yellow, and nothing hurts. Why is that worse?",
+ "text": "His eyes have gone yellow. Nothing hurts, so his wife is relieved. Why isn't the doctor?\nStart in the liver. It sends bile to the gut, down one narrow pipe. If a stone drops into that pipe, it usually hurts.\nBut nothing has dropped into his. Further down, the pipe runs through the head of the pancreas. And something is growing there. It leans on the pipe from outside. A little more each week. No warning.\nSo the bile backs up into his blood, and he turns yellow. His urine goes dark. His stools go pale, because the colour never arrives. He itches. And his belt needs a new hole.\nIs it a stone? Don't settle for that. Painless yellow, and losing weight? Ultrasound, then a C.T. made for the pancreas.\nAnd scan before anyone puts in a stent. A stent can blur the picture. And that picture tells the surgeon if it can come out.\nPain would have brought him in weeks ago. That's why silence is worse.",
+ "story": "Hook: man at the bathroom mirror pulls down his lower lid, the white of the eye floods yellow (0.4 s). His wife in hijab smiles, hand on his shoulder; the doctor's face stays still. Travel: liver on HIS right, gallbladder beneath, bile duct running down through the HEAD of the pancreas (tucked in the curve of the duodenum). Quick compare: a stone drops in, pipe cramps, red flash. Then his pipe: a grey mass grows in the pancreatic head and leans in from outside, silently. Score: BILE FLOW gauge closing week by week, with a flat PAIN line. Bile backs up, gallbladder swells, skin yellows; dark urine, pale stool as two colour chips; belt pulled one hole tighter. Card crossed out: IT'S A STONE. Order cards: 1 ULTRASOUND, 2 PANCREAS CT, 3 THEN STENT; stent glare smears a scan. End: mirror, eyelid, yellow.",
+ "facts": [
+  "Painless jaundice plus weight loss: ultrasound, then pancreatic protocol CT before bile duct drainage -> sum.128-s2-19, cards.spc-diagnosis-10, cards.spc-diagnosis-24",
+  "Head tumours obstruct the duct that runs through the head, steadily increasing jaundice -> cards.spc-patho-06, cards.spc-c21-patho-02",
+  "Weight loss, pale stools, dark urine, itch -> cards.spc-presentation-04",
+  "Stents cause artefact and drainage can inflame the area, hiding small tumours and vessel involvement -> https://www.rcr.ac.uk/media/fbpf4egu/rcr-publications_recommendations-for-cross-sectional-imaging-in-cancer-management-third-edition-16-pancreas_april-2022.pdf",
+  "Duct stones usually cause colicky pain -> basic textbook"
+ ],
+ "note": "",
+ "reviewed": true
+}

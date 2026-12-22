@@ -1,0 +1,19 @@
+{
+ "no": 145,
+ "lesson": 107,
+ "name": "legsup",
+ "title": "Her heart is racing at 180. Why are her legs in the air?",
+ "text": "Her heart is racing at a hundred and eighty. So why is someone holding her legs in the air?\nShe's twenty seven. Her blood pressure is fine. And on the tracing, the beats are narrow, and perfectly regular.\nInside her heart, there's a gate for the signal. Hers has two lanes. One fast, one slow. Tonight, an early beat went down the slow lane, and came back up the fast one. Round, and round. A signal, chasing its own tail.\nTo break a loop, you only need to close the road for a moment.\nHer body has a brake for that. The vagus nerve. So she strains, hard, for fifteen seconds. Then flat on her back, legs up. Blood rushes to the heart. The nerve presses the brake. The gate pauses. And the signal hits a closed door.\nOne beat. A normal one.\nIt didn't work? Then adenosine. And if she faints, or her pressure crashes, skip the tricks. Shock her, in time with her beat.\nNow, put her legs down.",
+ "story": "Hook: two hands swing a woman's legs up from a trolley (hijab, trousers, blanket), monitor behind her racing at 180, all in the first 0.5 s. Travel into the heart: the AV node sits low in the wall between the right atrium and the ventricles. Drawn as a gate with two lanes, SLOW and FAST; one early spark goes down slow, comes back up fast, and becomes a spinning gold ring; each lap fires one narrow beat below. Score: RATE chip, always visible. The vagus nerve comes down from the neck to the gate like a brake cable. Strain: 15 SECONDS bar, chest tight; then flat, legs up, blood flows back from the legs; the cable glows, gate shuts, ring hits it and goes out. Flat line for one breath, then calm beats. Card crossed out: DRUG FIRST. Side card: LOW PRESSURE, SYNCHRONISED SHOCK. End: legs come down, swing up, loop.",
+ "facts": [
+  "Narrow regular 120 to 250, sudden start -> cards.arr-definition-04",
+  "Case: 27, rate 180, stable -> cards.arr-management-23",
+  "AVNRT circuit: down slow, back up fast -> cards.arr-patho-05",
+  "Vagal manoeuvre slows the AV node; lying flat with legs raised boosts venous return and vagal tone -> cards.arr-patho-06b",
+  "Strain 15 seconds, then flat with legs raised, before any drug -> cards.arr-management-26, cards.arr-management-22b",
+  "Then adenosine -> cards.arrhyt-s4-add03",
+  "Unstable: synchronised cardioversion first -> cards.arr-management-22"
+ ],
+ "note": "Hook changed from holding the breath to the legs: the modified manoeuvre is the strain plus the leg raise. Unstable exception added. Review: the shock must be synchronised (lesson cards.arr-management-22).",
+ "reviewed": true
+}

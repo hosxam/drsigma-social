@@ -1,0 +1,19 @@
+{
+ "no": 241,
+ "lesson": 155,
+ "name": "lampcord",
+ "title": "Sudden pain, then vomiting. What just twisted inside her?",
+ "text": "She was buttering toast. Then a pain hit so hard that she threw up. What just happened in there?\nAn ovary hangs on a stalk, like a lamp on a cord. And its blood vessels run through that cord.\nHers has a cyst, so it's heavy. And this morning, it swung round. Once. Twice.\nThe soft veins close first. But the arteries keep pushing blood in, and nothing drains out. So the ovary swells, and turns dark. Soon, nothing gets in either.\nCould it be her appendix? It could. But that pain usually creeps up over hours. This one arrived like a slap.\nSo, a pregnancy test. Then an ultrasound. And if the scan still shows blood flowing? That doesn't clear her. A twisted ovary can still have flow.\nYou only know by looking. So call the surgeon now. Through a keyhole, they turn it back, and leave it in. Even if it looks black. It often recovers.\nThe cord hangs straight again. She can finish her toast.",
+ "story": "Hook: butter knife clatters onto a plate, woman in hijab folds over the kitchen table (0.4 s). Travel into the pelvis: womb in the middle, tube and ovary on each side; the ovary with a smooth cyst hangs from its stalk, match-cut from a hanging kitchen lamp. It swings and turns once, twice; the stalk wrings like a towel. Close-up of the stalk cut across: thin-walled veins flatten first, thick arteries still pulse; ovary swells, pink to purple to dark. Score: BLOOD SUPPLY bar falling. Card crossed out: IT'S APPENDICITIS; second small card crossed out: FLOW IS NORMAL, SO SHE'S FINE. Pregnancy test strip, ultrasound screen, then keyhole camera light: instruments turn the stalk back, colour returns slowly, ovary stays in. No gore. End: lamp cord hangs straight over the kitchen table, toast on the plate, knife about to fall.",
+ "facts": [
+  "Torsion is the ovary twisting on its stalk, cutting off its blood -> cards.ovn-c21-06",
+  "Usually a heavy, enlarged ovary; benign cysts are a usual cause -> cards.ovn-c21-07, cards.ovn-patho-11",
+  "Sudden severe pain with nausea and vomiting -> cards.ovn-complications-02",
+  "Pregnancy test, then ultrasound -> cards.ovn-c21-12 and the lesson header (Test line)",
+  "Flow can be normal in proven torsion; not confirmable before surgery -> cards.ovn-c21-22",
+  "Timely laparoscopy, untwist and keep the ovary whatever it looks like; a black ovary often recovers -> sum.154-s2-24",
+  "Low-pressure veins are compressed before arteries; appendicitis pain usually builds over hours -> basic textbook"
+ ],
+ "note": "Added that normal Doppler flow does not clear her, the lesson's main trap. Review: only the blood flow can look normal; the ovary itself is usually enlarged (cards.ovn-c21-22).",
+ "reviewed": true
+}

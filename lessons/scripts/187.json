@@ -1,0 +1,17 @@
+{
+ "no": 187,
+ "lesson": 130,
+ "name": "hiddenbump",
+ "title": "Blood on the Paper. What If the Piles Are Only Half the Story?",
+ "text": "There's blood on the paper, and he already knows why. Piles. What if he's only half right?\nStart at the exit. Yes, there it is. A swollen cushion of veins. It bleeds a little when he strains.\nMost people stop here. Keep going. Round the bend.\nYears ago, a bump grew on this wall. A polyp. It grew bigger. And one day, some of its cells stopped following the rules. Now stool scrapes past it, and it bleeds.\nTwo different wounds, in the same tunnel. And they leave the same mark on the paper. So the paper can't tell you which.\nBut he's fifty nine. His stools have become thin. And he keeps feeling that he isn't finished. Piles don't explain all that.\nAnother tube of cream? No. Examine him. Then send a camera, all the way round to the start of the large bowel, and take a sample.\nIf it's clean, fine. Now you can blame the piles.\nThey really were there. They were just standing in front.",
+ "story": "Hook: a sheet of toilet paper drops into frame with one small red mark (clean, no gore) and a hand folds it away at 0.4 seconds. Travel up the bowel as a pink tunnel: at the exit a soft purple cushion of veins, labelled PILE. The camera slides past and round the bend of the rectum and sigmoid. On the wall a polyp grows in baked steps under a calendar flipping years: smooth bump, bigger, then irregular. Stool scrapes it, a red drop runs down and joins the drop from the pile: one mark, two sources. Score: a DISTANCE LOOKED bar that fills from the anus to the caecum. Clues: pencil-thin stool, NOT FINISHED. Cream card crossed out: IT'S ONLY PILES, beside a tube of cream. Endoscope light travels rectum, left side, across, right side, caecum; tiny forceps sample. End: pile in front, shadow behind it, paper drops again.",
+ "facts": [
+  "Obvious piles may be blamed only after cancer is excluded -> cards.scr-definition-10, cards.scr-c21-12",
+  "Thin stool, tenesmus, bleeding suggest cancer; age 59 stem -> sum.129-s2-01, sum.scr-summary-01",
+  "Lining to adenoma to cancer -> sum.129-s2-10",
+  "Colonoscopy with biopsy must reach the caecum -> cards.scr-diagnosis-02",
+  "Haemorrhoids are swollen vascular cushions that bleed on straining -> basic textbook anatomy"
+ ],
+ "note": "Review: 'all' added: large piles alone can give a feeling of not being finished.",
+ "reviewed": true
+}

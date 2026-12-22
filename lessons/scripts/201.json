@@ -1,0 +1,18 @@
+{
+ "no": 201,
+ "lesson": 135,
+ "name": "emptysignal",
+ "title": "Her breast is hot, red and full. Why is pumping it empty a mistake?",
+ "text": "Her breast is hot, red, and painfully full. So why is pumping it empty a mistake?\nHer baby is three weeks old. Everyone says, get the milk out. All of it.\nMilk is made in tiny sacs, and runs down thin pipes. Right now, the tissue around them is swollen, and they're squeezed narrow.\nShe pumps, until nothing is left. But the breast keeps an order book. Empty means, the baby wants more. So it makes more. More milk, behind the same narrow pipes. More swelling. And she reaches for the pump again.\nBreak the circle. Feed the baby as usual, and don't chase the last drop. No hard massage. Something cold on it. An anti inflammatory for the swelling.\nAntibiotics on the first day? For most women, no. It usually starts as inflammation, not infection.\nBut if fever lasts over a day, the redness spreads, or a soft lump appears, she needs to be seen. The same if it never settles.\nFull doesn't mean, empty me. It means, calm me down.",
+ "story": "Hook: a breast pump switches on at 0.2 s and, instead of falling, a milk gauge springs back higher. Woman in hijab, fully dressed, hand on the side of her chest; no nudity, only a clean cut-away of the gland. Place: milk sacs like small pearl lamps, thin pipes between swollen pink cushions. An order book on the wall: each EMPTY stamps a new order, MAKE MORE. Loop shown twice, faster: pump, order, milk, swelling. Score: SWELLING bar. Pressing hands make it jump. Cream card crossed out: EMPTY IT COMPLETELY. Then a cold pack in a cloth, a tablet, a wrapped baby feeding under a blanket; order book calms, cushions shrink, pipes widen. Tile: ANTIBIOTICS, NOT DAY ONE. Three warning tiles: FEVER OVER A DAY, SPREADING, SOFT LUMP. One breast only, wedge of redness. End: hand reaches for the pump switch, stops, loop.",
+ "facts": [
+  "Feed on demand, do not aim to empty; ice and NSAIDs -> cards.sbr-mgmt-21, sum.134-s2-06",
+  "Early antibiotics disrupt the microbiome; narrow-spectrum antibiotics only if it fails to improve -> cards.sbr-patho-10, cards.sbr-mgmt-24",
+  "Deep massage adds inflammation -> cards.sbr-patho-10",
+  "Mastitis starts as inflammation, not infection -> cards.sbr-patho-09",
+  "Emptying raises supply; swelling narrows the ducts; fever beyond 24 hours needs evaluation -> https://abm.memberclicks.net/assets/ABM%20Protocol%20%2336.pdf",
+  "Soft fluctuant lump means abscess -> sum.134-s2-09; mastitis that never settles may be inflammatory breast cancer -> sum.134-s2-07"
+ ],
+ "note": "Rule kept, with the safety net spoken: lasting fever, spreading redness or a lump needs review.",
+ "reviewed": true
+}

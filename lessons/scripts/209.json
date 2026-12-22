@@ -1,0 +1,19 @@
+{
+ "no": 209,
+ "lesson": 138,
+ "name": "jumpremote",
+ "title": "He feels fine. So why is the remote on his belly jumping?",
+ "text": "He's lying on the sofa, and he feels fine. So why is the remote control on his belly jumping?\nHe's seventy one. He smoked for forty years.\nDeep behind his belly runs the biggest pipe in the body. The aorta. Every heartbeat pushes on its wall, and the wall pushes back.\nBut his wall has gone weak. So with every beat, it gives a little. The pipe gets wider. And the wider it gets, the harder the same pressure pulls on it. So it stretches more.\nAnd usually, it doesn't hurt. Not until it tears.\nIt's only my pulse, he says. Maybe. A hand can't tell. An ultrasound can. No needle, no radiation.\nThree centimetres or more, and it's an aneurysm. If it's small, you scan it again, and he stops smoking. At five and a half, in a man, you plan the repair. In a woman, at five.\nBut sudden pain, in the belly or the back? That's an emergency.\nThe remote is still jumping. Measure the pipe.",
+ "story": "Hook: close on a remote control lying on a man's shirt, it hops with a heartbeat, twice in the first second. Travel through the belly to the back wall: the aorta lies in front of the spine, just left of the midline, the kidney arteries come off above, it splits in two at about belly-button level. The bulge sits below the kidney arteries. Each beat pushes the wall out; arrows on the wall grow longer as the pipe widens. Score: a WIDTH ruler in centimetres with marks at 3, 5 (WOMEN) and 5.5 (MEN), and a PAIN bar at zero. Card crossed out: IT'S JUST HIS PULSE. Ultrasound probe on the belly, a round black circle on the screen, callipers close on it. Small one: calendar and a crushed cigarette. Large one: a stent graft lines the pipe. End: back to the sofa, the remote hops, loop.",
+ "facts": [
+  "Usually silent, 3 cm or more, ultrasound first -> sum.137-s2-01, cards.sva-dia-02",
+  "Smoking is the strongest risk factor -> cards.sva-def-02",
+  "A felt pulse does not settle it, scan -> cards.sva-pre-12",
+  "Repair from 5.5 cm in men, 5.0 cm in women; surveillance below -> cards.sva-man-06, cards.sva-man-05",
+  "Stop smoking -> cards.sva-man-02",
+  "Rupture: abdominal or back pain, emergency -> cards.sva-pre-11",
+  "Wider vessel, more wall tension at the same pressure (Laplace) -> basic physiology"
+ ],
+ "note": "Women's threshold (5.0 cm) added because the lesson gives it.",
+ "reviewed": true
+}

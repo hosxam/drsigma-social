@@ -1,0 +1,17 @@
+{
+ "no": 158,
+ "lesson": 117,
+ "name": "quietman",
+ "title": "One man is screaming. One is silent. Who do you save first?",
+ "text": "Two men, one crash. One is screaming. One is silent. Who do you run to?\nEveryone runs to the noise. His thigh is cut open, and he's shouting at all of you.\nBut think about that shout. You need air to make it. Air in, air out, past a clear throat. He's hurt. And right now, he's breathing.\nNow go to the quiet one. He's grey. You call him, and nothing comes back. He's so deeply out that his muscles have let go. His tongue slides backwards. Blood pools behind it. And every breath has to bubble through. That's the gurgle.\nIt's the softest sound in the room. And he's drowning, on dry land.\nSo clear it, and get a tube into his windpipe. Somebody holds his neck still.\nOne exception. If blood is truly pouring out of a wound, press on that first. Then the airway. Then the breathing. Then the rest.\nThe scream will still be there in a minute. The gurgle might not.",
+ "story": "Hook: two trolleys crash through the doors side by side; the left man shouts and his sound waves shake the frame (0.4 s), the right man lies grey and still. Follow the shout down his throat: air moving freely. Hard cut to the silent man, side section of head and neck: tongue sliding back onto the rear wall, dark pool behind it, a thin breath bubbling through. Score: an OXYGEN bar over each trolley, left steady, right sinking. Card crossed out: THE BLOODY ONE. Suction clears the pool, a tube passes behind the tongue into the windpipe (in front of the food pipe), hands hold the neck in line, right bar climbs. Inset for the exception: a gloved hand presses hard on a pouring wound, small letters x, A, B, C light in order. Wound under a clean dressing. End: both trolleys side by side, shout starts again, loop.",
+ "facts": [
+  "Quiet gurgling man is treated before the screaming man with the bleeding thigh -> 117 cards.st1-definition-01, st1-definition-11",
+  "Airway failure: obtunded, tongue falling back, blood in the mouth, gurgling -> 117 sum.116-s2-01, cards.st1-presentation-07",
+  "A shout needs moving air through an open airway -> basic physiology",
+  "Tube in the trachea protects the lungs; neck kept in line -> 117 sum.116-s2-02, cards.st1-management-02",
+  "Pouring external bleeding is x, before airway, then breathing, then the rest -> 117 cards.st1-definition-02, cards.surg-st1-management-r15-01"
+ ],
+ "note": "Rule corrected. 'Airway first' has one exception in the lesson: xABCDE puts catastrophic external bleeding before the airway, so it is now said. 'Noise means he's breathing' was misleading because gurgling is a noise too: the script says a shout needs a clear throat.",
+ "reviewed": true
+}

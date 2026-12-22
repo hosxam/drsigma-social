@@ -1,0 +1,18 @@
+{
+ "no": 101,
+ "lesson": 72,
+ "name": "brokentoys",
+ "title": "Her blood is full of white cells. So why is she bleeding?",
+ "text": "Her blood is full of white cells. So why do her gums bleed when she brushes her teeth?\nShe's five. She's been pale for a month. She has bruises nobody can explain. And now, a fever.\nGo inside her bones. That's the blood factory. Three lines, day and night. Red cells carry oxygen. Platelets plug leaks. White cells fight.\nThen one young white cell goes wrong. It won't grow up. It won't die. It only copies itself. The copies fill the floor. And one by one, the other lines go quiet.\nFew red cells, so she's pale. Few platelets, so she bleeds. And all those white cells? They never learned to fight. That's why she has a fever.\nIt's called leukaemia. And it's easy to say, white cells up, just an infection. Then why the bruises?\nPale, bruised, feverish? Blood count today, and look at the cells under a microscope. Even if the white count is normal.\nShe didn't have too many soldiers. She had a factory, full of broken toys.",
+ "story": "Hook: a toothbrush drops into the basin, a small pink swirl in the foam, a girl looks up, puzzled (no blood on her face). Travel into her thigh bone, into red marrow: a factory with three conveyor lines, RED CELLS, PLATELETS, WHITE CELLS. One large round cell with a big nucleus will not leave the line; it doubles, 2, 4, 8, until identical blasts pack the floor and jam the other belts. Score: three output gauges; red cells and platelets sink, the white one climbs but its label flips from FIGHTERS to COPIES. Cut to each result: pale cheek, bruise on the shin, thermometer. Card crossed out: WHITE CELLS UP, SO INFECTION. Blood film under a microscope: sheets of the same large cell, few platelets. Card: BLOOD COUNT AND FILM TODAY. End: factory lamp becomes the bathroom lamp, brush drops, loop.",
+ "facts": [
+  "Marrow makes too many immature white cells that crowd out normal production -> cards.leu-definition-02, cards.leu-patho-02",
+  "Low red cells pale, low platelets bruising and bleeding gums, low working neutrophils fever -> cards.leu-patho-04",
+  "Child pale for a month with unexplained bruises -> cards.leu-presentation-01",
+  "Full blood count today -> cards.leu-presentation-18; NICE very urgent, within 48 hours -> cards.leu-presentation-04b",
+  "Count and film are step 1 -> cards.leu-diagnosis-02",
+  "White count can be normal or low -> cards.leukem-s3-add01"
+ ],
+ "note": "The lesson says blood count today; the film goes with it. Added that a normal white count does not clear her. Review: 'the count' was ambiguous; it is the white count that can be normal (cards.leukem-s3-add01).",
+ "reviewed": true
+}

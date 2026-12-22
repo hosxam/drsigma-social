@@ -1,0 +1,18 @@
+{
+ "no": 188,
+ "lesson": 130,
+ "name": "typingerror",
+ "title": "It's the size of a pea, and it doesn't hurt. So why take it out?",
+ "text": "It's the size of a pea, and it doesn't hurt. So why take it out?\nShe's fifty, and she feels perfectly well. It's just her routine check.\nLook at the wall of her bowel. The lining renews itself, every few days. Cells make copies of copies. And once in a while, there's a typing mistake.\nMost go nowhere. This one said, keep growing. A little bump appeared. A polyp.\nNow every copy carries that mistake. And over the years, some add another. Ignore your neighbours. Refuse to die. The bump gets bigger. And one day, its cells push down, through the floor beneath them. Now it's called cancer.\nThat usually takes about ten years. Most polyps never get there. But she can't feel which one will.\nSo nobody says, it's tiny, leave it. It comes out through the same camera, with a small loop of wire. The story stops on page one.\nThe size and number decide her next check.\nFeeling fine? Good. That's when to look. In the U.A.E., from forty.",
+ "story": "Hook: a camera light sweeps round a bend in a clean pink tunnel at 0.3 s and stops on one small bump next to a pea for scale. Place: the bowel lining, rows of cells like letters on a page, a typewriter tapping out copies. One letter goes wrong, glows amber; the page fills with it, bump rises. Second mistake, third mistake, each a new colour, bump grows in baked steps, cells crooked. Score: MISTAKES counter, 1, 2, 3, and a calendar running through years. Cells push down through the thin base line: the word CANCER. Rewind to the pea. Cream card crossed out: IT'S TINY, LEAVE IT. Wire loop closes round the stalk, bump lifts off, lining heals flat; clean, no blood. Tiles: SIZE, NUMBER, NEXT CHECK. Woman in hijab, relaxed, FROM 40 IN THE UAE. End: camera light moves on round the next bend, stops, loop.",
+ "facts": [
+  "Normal lining, adenoma, advanced adenoma, cancer -> cards.scr-c21-08, sum.129-s2-10",
+  "KRAS and TP53 are acquired steps in sporadic colorectal cancer -> cards.rc26-scr-01c",
+  "Remove at colonoscopy, next check by number and size -> sum.129-s2-08, cards.scr-s4-add01",
+  "Average-risk screening from 40 in the UAE -> lesson 211 cards.scr-c21-09 and https://www.doh.gov.ae/en/news/ADPHC-revises-recommendations-for-early-colorectal-cancer-screening (lesson 130 says 45, the US age)",
+  "About 10 years from polyp to cancer; most polyps do not become cancer; removal lowers risk -> https://health.clevelandclinic.org/how-quickly-do-colon-polyps-turn-cancerous",
+  "Bowel lining renews every few days; cancer means invasion through the base layer -> basic physiology and pathology"
+ ],
+ "note": "Rule softened: removal stops that polyp's path. The script does not promise that all bowel cancer is prevented. Review: start age changed from 45 (US) to 40 in the UAE: Abu Dhabi says 40 and above (https://www.doh.gov.ae/en/news/ADPHC-revises-recommendations-for-early-colorectal-cancer-screening) and Dubai 2024 says 40 (lesson 211 cards.scr-c21-09). UAE guidance wins. Lessons 130 and 211 teach 45.",
+ "reviewed": true
+}

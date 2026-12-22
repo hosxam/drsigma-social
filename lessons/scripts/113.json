@@ -1,0 +1,18 @@
+{
+ "no": 113,
+ "lesson": 81,
+ "name": "emptychair",
+ "title": "The room was empty. So how did he catch measles?",
+ "text": "The waiting room was empty. He touched nothing, and he met nobody. So how did he catch measles?\nGo back forty five minutes. A little girl sat in that chair, with a fever, red eyes, and a cough.\nEvery cough threw out drops. The big ones fell to the floor. But the tiny ones were too light to fall. So they floated. And when her mother took her home, they stayed.\nNow he sits down, and he breathes in. That's all it takes. Without the vaccine or past measles, more than nine in ten exposed people catch it.\nYou don't have to touch anyone. In a closed room, that air can carry the virus for up to two hours.\nSo if you suspect it, move before the lab does. A mask on the child. An airborne isolation room, with the door shut. An N ninety five for the staff. And nobody sits in the old room, until its air has cleared.\nThe chair was empty. The air wasn't.",
+ "story": "Hook: a man drops into a waiting room chair, and at 0.3 s the empty air around him lights up with drifting violet specks. Place: the waiting room, seen from the side like a doll's house. Rewind 45 MIN: a small girl with red eyes coughs, mother in hijab. Big drops arc to the floor and go dark, tiny specks hang. They leave, the door closes, specks stay. He breathes in: follow three specks through nose and windpipe to the airway lining. Score: a ROOM AIR clock, zero to 2 HOURS, specks thinning only slowly. Nine of ten small figures light up. Card crossed out: YOU HAVE TO TOUCH SOMEONE. Then: mask on the girl, isolation room with inward airflow arrows, door shut, staff in fitted N95, a DO NOT ENTER sign on the old room. End: camera returns to the empty chair, specks glinting, he walks in again, loop.",
+ "facts": [
+  "Student infected in an empty room 45 minutes after the child left -> cards.mmr-patho-01",
+  "Tiny aerosols stay airborne in a closed room up to 2 hours; air is the main route -> cards.mmr-patho-02, 02b",
+  "Fever, cough, red eyes -> cards.mmr-presentation-02",
+  "More than 90% of exposed non-immune people catch it -> cards.mmr-definition-04",
+  "Mask, airborne isolation room, door shut, fit-tested N95, act before the lab -> cards.mmr-management-04, cards.mmr-diagnosis-11",
+  "Room stays empty up to 2 hours -> cards.mmr-patho-04"
+ ],
+ "note": "",
+ "reviewed": true
+}

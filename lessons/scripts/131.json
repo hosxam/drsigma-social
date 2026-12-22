@@ -1,0 +1,18 @@
+{
+ "no": 131,
+ "lesson": 98,
+ "name": "greyhairs",
+ "title": "His scan shows a bulging disc. Why isn't that the answer?",
+ "text": "There it is on the scan. A bulging disc. His back hurts. Case closed?\nFirst, scan some people who feel fine. The postman. The teacher. The runner.\nLook at their discs. That one bulges. So does that one. This one is worn down. Not one of them is in pain.\nBetween your bones are soft cushions. Over the years they dry, flatten, and spread at the edges. Like hair going grey. It doesn't have to hurt.\nSo the scan found a bulge. It didn't find his pain. Most back pain has no single cause you can point at, and it settles by itself.\nSo ask first. New weakness, or numbness? Fever? Weight loss? Cancer before? A bad fall? Severe pain at night? Then yes, look for the cause, and quickly. Trouble passing urine, or numb between the legs? That's an emergency.\nNone of that? He doesn't need a scan. And he doesn't need his bed. He needs to keep moving.\nTreat the man who walked in. Not the picture he brought.",
+ "story": "Hook: a scan slaps onto a light box, one disc bulging, a red circle is drawn round it at 0.4 s. Man in his forties behind it, hand on his lower back. Then a sunny street: postman, teacher in hijab, runner, all moving easily; a scanner frame slides over them and their lower spines light up from the side. Several (not all) show bulges or wear, label NO PAIN. Travel into the spine, side view, belly side and back side correct: plump young disc, then years pass in baked steps, it dries, flattens, spreads; a hair turns grey as match image. Score: PAIN gauge stays at zero while the disc changes. Card crossed out: THE SCAN EXPLAINS IT. Red-flag strip: WEAK OR NUMB, FEVER, WEIGHT LOSS, CANCER, BAD FALL, NIGHT PAIN; then a red card: CAN'T PASS URINE, NUMB BETWEEN THE LEGS = EMERGENCY. No flags: scan and bed crossed out, he walks. End: he passes the light box, loop.",
+ "facts": [
+  "Bulges, degeneration, bone spurs are common in people without pain -> cards.bck-pathology-04, sum.97-s2-07",
+  "Trap: the MRI bulge is the cause -> cards.bck-pathology-09",
+  "Mostly mechanical, no single cause, settles by itself -> sum.97-s2-01",
+  "Red flags -> cards.bck-presentation-02; urinary retention or incontinence = cauda equina, immediate MRI -> sum.97-s2-12, cards.bck-complications-04",
+  "No routine imaging without red flags; stay active, no bed rest -> cards.bck-diagnosis-04, cards.bck-s4-aud02",
+  "Discs dry and flatten with age -> basic anatomy"
+ ],
+ "note": "Dropped 'ten people, many bulge': the lesson only says 'common', so show several, not a counted share. A bulge CAN matter when it matches leg symptoms or a deficit. Review: Cauda equina signs separated out as an emergency, and trauma added to the red flags (lesson bck-complications-04, sum.97-s2-01; https://www.nhs.uk/conditions/back-pain/).",
+ "reviewed": true
+}

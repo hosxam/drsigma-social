@@ -1,0 +1,18 @@
+{
+ "no": 128,
+ "lesson": 95,
+ "name": "kettleclock",
+ "title": "Two women wake with stiff hands. Why does the clock matter?",
+ "text": "Two women wake up with stiff hands. So why do you ask them when it wears off?\nSeven o'clock. Neither of them can make a fist.\nThe first is seventy. The cushions in her finger joints are worn. She fills the kettle, she moves her hands, and by twenty past seven, they work.\nThe second is thirty eight. Twenty past seven. Nothing. Half past eight, and she still can't close a button.\nGo into her knuckle. The lining should be thin, like tissue paper. But her own immune system is attacking it. It's swollen, and a night of lying still has set it hard. And it's creeping over the bone, and eating it. What it eats doesn't grow back.\nSo don't tell her it's just age. This looks like rheumatoid arthritis. Over an hour, small joints, both hands. Even if her blood tests are normal, refer her urgently.\nHalf an hour or less? That's more like wear. Over an hour? Think inflammation.\nGood morning. What time did your hands wake up?",
+ "story": "Hook: split screen, two bedside clocks hit 7:00, two pairs of hands try to close and stop halfway. Left: a grandmother in hijab, finger-end joints with small bony bumps. Right: a woman of 38 in hijab, swollen knuckles and wrists, the same on both hands, end joints normal. Kettle scene: left hand loosens at 7:20. Right clock keeps running to 8:30, button slips. Travel into the right knuckle (MCP joint): bone ends, smooth cartilage, thin lining turning thick and red-violet, immune cells pouring in, its edge creeping over the bone margin and leaving a small notch that stays. Score: STIFFNESS bar per hand, with a line at 30 MIN and one at 60 MIN. Cards crossed out: IT'S JUST AGE and NORMAL BLOODS, SO NO. Card: REFER URGENTLY. End: both clocks ring 7:00 again, loop.",
+ "facts": [
+  "Over 60 minutes for RA, 30 minutes or less for OA -> cards.rha-definition-02b, cards.rha-definition-04b, cards.rha-definition-10",
+  "Rest stiffens inflamed joints, they loosen slowly -> cards.rha-definition-02b",
+  "OA is worn cartilage, eased by movement -> cards.rha-patho-06a, cards.rha-presentation-10",
+  "RA: immune attack on the lining, small joints, symmetric -> cards.rha-definition-02",
+  "Pannus invades bone, erosions are permanent -> cards.rha-patho-05",
+  "Refer urgently even with normal bloods -> cards.rha-management-02"
+ ],
+ "note": "'More like wear' and 'looks like' because the clock points to the cause, it does not prove it.",
+ "reviewed": true
+}

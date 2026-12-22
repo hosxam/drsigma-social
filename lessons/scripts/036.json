@@ -1,0 +1,16 @@
+{
+ "no": 36,
+ "lesson": 9,
+ "name": "closingpipe",
+ "title": "He was born pink. Why is he blue on day three?",
+ "text": "He was born pink. It's day three, and he's turning blue. What changed?\nSomething that happens to every baby.\nIn the womb, the lungs aren't used yet. So there's a little pipe, a shortcut, between the two big arteries above the heart. After birth, nobody needs it. So it closes.\nBut this boy was born with a blocked road from his heart to his lungs. And for two days, that little pipe was quietly doing the job. It carried blood the other way, into his lungs.\nNow it's closing, on time. Less and less blood gets through to pick up oxygen.\nCould it be an infection? It could. Check for that too. But a blue baby in the first week? Think heart.\nThere's a signal that kept the pipe open before he was born. Prostaglandin. Give it back, through a drip, and the pipe can open again. Don't wait for the heart scan to start it.\nIt isn't the cure. It buys time. Watch his breathing.\nPink again. The pipe is holding.",
+ "story": "Hook: a sleeping newborn's lips and fingertips shift from pink to blue at 0.4 s, calendar flips to DAY 3. Place: cot by a window, mother's hand (long sleeve) on the blanket. Travel into the chest: heart with the aorta and the lung artery above it, short pipe (duct) joining them. Womb view: lungs folded, blood takes the pipe FROM lung artery TO aorta. After birth in this boy: the outlet from the right side to the lung artery is blocked, so blood runs the other way, FROM aorta TO lung artery. Baked steps: pipe narrows. Score: OXYGEN gauge falling as fewer red cells reach the lungs. Card crossed out: ONLY AN INFECTION. Prostaglandin beads arrive by drip, touch the pipe wall, it widens, gauge climbs. Label BEFORE THE HEART SCAN. End: pink face, pipe glows, calendar flips back, loop.",
+ "facts": [
+  "Duct joins pulmonary artery and aorta; lungs bypassed before birth; prostaglandin falls after birth and the duct starts to close in 10 to 15 hours -> cards.chd-patho-02",
+  "Duct feeds the lungs in pulmonary atresia, severe Fallot -> cards.chd-definition-07, sum.8-s2-26",
+  "IV prostaglandin E1 before the echo keeps or reopens the duct until repair -> sum.8-s2-27, cards.chd-management-03",
+  "Cyanosis in the first week is an emergency; sepsis is also considered in low-oxygen newborns -> https://www.msdmanuals.com/en-gb/professional/pediatrics/congenital-cardiovascular-anomalies/overview-of-congenital-cardiovascular-anomalies"
+ ],
+ "note": "Crossed-out card changed from IT'S AN INFECTION to ONLY AN INFECTION: sepsis is a real alternative and is checked alongside. Review: added 'Watch his breathing': prostaglandin E1 can stop a newborn's breathing (LHSC NICU alprostadil monograph).",
+ "reviewed": true
+}

@@ -1,0 +1,20 @@
+{
+ "no": 30,
+ "lesson": 3,
+ "name": "kidneytap",
+ "title": "He took a painkiller for his knee. Why are his lungs filling with water?",
+ "text": "On Monday, he started a painkiller for his knee. By Thursday, he couldn't lie flat. What did it do to his lungs?\nNothing. It went for his kidneys.\nHis heart is weak. But he's been steady for a year, because his kidneys keep letting salt out. Water follows the salt.\nTo hold that tap open, the kidney uses small messengers, called prostaglandins. But his sore knee uses them too.\nThe tablet can't tell them apart. It switches them off in both places. The knee goes quiet. And the tap turns shut.\nSo salt stays. Water stays with it. His ankles swell. The blood backs up behind the weak heart. And water seeps into the lungs.\nOnly a painkiller? Diclofenac, ibuprofen, naproxen, celecoxib. In heart failure, each one can do this. So swapping won't save him. Paracetamol is the safer choice.\nAnd weigh him every morning. The scale sees the water before he does. Can't breathe lying flat? That's hospital, today.\nHis knee feels great. Ask what he took for it.",
+ "story": "Hook: a tablet drops into a glass of water at 0.2 s and the water in the glass starts to climb, over the rim, up the wall behind a man propped on three pillows. Travel through the blood, past the lungs, to a kidney drawn with one brass tap. Small gold messengers hold the tap open, salt cubes and water run out. Same messengers in the knee. The tablet's grey beads switch both off: knee stops glowing, tap turns shut. Score: a WATER level line drawn across his whole body outline, rising from ankles to lungs. The left side of the heart backs up into the lung vessels (heart's left side is on the viewer's right). Air sacs fill with clear blue. Card crossed out: ONLY A PAINKILLER. Three other boxes crossed, paracetamol stays. Bathroom scale ticks upward. End: he rubs his knee, reaches for the tablet, loop.",
+ "facts": [
+  "days of an NSAID tipping stable heart failure -> cards.hf-patho-01",
+  "NSAIDs block prostaglandins the kidney needs to push salt out -> cards.hf-patho-04",
+  "water follows salt -> cards.hf-patho-03",
+  "left heart backs up into the lungs -> cards.hf-patho-07",
+  "ankle swelling -> cards.hf-patho-09",
+  "every NSAID including COX-2; paracetamol safer -> cards.hf-complications-07",
+  "daily weights catch fluid early -> cards.hf-complications-11",
+  "prostaglandins drive joint pain -> basic physiology: inflammation"
+ ],
+ "note": "Hook changed from 'drown a man' to a timeline, so it carries less drama. Review: 'started a painkiller', since the lesson case is days of tablets, not one. Added that breathlessness lying flat needs hospital today.",
+ "reviewed": true
+}

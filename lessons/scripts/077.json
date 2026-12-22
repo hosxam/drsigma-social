@@ -1,0 +1,16 @@
+{
+ "no": 77,
+ "lesson": 49,
+ "name": "toofastdown",
+ "title": "His Pressure Is 220. Why Can Fixing It Fast Blind Him?",
+ "text": "His pressure is two hundred and twenty. It's damaging his eyes. So why can fixing it fast make him blind?\nLook at the arteries in his brain. For years, the pressure has been high. So they grew thick, and they learned to stay tight. That kept the flow just right.\nNow somebody wants it normal, in an hour. The pressure drops like a stone. But those arteries can't relax that fast.\nSo the flow falls with it. And the far edges of the brain run dry first. One of those edges is where he sees.\nThe number looks beautiful. And he says, who turned off the lights?\nSo go down in steps. Intensive care, and a drip you can turn up and down. Take off about a fifth to a quarter, in the first hour or two. Then slowly. A torn aorta goes faster. A stroke has its own rules.\nAnd no organ damage? Then it isn't an emergency. Tablets, and a clinic.\nYou're not chasing normal tonight. You're landing a plane.",
+ "story": "Hook: a monitor number 220 plunges and the whole picture blacks out from the edges at 0.4 seconds, then rewinds to 220. Travel from the eye (swollen optic disc, clean) back into the brain's arteries. Cross-section: over flipping years the wall thickens and the channel tightens, flow steady. Two stacked gauges as the score: PRESSURE and BRAIN FLOW. Fast drop: pressure falls, the stiff artery does not open, flow follows it down; on a brain map the border zones between artery territories dim first, including the one at the back near the visual cortex (occipital lobe). Cream card crossed out: NORMAL IN AN HOUR. Second run: a staircase, or a plane on a gentle glide path; first step MINUS 20 TO 25 PERCENT, ONE TO TWO HOURS, drip dial in a hand, flow stays green. Side door: NO ORGAN DAMAGE, clinic. End: wheels touch down, monitor back to 220, loop.",
+ "facts": [
+  "Above 180/120 plus organ damage is an emergency; papilloedema counts; ICU, titratable IV drug, 20-25% fall in MAP over 1 to 2 hours -> sum.48-s2-25, sum.48-s2-27",
+  "Too fast causes cardiac and cerebral ischaemia -> sum.48-s2-28, cards.hse-cx-07",
+  "Severe pressure without damage: outpatient -> cards.hse-mg-09",
+  "Autoregulation shifted upwards in chronic hypertension; cortical blindness and stroke reported after excessive rapid lowering; aortic dissection needs fast lowering -> https://pmc.ncbi.nlm.nih.gov/articles/PMC10539169"
+ ],
+ "note": "Blindness is not in the lesson (it says cerebral ischaemia); supported by the review cited, from case reports, so the script says 'can'. Aortic dissection exception added. The 20-25% refers to mean pressure. Review: stroke exception added: acute ischaemic stroke is lowered less and later (https://pmc.ncbi.nlm.nih.gov/articles/PMC10539169/table/Tab7).",
+ "reviewed": true
+}

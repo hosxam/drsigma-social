@@ -1,0 +1,19 @@
+{
+ "no": 148,
+ "lesson": 109,
+ "name": "silentshield",
+ "title": "She got into the paracetamol. She's singing. Why rush to hospital?",
+ "text": "An hour ago, she got into the paracetamol. Now she's singing in the back seat. So why is her father driving to the hospital?\nShe's four. No pain. She looks completely well. That's the trap.\nGo down to her liver. It clears the drug. But a small part turns toxic on the way. Normally, a shield in the liver mops that up.\nToo much, and the shield runs thin. Then it's gone. And the toxic part starts on the liver itself.\nUntreated, day one can look perfect. By day three, she could be yellow, and confused.\nSo her smile tells you nothing. Don't send her home on it, or make her vomit.\nFind out when it happened. Take a blood level at four hours, and read it on the chart. Too high? Give acetylcysteine. It rebuilds the shield. And it works best in the first eight hours, while she still looks fine.\nNot sure when, or how much? Treat.\nShe's still singing. He was right not to wait.",
+ "story": "Hook: a small girl sings in a car seat, feet kicking; at 0.3 s the camera drops through her to a liver where one shield tile blinks out. No tablets being swallowed, no amounts, no packet close-up; only a closed cupboard clicking shut. Place: the liver, a warm workshop of cells behind a wall of blue shield tiles. Most drug beads leave safely, a few turn orange, a blue tile catches each one. Too many orange beads: tiles used up, first cells dim. Score: SHIELD bar and a clock; above it her face stays cheerful. Untreated branch shown as a faint preview: DAY 1 smiling, DAY 3 yellow and sleepy, then rewound. Cream card crossed out: SHE'S FINE, SEND HER HOME. Blood tube at 4 H, dot on a curve, drip runs, blue tiles return, clock under 8 H. Anatomy: liver under the right ribs. End: back seat, singing, loop.",
+ "facts": [
+  "Silent early, symptoms minor until 48 hours or more -> sum.108-s2-05, cards.tx1-pre-15",
+  "Uses up glutathione, toxic NAPQI builds up; NAC is a glutathione precursor -> cards.tx1-pat-09",
+  "Liver failure peaks 72 to 96 hours; yellow and confused on day 3 -> cards.tx1-com-02, cards.tx1-com-01",
+  "Level at 4 hours or later on the nomogram, single ingestion with known time -> cards.tx1-dia-04, cards.tx1-dia-07",
+  "NAC best within 8 hours, still given after 24 -> cards.tx1-man-26",
+  "Uncertain toxicity: give NAC until ruled out -> cards.tx1-man-26b",
+  "No induced vomiting in a child -> cards.tx1-man-04"
+ ],
+ "note": "Hook changed from 'she swallowed too many tablets' to a four year old's accident with no amounts, so it cannot read as a self-harm method and the single timed level is valid. 'Looks mean nothing' kept.",
+ "reviewed": true
+}

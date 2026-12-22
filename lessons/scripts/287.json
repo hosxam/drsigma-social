@@ -1,0 +1,19 @@
+{
+ "no": 287,
+ "lesson": 180,
+ "name": "lostmessage",
+ "title": "He hit his head. Why is he passing 7 litres a day?",
+ "text": "He hit his head on Friday. By Sunday, he's passing seven litres of urine a day. What's the connection?\nUnder the brain hangs a gland the size of a pea. All day, it sends the kidneys one message. Keep the water. It's a hormone, called vasopressin.\nWhen it arrives, the kidney opens tiny gates, and pulls water back into the blood.\nBut the blow shook that gland. And the messages stopped.\nSo the gates stay shut. The water runs straight past, and out, as pale as tap water. The salt stays behind, and the sodium in his blood climbs.\nIs he simply drinking too much? Then his blood would be watered down. His is getting saltier. He's drinking to keep up.\nSo check the sugar, the sodium, and how strong the urine is. Then send the message yourself. It's called desmopressin. And keep checking the sodium, because too much holds too much water.\nIt started with his head. His kidneys are just waiting for the post.",
+ "story": "Hook: a bicycle helmet hits the ground and rolls, and at 0.4 s a row of big water bottles fills up behind it, one after another, to seven. Boy of twelve, no injury shown. Place one: underside of the brain, pituitary hanging on its stalk, posted envelopes (vasopressin) dropping into the blood. Place two: a kidney collecting duct, water gates in the wall opening when an envelope lands, blue beads returning to the vessel. The knock: the stalk shakes, post box shuts. Gates close, blue rushes down the duct to the bladder, white salt grains stay in the vessel. Score: SODIUM gauge climbing, no numbers. Card crossed out: HE'S DRINKING TOO MUCH, with a thin, watery blood picture beside his salty one. Blood tube, pale urine cup. A green envelope, desmopressin, lands, gates open, gauge eases down slowly to NORMAL, not below. End: helmet on its hook falls again, loop.",
+ "facts": [
+  "Two days after a crash, 7 litres of urine, high sodium, watery urine -> cards.dia-pres-01",
+  "Vasopressin tells the kidney to keep water -> cards.dia-def-07; water channels -> basic physiology",
+  "Head injury can damage hypothalamus and pituitary -> cards.dia-patho-16",
+  "Kidney loses water, not salt -> cards.dia-pres-02",
+  "Only AVP deficiency gives dilute urine plus high sodium, unlike primary polydipsia -> cards.dia-s2-add01",
+  "Desmopressin; too much with free water gives low sodium -> cards.dia-mgmt-24, cards.dia-comp-02",
+  "Glucose as a cause of polyuria -> cards.dia-pres-07"
+ ],
+ "note": "",
+ "reviewed": true
+}

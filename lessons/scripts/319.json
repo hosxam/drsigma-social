@@ -1,0 +1,16 @@
+{
+ "no": 319,
+ "lesson": 209,
+ "name": "bathtub",
+ "title": "Fewer people caught it this year. So why are more people living with it?",
+ "text": "Fewer people caught it this year. But more people are living with it. Did somebody fail?\nPicture a bath. The tap is running, and every drop is a new case. The water in the bath is everybody who has the disease today.\nThis year, the tap was turned down. Good.\nBut look at the drain. People leave this bath in two ways. They're cured, or they die.\nThen came a new medicine. It doesn't cure. But people who used to die young, now grow old. So the drain got narrow. And even with a slower tap, more runs in than runs out. The water rises.\nSomebody sees that line, and says the epidemic is getting worse. No. Those are people who are still alive.\nThe tap is called incidence. New cases, over time. The bath is called prevalence. Everyone who has it, right now.\nIs prevention working? Watch the tap. How many clinics do you need? Measure the bath.\nSo when a number goes up, ask. Tap, or bath?",
+ "story": "Hook: a bathtub in the middle of a town square, one hand turns the tap DOWN hard, and the water level still climbs over a painted line. Everything stays in this one place. Every drop turns into a tiny pixel person as it lands; the bath is a calm crowd standing in water, chatting, never drowning. Score: two counters, always visible, NEW (falling) and LIVING WITH IT (rising). The drain below shows two signs, CURED and DIED; a medicine box arrives and the DIED side closes to a narrow slit, faces grow older. Newspaper chart shoots up, card crossed out: THE EPIDEMIC IS GETTING WORSE. Name plates screwed on: INCIDENCE on the tap, PREVALENCE on the bath rim. A health worker watches the tap, a planner with a ruler measures the bath and clinics pop up. No numbers. End: hand returns to the tap, loop.",
+ "facts": [
+  "Prevalence is the stock, incidence the flow -> cards.epi-presentation-01",
+  "Prevalence = incidence x duration; life-prolonging treatment without cure raises prevalence -> cards.epi-presentation-08",
+  "Such treatment leaves incidence untouched -> sum.208-s2-17",
+  "Recovery and death are the exits; prevention judged by new cases, service need by existing cases -> basic epidemiology, follows from the same lines"
+ ],
+ "note": "",
+ "reviewed": true
+}

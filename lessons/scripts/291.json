@@ -1,0 +1,17 @@
+{
+ "no": 291,
+ "lesson": 184,
+ "name": "theplane",
+ "title": "One boy points at the plane. One just watches. Why does it matter?",
+ "text": "A plane goes over. One little boy points, and turns to his mum. The other one just watches it. Why does that matter?\nLook at what the first boy did. He didn't want the plane. He wanted her to see it too. His eyes go to the plane, to her, and back again. A triangle.\nAnd a lot of learning happens inside that triangle. He points, she says, plane. He laughs, she laughs. Lesson after lesson.\nThe second boy is two. Maybe he loved that plane. But he didn't share it. He also lines up his cars, and a change of routine upsets him.\nHe's just shy, they say. But a shy child usually still shows things to his mum.\nNot pointing isn't a diagnosis. It's a reason to look. Check his hearing first. Then ask for an autism assessment.\nAnd don't wait for the result. Support, with speech and play, can begin now.\nSo next time a plane goes over, point at it. Then see who he looks at.",
+ "story": "Hook: a plane's shadow sweeps across a playground, a small arm shoots up and points (0.4 s). Split screen, two toddlers, each beside his mother (one in hijab, one too). Left: glowing line from boy to plane, plane to mother, mother to boy, a TRIANGLE closes and hums. Right: one line only, boy to plane; his face calm and interested, not sad. Travel into the triangle: words and smiles run round it like beads, small lights switch on in the brain. Score: SHARED MOMENTS counter, climbing left, still on the right. Right boy at home: cars in a neat row. Card crossed out: HE'S JUST SHY. Steps: headphones for the hearing test, a play table with a specialist, and in parallel a therapist on the carpet, joined by his mother. A faint second line begins to glow. Respectful throughout. End: a plane's shadow again, mother points.",
+ "facts": [
+  "Toddler clues: no joint attention (does not point or show to share), little reciprocal play, lining up objects, distress at changed routine -> cards.aut-presentation-02",
+  "Both domains are needed for the diagnosis -> sum.183-s2-01",
+  "Hearing evaluation before the autism assessment (Dubai guideline) -> cards.aut-diagnosis-02",
+  "Behaviour and speech therapy must not wait for other testing -> cards.aut-management-02",
+  "Shared attention supports language learning; shy children usually still share with a parent -> basic child development"
+ ],
+ "note": "Rule corrected: the lesson puts a hearing check first and needs both domains, so no pointing is told as a reason to assess, not as a diagnosis.",
+ "reviewed": true
+}

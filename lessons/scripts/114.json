@@ -1,0 +1,19 @@
+{
+ "no": 114,
+ "lesson": 81,
+ "name": "whitesand",
+ "title": "Cough, runny nose, red eyes. What did she see in his mouth?",
+ "text": "A cough, a runny nose, and red eyes. The waiting room is full of them. So why did she look in his mouth, and shut the door?\nShine the light on the inside of his cheek, next to the back teeth. The lining is red. And on it, tiny white grains, like somebody spilled sand.\nA cold doesn't do that.\nHis skin still looks perfect. But in a day or two, a rash will start at his hairline, and walk down.\nThis is measles. And here's why she shut the door. He coughs, and the virus hangs in the air. It can float there for two hours after he's gone. Out of ten people with no protection, about nine will catch it.\nSo she doesn't wait for the rash, or for the lab. A mask on him, a room of his own, and a call to public health.\nNot every child shows the grains. So no grains doesn't clear him.\nHe'd missed his vaccine.\nNext child. Runny nose, red eyes. Open wide.",
+ "story": "Hook: a toddler's mouth opens wide and a torch beam snaps on at 0.3 s, white grains sparkle. Place: a clinic, toddler on his father's lap, doctor in hijab. Travel inside the cheek: red wet lining opposite the UPPER back teeth, tiny white grains on a red base (not on tongue or tonsils). Card crossed out: IT'S JUST A COLD. Body outline: calendar flips one or two days, flat red rash starts at hairline and behind the ears, moves DOWN to trunk and limbs. Waiting room from the side: a cough releases fine glowing dots that hang in the air, child leaves, clock runs to 2 HOURS, dots still there. Score: DOTS IN THE AIR bar. Ten unprotected people icons, nine light up. Action row: MASK, AIRBORNE ROOM, CALL. Card: NO GRAINS? NOT CLEARED. End: next child sits, mouth opens, loop.",
+ "facts": [
+  "Fever plus cough, coryza, conjunctivitis first -> cards.mmr-presentation-02",
+  "Koplik spots: white grains on red base opposite upper molars, measles only, about 70% -> cards.mmr-diagnosis-04",
+  "Rash usually 1 to 2 days after the spots -> cards.rubell-s2-add01; starts on the face, moves down -> cards.mmr-presentation-04",
+  "Airborne up to 2 hours -> cards.mmr-patho-02",
+  "More than 90% of exposed non-immune people catch it -> cards.mmr-definition-04",
+  "Mask, airborne isolation room, report before lab -> cards.mmr-management-04, cards.mmr-diagnosis-11",
+  "UAE: two MMR doses, 12 and 18 months -> cards.mmr-definition-05b"
+ ],
+ "note": "Hook idea said spots come a day before the rash: lesson says usually 1 to 2 days, and only about 70% show them, so absence does not clear a child.",
+ "reviewed": true
+}

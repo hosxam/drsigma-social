@@ -1,0 +1,20 @@
+{
+ "no": 253,
+ "lesson": 159,
+ "name": "innocentcat",
+ "title": "The Cat Isn't the Danger in Pregnancy. So What Is?",
+ "text": "Everyone tells her to give away the cat. What if it isn't really about the cat?\nThe danger is a parasite. Toxoplasma. It's in soil. It's in raw meat. And yes, it can be in what a cat leaves behind.\nIf she met it years ago, her body remembers. The guards know that face, and the risk to the baby is low.\nBut what if she meets it now, for the first time? No guards yet. It reaches the placenta, and it can cross. On the other side is a baby whose brain and eyes are still being built. The earlier, the worse the damage.\nAnd she may not feel a thing.\nSo the cat can stay. Let someone else do the litter, every day. Fresh mess can't infect anyone for at least a day. Gloves in the garden. Wash the salad. Cook the meat right through.\nWorried? A blood test, then another. Found early, there's treatment.\nIt was never who she lives with. It's when she meets it.",
+ "story": "Hook: a suitcase and a cat carrier drop by the front door at 0.3 seconds; the cat looks up, offended; pregnant woman in a hijab stands with a hand on her bump. Three small sources light up: garden soil, a pink steak, the litter tray. Travel along: mouth, gut, blood, placenta. The world is the placenta wall as a guarded gate with the baby resting beyond it (calm silhouette). Split screen. Left, MET IT YEARS AGO: Y-shaped guards hold a portrait of the parasite and stop the crescent shapes. Right, FIRST TIME NOW: empty posts, crescents slip across toward a half-built brain and eyes drawn as scaffolding. Score: a PREGNANCY timeline, early marked WORSE DAMAGE. Cream card crossed out: GIVE AWAY THE CAT. Then gloves, tap water on salad, well-cooked meat, someone else emptying the tray daily. Two blood tubes. End: carrier unpacked, cat asleep beside her, loop.",
+ "facts": [
+  "The risk is the timing of first infection, not the cat -> cards.inp-patho-01, cards.inp-patho-04",
+  "Caught from cat faeces or soil, crosses the placenta -> cards.inp-patho-02",
+  "Earlier infection more severe, later more likely -> cards.inp-patho-07",
+  "Usually no symptoms -> cards.inp-c21-20",
+  "Brain and eye damage -> cards.inp-c21-21",
+  "Serial IgG; spiramycin before 18 weeks -> cards.inp-diagnosis-11, cards.inp-c21-33",
+  "Gloves, daily litter (infectious only 1 to 5 days after shedding), rinse produce, cook meat -> https://www.cdc.gov/toxoplasmosis/prevention/index.html",
+  "Someone else should change the litter if possible -> https://www.cdc.gov/toxoplasmosis/risk-factors/index.html"
+ ],
+ "note": "Meat, salad and litter advice is not in the lesson; taken from CDC. Hook softened: cat faeces are still a source. Review: crossing the placenta is a risk, not a certainty (cards.inp-patho-02).",
+ "reviewed": true
+}

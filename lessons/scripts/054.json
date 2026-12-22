@@ -1,0 +1,17 @@
+{
+ "no": 54,
+ "lesson": 27,
+ "name": "sharedexit",
+ "title": "A stone the size of a pea. How can it make him digest himself?",
+ "text": "His own body has started to digest him. It began with a stone, the size of a pea. How?\nTwo pipes meet here. One brings bile from the gallbladder. The other brings juice from the pancreas. And they share one small door into the gut.\nThat juice is strong. It takes apart meat and fat. So the pancreas ships it asleep. It should only wake up on the other side of the door.\nThen a gallstone rolls down, and jams the exit.\nThe pressure climbs, back up the pipe. And the juice wakes up early. Inside the gland. It doesn't know the difference between dinner and him.\nThe pain bores straight through to his back.\nSomebody hears that he drinks, and stops thinking. But gallstones are the most common cause. So everyone gets an ultrasound. Even the heavy drinker.\nGive fluids, and pain relief. Most stones pass on their own. But if the attack was mild, take the gallbladder out before he goes home. Or the next pea is on its way.",
+ "story": "Hook: a small stone drops, bounces twice and plugs a doorway with a clack; everything behind it shudders. Place: the shared exit into the duodenum, cut open: bile duct from above, pancreatic duct from the left of the body, meeting at one door (ampulla). Patient's right on screen left; gallbladder under the liver, pancreas head inside the curve of the duodenum. Enzymes drawn as small sleeping scissors in capsules flowing out. Stone jams, PRESSURE gauge climbs, scissors open their eyes inside the gland and begin snipping its lobules, which turn from peach to swollen red, clean, no blood. Man leans forward, a line of pain runs front to back. Card HE DRANK TOO MUCH crossed out over a glass. Ultrasound fan shows stones with dark shadows. Drip, pressure falls, stone pops through. Gallbladder with more stones is removed. End: another stone rolls to the edge.",
+ "facts": [
+  "Shared exit, stone or swelling blocks it, pressure starts the attack -> cards.pan-patho-02",
+  "Enzymes switch on inside the gland -> cards.pan-patho-04, cards.pan-definition-02",
+  "Pain through to the back, eased leaning forward -> lesson 27 header line Classic",
+  "Gallstones 40 to 70%, alcohol 25 to 35%, ultrasound in everyone even a heavy drinker -> sum.26-s2-05, cards.int-pancreatitis-patho-r15-02, cards.pan-patho-07",
+  "Fluids, opioids, most stones pass, mild attack: cholecystectomy same admission -> cards.pan-management-14, sum.26-s2-06"
+ ],
+ "note": "",
+ "reviewed": true
+}

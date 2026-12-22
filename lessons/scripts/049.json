@@ -1,0 +1,17 @@
+{
+ "no": 49,
+ "lesson": 18,
+ "name": "wetsponge",
+ "title": "They drained the fluid and he felt better. Why is he drowning now?",
+ "text": "They drained the fluid from his chest, and he could breathe again. Ten minutes later, he's coughing up froth. What went wrong?\nIt went too fast.\nFor weeks, fluid had been filling the space around his lung. And the lung was pressed flat, like a sponge under a book.\nThen the fluid came out, nearly two litres in one go. The book is gone. The lung springs open.\nBut the tiny vessels in it have been squashed for weeks. Stretch them that suddenly, and they start to leak. So water pours in, this time inside the lung.\nIt's rare. But it can kill, and you can't predict it.\nSo don't empty it all, just to save him a second needle. Go slowly, by syringe or by gravity. No wall suction. As a rule, stop at one and a half litres.\nAnd listen to him. If he coughs, if his chest hurts or feels tight, stop there.\nThe rest can come out another day. Let the sponge open slowly.",
+ "story": "Hook: a man on the edge of a bed smiles in relief, then coughs hard into a tissue at 0.4 s, oxygen number starts to fall. Place: bright ward, drainage bag on the floor. Travel in through the side of the chest: ribs, then a layer of amber fluid OUTSIDE the lung, lung pressed small and dark toward the middle; a book on a sponge as a quick match image. Fluid level drops fast, LITRES counter runs to 1.8. Baked steps: lung springs open, air sacs pop round, their thin vessel walls show gaps, clear fluid seeps INTO the sacs. Score: LITRES counter plus OXYGEN gauge. Card crossed out: TAKE IT ALL OUT. Rewind: syringe and gravity bag, slow; wall suction with a cross; counter stops at 1.5, STOP line. He coughs, hand closes the clamp. Needle enters just ABOVE a rib. End: lung opens slowly, man smiles, loop.",
+ "facts": [
+  "1.8 L off, ten minutes later coughing, froth, oxygen falling -> cards.ple-complications-01",
+  "Re-expansion pulmonary oedema: rare, unpredictable, can be life-threatening; drain slowly by syringe or gravity, in general 1.5 L at most -> cards.ple-complications-02",
+  "No vacuum bottles or wall suction; stop for tightness, pain or cough -> sum.17-s2-04",
+  "Trap: emptying it to save a second tap -> cards.ple-complications-15",
+  "Sudden re-expansion makes the small lung vessels leakier (mechanism not fully understood) -> https://pmc.ncbi.nlm.nih.gov/articles/PMC7993174"
+ ],
+ "note": "Hook said 'drained his lung': the fluid is around the lung, not in it, so corrected.",
+ "reviewed": true
+}

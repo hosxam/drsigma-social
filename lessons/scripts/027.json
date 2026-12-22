@@ -1,0 +1,16 @@
+{
+ "no": 27,
+ "lesson": 2,
+ "name": "sofastairs",
+ "title": "His chest hurts on the stairs and stops on the sofa. So is it serious?",
+ "text": "His chest hurts on the stairs. He sits on the sofa, and it's gone. So was it ever serious?\nWatch his heart while he's sitting. It needs a little blood, and it gets it. Even through this artery, where years of plaque have left a narrow gap.\nNow he climbs. The heart beats faster. It asks for much more oxygen. A healthy artery would open up. This one can't.\nSo the muscle goes hungry. He feels a tightness, in the chest, the jaw, or the arm.\nHe sits. The heart slows. And the same narrow gap is enough again. Within about five minutes, he's fine.\nHe tells his wife that he pulled a muscle. But it comes with the same effort, and it fades with rest. That's angina. Get his heart tested.\nAnd if it ever comes at rest, or rest doesn't stop it? The plaque may have cracked, with a clot growing on it. Call an ambulance.\nThe sofa didn't fix his heart. It only stopped asking it for more.",
+ "story": "Hook: a foot lands on a stair and a red pulse squeezes his chest (0.4 s), hand to breastbone; cut to him dropping on the sofa, the red fades. Travel to the front of the heart, into one coronary artery: plaque in the wall, a narrow gap, red cells in single file. Score: two bars side by side, NEEDS and GETS, always visible. On the sofa they match. On the stairs NEEDS shoots up, GETS stays, the muscle beyond the gap turns dusky; a healthy artery beside it widens. He sits, NEEDS drops, the muscle pinks up. Card crossed out: IT'S A PULLED MUSCLE. ECG and heart scan. Then night, he lies still: the plaque cracks, a clot grows, the bars part while he rests, the phone lights up. End: he stands up from the sofa, foot on the first stair.",
+ "facts": [
+  "Exertion raises demand, narrowed artery cannot raise supply, rest drops demand -> cards.cad-patho-05",
+  "Chest, jaw, arms; relieved within about 5 minutes; ECG then test by likelihood -> sum.1-s2-01",
+  "Same effort, same tightness -> cards.cad-presentation-04",
+  "Rest pain: cracked plaque with clot, emergency -> cards.cad-definition-05"
+ ],
+ "note": "Rest pain worded 'may have cracked', because spasm also causes rest pain in the lesson. Review: the ambulance line now also covers effort pain that rest does not stop, a missing safety exception (sum.1-s2-02).",
+ "reviewed": true
+}

@@ -1,0 +1,18 @@
+{
+ "no": 28,
+ "lesson": 2,
+ "name": "earlynumber",
+ "title": "His blood test is normal. And he's having a heart attack. How?",
+ "text": "His blood test is normal. And he's having a heart attack. How?\nForty minutes ago, something heavy sat down on his chest. It hasn't got up.\nGo into the artery. A crack in the wall. A clot on top. Beyond it, the muscle is starving.\nNow look at one muscle cell. It's packed with a protein called troponin. Only when the cell is damaged does it leak out, into the blood. That takes time.\nSo the blood test is counting the wreckage. There isn't much to count yet.\nBut the heart has a faster alarm. Electricity. Starve the muscle, and its signal changes within minutes. On his E.C.G., one stretch of the line has lifted. That's S.T. elevation.\nSo nobody sends him home. Nobody waits for a second test. That line, with that pain, means open the artery now. A wire. A balloon. A stent. Can't be done within two hours? Then a clot busting drug, if it's safe.\nTonight, his troponin will be high.\nThe test wasn't wrong. It was early.",
+ "story": "Hook: two results land side by side at 0.3 s: a blood tube with a green tick, and an ECG strip whose line jumps up and glows red. Man in his fifties, hand on his chest, clothed. Place: a coronary artery, then one heart muscle cell packed with small gold troponin beads. Baked steps: crack in the plaque, clot seals the artery, muscle downstream dims. Beads still held behind the cell wall. Score: a race of two bars with a clock, ECG shoots to the top within minutes, TROPONIN crawls. Cream card crossed out: NORMAL TROPONIN, SEND HIM HOME. Lab clock spins, nobody waits; wire passes the clot, balloon opens, stent stays, muscle brightens. Side tile: OVER 2 HOURS AWAY, clot drug. Tonight: beads leak, bar finally rises. Anatomy: ST segment lifted, not just a tall spike; same artery all through. End: tube and strip land again, loop.",
+ "facts": [
+  "Troponin leaks as muscle is damaged, lags behind and can be normal early; the ECG makes the STEMI diagnosis -> cards.cad-diagnosis-04, cards.cad-diagnosis-01",
+  "ST elevation in neighbouring leads with pain means STEMI -> sum.1-s2-09, cards.diseas-s3-add01",
+  "Plaque cracks and a clot forms -> cards.cad-definition-05",
+  "Primary PCI within 120 minutes of first medical contact, otherwise fibrinolysis -> sum.1-s2-11, sum.1-s2-12",
+  "Never delay reperfusion for serial troponins; a first normal troponin changes nothing -> cards.rc26-cad-01a, cards.cad-s4-aud02",
+  "ECG changes appear within minutes of a blocked artery -> basic physiology"
+ ],
+ "note": "Hook 'his heart test is normal' changed to 'his blood test is normal': the ECG is also a heart test, and it is abnormal here. Review: Added 'if it's safe' to the clot-busting drug: bleeding risk can rule it out.",
+ "reviewed": true
+}

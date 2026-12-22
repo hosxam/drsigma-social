@@ -1,0 +1,20 @@
+{
+ "no": 255,
+ "lesson": 161,
+ "name": "stucktraveller",
+ "title": "Her pregnancy test is positive, but her womb is empty. Where is it?",
+ "text": "Her test is positive. Her womb is empty. So where is the pregnancy?\nIt starts up here, in a narrow tube. Then it rolls down into the womb.\nThis one got stuck on the way. Sometimes an old infection has scarred the tube. Often, there was no warning at all.\nSo it settles where it is. And it grows.\nA womb can stretch for nine months. A tube can't. The wall gets thin. It starts to bleed. She feels an ache.\nAnd if nobody finds it, the tube can tear.\nToo early to see, come back later? Maybe. But nobody knows that yet. Until you find it, it could be in the tube.\nIf she's stable, repeat the hormone after forty eight hours, and scan again. Sudden pain, or a faint? She comes straight back.\nAlready pale and dizzy? Don't wait for a number. She needs an operation.\nA positive test is only half an answer. The other half is an address.",
+ "story": "Hook: a test stick drops into frame, two lines light up, and at 0.4 s the ultrasound screen behind it shows an empty womb. Woman in hijab. Travel into the pelvis, front view: uterus in the middle, two tubes, ovaries. A small glowing ball of cells rolls along one tube, snags on a scarred fold and stops. Keep the same side all through. It digs in and grows in baked steps while the tube wall thins. Score: a WALL gauge falling beside a week counter. Card crossed out: TOO EARLY, COME BACK. Then two blood tubes with a 48 H clock between them and a second scan. Split: stable woman seated with a written advice sheet, pale woman on a trolley going through theatre doors. End: a map pin hovers over the womb, finds nothing, slides to the tube, and we pull back to the test stick.",
+ "facts": [
+  "starts in the tube and travels to the womb over days -> basic physiology: fertilisation and implantation",
+  "past infection damages tubes -> cards.sab-patho-05",
+  "about a third have no risk factor -> cards.sab-c21-16",
+  "tube is the usual site; pain, bleeding -> sum.160-s2-08",
+  "untreated tube usually ruptures -> sum.160-s2-10",
+  "empty scan could be an ectopic until located -> cards.sab-c21-37",
+  "two hCG 48 hours apart, repeat scan, return advice -> sum.160-s2-13",
+  "unstable: resuscitate and operate -> sum.160-s2-09"
+ ],
+ "note": "Rule softened: an empty womb is a pregnancy of unknown location, so 'could be ectopic until located'. The lesson bars treating on a guess.",
+ "reviewed": true
+}

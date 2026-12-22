@@ -1,0 +1,18 @@
+{
+ "no": 261,
+ "lesson": 164,
+ "name": "powercut",
+ "title": "Small Body, Normal Head. Who Is Starving Him?",
+ "text": "On the scan, his head is the right size. His belly is too small. Who is starving him?\nEverything he gets comes through one cable, from the placenta. And hers is running low.\nSo his body acts like a city in a power cut. It keeps the hospital lit, and switches off the suburbs. The arteries to his brain open wide. The belly gets less.\nThat's why his head kept growing. It's a rescue plan.\nJust small? Some babies are. Healthy, and small all over. But a normal head on a thin body, points at the placenta.\nSo listen to the cord. Blood should keep moving forward, even between heartbeats. When the placenta fails, it gets weaker. Then it stops. Late on, it runs backwards.\nBed rest won't feed him. No tablet will. So check that flow, every week or two, and let it choose the day. Good flow, he can stay till near term. Poor flow, he comes out sooner.\nAnd when the cable fails, bring him out to the food.",
+ "story": "Hook: ultrasound callipers snap across a normal head, then slide to a tiny belly and flash at 0.4 seconds. Travel inside the womb: calm baby silhouette, one glowing cord to a placenta whose lights are flickering. Overlay a night city on the baby's body: brain is the hospital, always lit; belly, liver and fat are suburbs going dark street by street. Brain arteries widen, belly arteries narrow. Score: the umbilical artery trace, always at the bottom: forward flow between beats, then weaker, then a gap, then a dip below the line. Two babies compared: one small all over with steady flow, one thin with a normal head. Cream card crossed out: HE'S JUST SMALL. Second card crossed out: BED REST. A calendar whose birth date slides earlier as the trace worsens. End: newborn wrapped and feeding in his mother's arms (hijab), cord light fades, back to the callipers.",
+ "facts": [
+  "Small abdomen, spared head: placental insufficiency -> cards.grw-pat-07",
+  "Middle cerebral artery widens, brain sparing, the abdomen pays -> cards.grw-pat-02",
+  "Many small babies are healthy, constitutionally small -> cards.grw-c21-01",
+  "Umbilical Doppler every 1 to 2 weeks -> cards.grw-dia-02",
+  "Absent then reversed end-diastolic flow -> cards.grw-s5-add01",
+  "No treatment grows the fetus; no activity restriction or sildenafil; delivery timed by Doppler -> sum.163-s2-02"
+ ],
+ "note": "Symmetric smallness can also be disease (early fetal cause), so the script says only that some small babies are healthy. Review: 'he can stay' had no limit; the lesson delivers at 38 to 39 weeks even with normal flow (sum.163-s2-02).",
+ "reviewed": true
+}

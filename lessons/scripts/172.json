@@ -1,0 +1,19 @@
+{
+ "no": 172,
+ "lesson": 123,
+ "name": "boneclock",
+ "title": "His shin bone is through the skin. Why isn't the scalpel first?",
+ "text": "His shin bone came through the skin. He needs surgery. So why isn't the scalpel first?\nThink of skin as a lid. Under it, bone lives clean. Then his motorbike hits the ground, and the lid comes off. Dust, cloth, and bacteria land on bare bone.\nRight now, they're loose. But a clock has started. They stick. They multiply. Once they settle inside bone, they're very hard to clear.\nThe theatre team needs time to get ready. The germs don't.\nSo the first weapon goes into a vein. An antibiotic, ideally within one hour of the crash.\nThen the team checks the pulse in his foot, and the feeling. They cover the wound with wet gauze and a film. They straighten the leg, and splint it.\nDon't hose it out in the emergency room. And don't stitch it. That shuts the dirt inside.\nNow, the scalpel. It cleans what the antibiotic can't.\nAnd if the wound is tiny? Near a broken bone, treat it the same way.",
+ "story": "Hook: a motorbike wheel spins on sand, a shin guard cracks at 0.3 s and a stopwatch slams down, running. Leg covered by torn trouser cloth, no blood; the opening is a clean pixel cut-away. Travel in: skin drawn as a lid over ivory shin bone (tibia, thinner fibula on the outer side). The lid lifts, grains of sand, threads and small green rods drift down, land, stick, double. Score: GERMS bar and a one-hour clock side by side. A scalpel slides in, gets a WAIT stamp: card crossed out THE SCALPEL. Drip line opens, gold beads travel the vessel and the green bar stalls before the hour. Fingers on the foot pulse, wet gauze, clear film, splint. Small cards crossed out: HOSE IT, STITCH IT. Theatre doors open, light on, scalpel gets its turn. End: a tiny nick near a second broken bone starts the stopwatch again, loop.",
+ "facts": [
+  "wound near a fracture is open until proven otherwise -> cards.so1-definition-02",
+  "contamination drives deep infection -> cards.so1-c21-10",
+  "IV antibiotics ideally within 1 hour of injury, cover, record nerves and pulses, realign, splint -> cards.so1-management-02",
+  "no irrigation in the department, saline gauze and film, do not close -> cards.so1-s4-add01",
+  "closing seals contamination in -> sum.122-s2-03",
+  "surgical excision follows -> cards.so1-management-04",
+  "bacteria adhere and multiply, bone infection is hard to clear -> basic physiology: wound infection"
+ ],
+ "note": "Airway, breathing and circulation come before the whole bundle in the lesson; the script assumes he is stable. Review: realigning is now clearly the hospital team's job, so a bystander does not pull the leg straight.",
+ "reviewed": true
+}

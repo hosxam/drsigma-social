@@ -1,0 +1,17 @@
+{
+ "no": 116,
+ "lesson": 82,
+ "name": "elbowspleen",
+ "title": "His fever is gone and his throat is fine. Why can't he play on Saturday?",
+ "text": "His fever is gone. His throat is fine. And one elbow on Saturday could put him in the operating theatre. Why?\nHe's seventeen, and he's had glandular fever. The virus hides in one kind of white cell. So his body built an army of another kind, to hunt it down.\nNow look behind his left ribs. That's the spleen. Those white cells crowd into it, and it's full of blood. So it's swollen, its thin skin is stretched, and it's peeking out below the ribs.\nAnd here's the trap. The throat gets better first. The spleen is most likely to tear ten to twenty one days after he first saw a doctor. Just when he feels great.\nA thermometer can't clear him. No contact sport, and no heavy lifting, for at least a month. And not until that spleen is back to normal.\nBelly pain, or he faints? Hospital, now. It can tear without any knock at all.\nSo yes, he can go on Saturday. He can carry the oranges.",
+ "story": "Hook: football pitch, two shirts jump for a ball, an elbow swings toward a boy's left side, freeze; the shirt turns to glass and a big purple spleen glows under the elbow. Travel in: left upper belly, spleen behind the lower LEFT ribs. Show normal size tucked behind the ribs, then infected B cells (virus star inside) and big activated T cells pouring into it; it swells, its capsule goes thin and shiny, its tip slides out below the rib edge. Score: two bars on one calendar, THROAT turning green early, SPLEEN still red; days 10 TO 21 shaded. Card crossed out: FEVER GONE, BACK TO SPORT. Kettlebell and boots go into a locker, calendar page AT LEAST 1 MONTH, spleen shrinks back behind the ribs. Warning: boy sits down pale. End: he walks along the bench with a plate of oranges, the ball goes up, loop.",
+ "facts": [
+  "EBV infects B cells, T cells hunt them -> cards.vir-patho-02",
+  "Big nodes and spleen -> cards.vir-presentation-02",
+  "Rupture most likely 10 to 21 days after presentation, only half follow trauma, some painless with low pressure -> cards.vir-complications-05",
+  "No contact sport or heavy lifting for at least 1 month and until the spleen is normal -> cards.vir-management-02",
+  "Spleen lies behind the lower left ribs, rich in blood and lymphoid cells -> basic physiology or anatomy, any textbook"
+ ],
+ "note": "Review: Clearer start point for the 10 to 21 days (lesson: after presentation) and urgency added.",
+ "reviewed": true
+}

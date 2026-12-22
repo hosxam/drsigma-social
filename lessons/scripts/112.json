@@ -1,0 +1,19 @@
+{
+ "no": 112,
+ "lesson": 80,
+ "name": "quietburst",
+ "title": "Why give a steroid with the antibiotic in meningitis?",
+ "text": "Bacteria are growing around his brain. So why give him a drug that calms his immune system?\nHe's nineteen. Fever, a stiff neck, and light hurts his eyes. Bacterial meningitis.\nGo into the thin layer of fluid that wraps the brain. The antibiotic arrives. And it works. The germs burst, one after another.\nBut every one spills. Bits of wall. Bits of poison. And his body sees all that wreckage, and overreacts. The vessels leak. The brain swells, inside a skull that can't.\nAnd in the middle of that fire is the nerve that carries sound. He could survive all this, and wake up to silence.\nSo as the bursting starts, you send in the calm. Dexamethasone, with the first antibiotic dose.\nWon't a steroid make the infection worse? Here, the antibiotic does the killing. The steroid limits the damage.\nBut never hold back the antibiotic to wait for it. Within the hour.\nAnd before he goes home, test his hearing.\nThe germs have to die. Just let them die quietly.",
+ "story": "Hook: a pair of round bacteria bursts like a glass bead right beside a pulsing brain, shock ring, in the first 0.4 s. Cut to a young man shielding his eyes from a lamp. Travel into the fluid space between the brain and its covering: paired round germs (pneumococcus) drifting in clear fluid. Antibiotic drops arrive, germs pop, fragments scatter, vessel walls open, fluid seeps in, the brain presses against the skull. The hearing nerve runs from the brainstem into the inner ear: its glow flickers and a sound wave flattens. Score: SWELLING gauge and HEARING wave, always together. Rewind: this time two syringes, side by side, FIRST DOSE, clock under 1 H. Germs still burst, fragments fall softly, gauge stays low, wave stays open. Card crossed out: STEROIDS MAKE IT WORSE. Card: DON'T DELAY THE ANTIBIOTIC. End: headphones on for the hearing test, a beep, loop to the burst.",
+ "facts": [
+  "Antibiotics within 1 hour, dexamethasone with the first dose, never delaying antibiotics for it -> sum.79-s2-02, cards.mening-s4-add02",
+  "Antibiotic-induced lysis leads to inflammation; steroid goes before or with the first dose -> https://www.aafp.org/pubs/afp/issues/2003/0215/p855.html",
+  "Steroid is given to reduce brain and cranial nerve inflammation and oedema -> https://www.msdmanuals.com/professional/neurologic-disorders/meningitis/acute-bacterial-meningitis",
+  "Deafness comes from inflammation of the eighth nerve or middle ear -> cards.cns-complications-04b",
+  "Brain swelling is an early killer -> cards.cns-complications-02",
+  "Corticosteroids lower the risk of hearing loss (Cochrane, clearest in high-income countries) -> https://pubmed.ncbi.nlm.nih.gov/26362566/",
+  "Test hearing before discharge -> sum.79-s2-03"
+ ],
+ "note": "Hook corrected: the lesson says WITH the first antibiotic dose and never delay the antibiotic for it, so 'before the antibiotic' was dropped. The script does not promise that hearing is saved.",
+ "reviewed": true
+}

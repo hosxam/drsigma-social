@@ -1,0 +1,15 @@
+{
+ "no": 320,
+ "lesson": 209,
+ "name": "behindthecup",
+ "title": "Coffee drinkers got more lung cancer. Was it the coffee?",
+ "text": "People who drink a lot of coffee get more lung cancer. That's really in the studies. So should you put the cup down?\nPut all those coffee drinkers in one big square. Now look at the other hand. A lot of them are holding a cigarette. Smokers tend to drink more coffee. And it's the smoke that goes down into the lung.\nThe cup was just standing next to it.\nSo split the square. Smokers on this side. People who have never smoked on that side. Now compare again. Among those who never smoked, coffee makes no clear difference.\nThe link was real. The reason was wrong. Something was hiding behind both of them, pulling the strings. That's called a confounder.\nAnd don't think a bigger study will fix it. You'll only be more sure of the wrong answer. You have to split the groups. Or better, let a coin decide who gets what.\nSo when two things travel together, ask who's driving.\nFinish your coffee. It was only in bad company.",
+ "story": "Hook: a hand lifts a steaming cup and a red CANCER? stamp slams on it at 0.4 s, the cup rattles. Place: a big city square from a raised angle, small people with cups, two groups (MANY CUPS, FEW CUPS) with a LUNG CANCER bar for each, slightly taller on the coffee side. Camera drops to street level: smoke curls up from BEHIND the cups, cigarettes appear in the other hand. Travel along the smoke down the windpipe into the lung; coffee goes down the food pipe BEHIND it to the stomach. A chalk line splits the square: SMOKERS, NEVER SMOKED. Among never smokers the bars are level. Score: the two bars. Triangle: SMOKING with strings to CUP and LUNG. Card crossed out: COFFEE CAUSES CANCER. Crowd grows huge, gap unchanged. A coin toss makes two mixed groups. End: cup lifted again, loop.",
+ "facts": [
+  "Confounding: a third factor linked to exposure and outcome, e.g. smoking -> cards.epi-complications-10, sum.208-s2-32",
+  "Coffee and lung cancer: raised risk when smoking is not controlled, no association in never smokers -> https://pubmed.ncbi.nlm.nih.gov/27021045/",
+  "Fix by randomisation, stratification or multivariable analysis; a bigger sample does not remove it -> cards.epi-c21-20, sum.208-s2-33"
+ ],
+ "note": "Hook narrowed from 'cancer' to 'lung cancer', which is what the pooled studies show. The increase was modest, so the bars differ only slightly.",
+ "reviewed": true
+}

@@ -1,0 +1,18 @@
+{
+ "no": 96,
+ "lesson": 67,
+ "name": "noshield",
+ "title": "He Ate Beans. Now He's Yellow. How?",
+ "text": "He's six. On Friday, he ate a big plate of fava beans. Now his eyes are yellow. What did the beans do?\nHere's one of his red cells. It carries oxygen all day, and oxygen makes things rust. So it has a shield, an enzyme called G.six P.D.\nHis is weak. He was born that way. On a normal day, nobody would know.\nThen come the beans. They work like rust in a bottle. His friend's cells shrug it off. His can't. The red pigment clumps. The spleen takes bites out of the cells. And they burst.\nAll that spilled pigment turns yellow in his skin. And it turns his urine dark, like tea.\nSo it isn't hepatitis. But he needs a blood count, today.\nThe enzyme test comes back normal. Don't believe it yet. The weakest cells are gone. You're testing the young ones that survived. Test again, in several weeks.\nFrom now on, no fava beans. And check every new medicine.\nThe beans were fine. His shield wasn't.",
+ "story": "Hook: a spoon of fava beans goes into a boy's mouth and the whites of his eyes turn yellow at 0.4 seconds. Travel into a blood vessel: two red cells side by side, his friend's with a bright blue shield, his with a thin flickering one. Bean chemicals arrive as orange rust sparks. Friend's shield holds. His flickers out: dark clumps form inside the cell and stick to its wall; in the spleen (his left side, viewer's right) neat bites are taken, cells burst in soft puffs. Score: RED CELLS bar dropping, YELLOW bar rising. Yellow pigment tints the eye, a cup shows tea-coloured urine. Cream card crossed out: IT'S HEPATITIS, healthy liver sweeping up. Lab scene: old cells gone, only young bright cells in the tube, result NORMAL with a question mark; calendar flips several weeks, result LOW. End: the bean bowl again, his spoon pushes it away, loop.",
+ "facts": [
+  "G6PD shields red cells from oxidants; X-linked, males more -> cards.hae-patho-10",
+  "Fava beans trigger -> cards.hae-patho-10b",
+  "Heinz bodies, spleen, bite cells -> cards.hae-patho-12",
+  "Transient jaundice, dark urine -> cards.hae-presentation-06",
+  "Assay can be falsely normal in the attack; old cells died, young cells carry more enzyme; repeat several weeks later -> cards.hae-diagnosis-17",
+  "Avoid oxidant drugs and fava beans -> cards.hae-management-12"
+ ],
+ "note": "Enzyme written 'G.six P.D.' for the speech engine; screen text should read G6PD. Review: added a same-day blood count, because an attack can cause severe anaemia (cards.hae-presentation-06, cards.hae-management-12).",
+ "reviewed": true
+}

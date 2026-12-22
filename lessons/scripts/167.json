@@ -1,0 +1,18 @@
+{
+ "no": 167,
+ "lesson": 121,
+ "name": "fullbox",
+ "title": "Her headache is worst when she wakes up. What happened in the night?",
+ "text": "She wakes at five, and her head is already pounding. What happened in the night?\nHer skull is a sealed box. In it, there's brain, blood, and a little water. And bone doesn't stretch.\nNow something is growing in there. At first, the box makes room. It pushes some water out. She feels nothing.\nThen the spare room runs out.\nAt night, she lies flat, so the blood drains away less easily. She breathes more slowly, so carbon dioxide builds up. And that opens the vessels in her brain. More blood, in a box that's already full.\nBy morning, the pressure peaks. She vomits before breakfast. Then she's up, and it eases.\nSo everyone says it's stress. But stress doesn't swell the nerve at the back of the eye. So look. And if it isn't swollen? That doesn't clear her.\nA new headache, worst on waking, with vomiting? Urgent M.R.I. And no needle in her back before that scan.\nFive in the morning. Don't blame the day ahead. Ask about the night.",
+ "story": "Hook: alarm clock flips to 5 AM, a woman in a loose sleeping hijab sits up fast and presses her forehead, the room pulses once. Travel through the bone: the skull is a sealed box with three things in it, brain, red vessels, blue water. A grey lump grows on one side; blue water is squeezed out through the bottom, gauge stays calm. The water is gone: SPARE ROOM 0. Night falls, she lies flat, neck veins drain slowly, breath line slows, small CO2 beads gather, vessels widen, the PRESSURE gauge (always visible) climbs hour by hour on the clock. She stands: it drops a little, not to normal. Card crossed out: IT'S STRESS. Light into the eye: optic disc with a blurred swollen edge beside a flat one labelled NOT CLEARED. MRI ring slides over her. End: clock rolls back to 5 AM, loop.",
+ "facts": [
+  "Tumour headache worst on waking, recent, persistent, with vomiting or papilloedema -> sum.120-s2-05, cards.sn2-presentation-02",
+  "Closed skull, mass -> cards.sn2-presentation-01",
+  "Water (CSF) displaced first, then pressure rises -> basic physiology (Monro-Kellie)",
+  "Slow breathing in sleep raises brain blood flow and pressure; lying flat worsens it -> https://www.msdmanuals.com/professional/neurologic-disorders/intracranial-and-spinal-tumors/overview-of-intracranial-tumors",
+  "Swollen disc in only about 25 to 35 percent -> cards.sn2-presentation-02",
+  "Urgent contrast MRI, image before lumbar puncture -> sum.120-s2-05, cards.sn2-s3-aud01"
+ ],
+ "note": "Rule read as if swollen discs were needed. They occur in only about 25 to 35 percent (lesson), so the script says a flat disc does not clear her, and names urgent MRI.",
+ "reviewed": true
+}

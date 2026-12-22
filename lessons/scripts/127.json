@@ -1,0 +1,20 @@
+{
+ "no": 127,
+ "lesson": 94,
+ "name": "sunpieces",
+ "title": "One afternoon in the sun, and her joints ache too. How?",
+ "text": "She fell asleep on the beach. Days later, her cheeks are red, and her fingers ache. How did the sun get into her joints?\nStart in the skin. Strong light damages cells, and some of them die. Pieces from the inside end up on the outside.\nIn most people, a clean up crew sweeps them up.\nBut she already carries antibodies against those pieces. So they grab on. They clump. And the skin catches fire.\nIn some people, the alarm spreads. Joints. Kidneys. The lining of the lungs. This is lupus.\nSo is it only sunburn? Look beside her nose. The red crosses both cheeks, like a butterfly. But the creases are clean. Add sore joints, or mouth ulcers, and stop blaming the beach.\nTest her blood for A.N.A. Negative? Lupus is unlikely. Positive? That isn't proof. And check her urine, for her kidneys.\nThen sunscreen. And hydroxychloroquine, for almost everyone with lupus. It means fewer flares, and longer lives.\nThe sun only lit the match. Her own antibodies were the fuel.",
+ "story": "Hook: a beach umbrella tips at 0.3 s and a hard bar of sunlight drops across a sleeping woman's face; the shadow line moves and her cheeks turn red. She wears a hijab. Travel into the top skin layer: light beams strike, a few cells shrivel and break into small bubbles, with violet nuclear pieces on their surface. Panel one: round cleaner cells sweep them up. Panel two, hers: Y-shaped antibodies already waiting, they grab the pieces, clumps form, the layer glows. Score: an ALARM meter that climbs. The glow runs along a vessel to finger joints, kidneys and lung lining, labelled IN SOME PEOPLE. Face front view: butterfly over both cheeks and nose bridge, the creases from nose to mouth clear; pointer on them. Card crossed out: IT'S SUNBURN. Blood tube, urine cup, sunscreen, tablet; the meter falls. End: the umbrella is set upright, wobbles, tips, loop.",
+ "facts": [
+  "UV can cause keratinocyte apoptosis with nuclear antigens (Ro, La) at the surface, bound by autoantibodies; systemic step not fully understood -> https://pmc.ncbi.nlm.nih.gov/articles/PMC6205973",
+  "sun protection helps prevent flares -> https://www.msdmanuals.com/professional/musculoskeletal-and-connective-tissue-disorders/systemic-rheumatic-diseases/systemic-lupus-erythematosus-sle",
+  "antinuclear antibodies form immune complexes -> cards.sle-patho-02",
+  "joints, skin, lung linings, kidney -> cards.sle-patho-02b",
+  "malar rash spares nasolabial folds -> cards.sle-pres-02",
+  "mouth ulcers, photosensitivity, sunscreen -> cards.sle-pres-05",
+  "ANA negative makes lupus unlikely, positive not specific -> cards.sle-diag-02",
+  "hydroxychloroquine for everyone unless contraindicated, fewer flares and lower mortality -> cards.sle-mgmt-02"
+ ],
+ "note": "'Everyone gets hydroxychloroquine' became 'almost everyone' (lesson: unless contraindicated). The spread beyond the skin is worded 'in some people', since the review calls that link poorly characterised.",
+ "reviewed": true
+}

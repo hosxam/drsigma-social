@@ -1,0 +1,19 @@
+{
+ "no": 71,
+ "lesson": 45,
+ "name": "yellowwater",
+ "title": "Worst headache of her life, clean scan. Why can't she go home?",
+ "text": "The worst headache of her life. It hit her sixteen hours ago. Now her scan is clean. So why can't she go home?\nBecause blood can hide.\nGo back to the moment it started. On an artery under her brain, there's a small bulge. It bursts. Blood shoots into the clear water around the brain.\nOn a scan, fresh blood is bright white. In the first six hours, the scan is at its best. But the water keeps moving. It washes the blood thin. And hour by hour, the white fades to grey.\nShe came in late. The white may already be gone.\nBut the blood leaves a stain. As the red cells break open, they turn the water yellow. That takes time. So in hospital, you wait until twelve hours from the headache, then take a few drops from her lower back.\nYellow? She has bled. Find that bulge, before it bursts again.\nIf she's getting drowsy, no needle yet. Call the specialists.\nAsk when it started. Then read the scan.",
+ "story": "Hook: a woman in a hijab washing dishes grabs the back of her head at 0.3 s, a plate drops, wall clock freezes. Cut to 16 HOURS LATER and a clean head scan on a screen. Travel under the brain: ring of arteries, one berry-shaped bulge at a branch; it gives way, red cloud spreads in the CLEAR FLUID AROUND the brain, not inside it. Score: a clock from the headache plus a BRIGHTNESS bar on the scan image: white star shape at the base, fading to grey as fluid flows. Six hour mark in gold. Card crossed out: CLEAN SCAN, GO HOME. Fluid view: red cells burst in baked steps, water turns straw yellow; clock passes 12 H. Lower back, needle shown only as a line, below the end of the cord; two tubes: CLEAR and YELLOW. DROWSY? NO NEEDLE YET. End: clock spins back to the plate, loop.",
+ "facts": [
+  "Thunderclap headache, neck stiffness; CT now -> sum.44-s2-05",
+  "CT most accurate within 6 hours; clear and reported by a radiologist: no routine LP -> cards.hem-diagnosis-05",
+  "CT clear but over 6 hours: LP at least 12 hours after onset for xanthochromia -> cards.hem-diagnosis-07",
+  "Red cells need time to lyse into bilirubin -> cards.hem-diagnosis-10",
+  "LP contraindicated if raised pressure suspected -> cards.hem-diagnosis-11",
+  "Rebleeding risk; CT angiography next -> sum.44-s2-07, cards.hem-diagnosis-cl1",
+  "Moving spinal fluid dilutes and clears blood, so it fades on CT -> basic physiology"
+ ],
+ "note": "Rule holds. The 12 hours counts from the start of the headache, not from the scan. Clean scan WITHIN 6 hours, read by a radiologist, needs no routine needle. Review: 'in hospital' added so nobody with this headache waits at home.",
+ "reviewed": true
+}

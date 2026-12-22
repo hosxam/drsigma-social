@@ -1,0 +1,18 @@
+{
+ "no": 310,
+ "lesson": 201,
+ "name": "twocalendars",
+ "title": "Same Voice, Same Words. Why Two Different Diagnoses?",
+ "text": "They hear the same voice. It says the same words. So why do these two men leave with two different diagnoses?\nFirst, the voice is real to them. The part of the brain that hears is switched on, in a silent room. Nobody is pretending.\nBoth believe they're being watched. And both have stopped going to work.\nNow look at the calendars. One has three weeks on it. The other, eight months.\nThat's the difference. Under one month, it's called a brief psychotic disorder. From one month, up to six, schizophreniform. Six months or more, schizophrenia.\nSo hearing a voice doesn't mean schizophrenia. It can also come from drugs, from a medical illness, or from a severe change in mood. You check those first. And you ask the family when it really began. Not only the loud part. The quiet months count too.\nBut don't sit and wait for the calendar to fill up. The name can wait. The treatment can't.\nSame voice. Two calendars. And both men get seen now.",
+ "story": "Hook: two men on two chairs in a split room, the same sound ripple reaches both at 0.3 s and both heads turn to an empty corner. Calm faces. Travel: into the temporal lobe, the hearing strip lights up while the ear canal stays silent. Behind each man hangs a wall calendar: left tears to THREE WEEKS, right keeps tearing to EIGHT MONTHS. Score: one long timeline with a moving marker and three coloured zones, UNDER 1 MONTH, 1 TO 6 MONTHS, 6 MONTHS OR MORE, each name appears as the marker enters it. Cream card VOICES MEAN SCHIZOPHRENIA crossed out; three small doors open first: DRUGS, MEDICAL ILLNESS, MOOD. A sister points to earlier, paler pages: the quiet months. Second card WAIT SIX MONTHS crossed out. A clinic door opens for both. End: ripple fades, both chairs face someone who listens, back to the split room.",
+ "facts": [
+  "time names the disorder: under 1 month brief, 1 to under 6 schizophreniform, 6 or more schizophrenia -> 201 header, cards.scz-def-08, cards.scz-c21-03, cards.scz-dx-09",
+  "at least two symptoms such as hallucinations and delusions, with falling function -> 201 cards.scz-def-05, sum.200-s2-05",
+  "hearing cortex active during voices -> basic neuroscience textbook",
+  "exclude medical and substance causes, take collateral history -> 201 sum.200-s2-01; mood episode points elsewhere -> 201 cards.scz-c21-15",
+  "count the whole course, not only the loud psychosis -> 201 cards.scz-dx-09",
+  "refer without delay, do not wait six months -> 201 cards.scz-mgt-02, cards.scz-mgt-01"
+ ],
+ "note": "Rule widened: the clock names it, but referral and treatment do not wait for the clock (lesson trap). Both men have a second symptom, because voices alone would not meet the criteria.",
+ "reviewed": true
+}

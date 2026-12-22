@@ -1,0 +1,19 @@
+{
+ "no": 166,
+ "lesson": 120,
+ "name": "leakyroof",
+ "title": "His nose is dripping after a fall. Why isn't it a cold?",
+ "text": "He came off his bike on Friday. On Sunday, his nose starts to run. So why isn't it a cold?\nNo sneezing. No sore throat. Just clear water, from one side. He bends down to tie his shoe, and it drips faster. He says it tastes salty.\nFollow it up, to the roof of the nose. The bone is thin there. Right above it sits the brain, floating in its own clear fluid. One tough sheet keeps that fluid in.\nWhen he fell, the bone cracked, and the sheet tore. So the fluid around his brain is running out through his nose.\nAnd a hole that lets water out, can let germs in. That's how meningitis can start, later.\nSo don't just hand him a tissue. Catch some, for the lab. Look for the other clues. Two black eyes. A bruise behind the ear. Blood behind the eardrum.\nThen a C.T. scan of his head, within the hour. And call the neurosurgeon.\nHis nose isn't running. His skull is leaking.",
+ "story": "Hook: a clear drop falls from a man's nose and splashes on his cycling helmet, which has a crack in it (0.4 s). He bends to his shoelace and it drips faster, from one nostril only. Travel up that nostril to the roof: paper-thin bone (cribriform plate), above it the tough sheet (dura), then clear blue fluid with the brain resting in it. Replay the fall: crack runs through the bone, sheet tears, fluid finds the gap and trickles down. Then germs from the nose climb the same path the other way. Score: a DOOR OPEN lamp at the tear, always lit until help comes. Card crossed out: HE HAS A RUNNY NOSE. Clue row, clean and not graphic: raccoon eyes, bruise behind the ear, dark eardrum. Fluid into a small pot for the lab. CT ring, under 1 H, phone: NEUROSURGEON. End: drop falls on the helmet again, loop.",
+ "facts": [
+  "Clear nasal fluid after head injury may be CSF from a torn dura, not a runny nose, and can lead to meningitis later -> cards.sn1-presentation-09, sum.119-s2-18, cards.sn1-complications-05",
+  "Battle sign, raccoon eyes, blood behind the eardrum -> cards.sn1-presentation-06",
+  "CT head within 1 hour for signs of basal skull fracture -> cards.sn1-diagnosis-05, sum.119-s2-16",
+  "Call a neurosurgeon for a CSF leak -> cards.sn1-management-07",
+  "One-sided, watery, salty, worse bending forward -> https://pmc.ncbi.nlm.nih.gov/articles/PMC11552163/",
+  "Collect a sample to confirm CSF -> https://www.rightdecisions.scot.nhs.uk/ggc-primary-care/ear-nose-and-throat-ent/ear-nose-and-throat-ent-referral-guidance/nose-conditions/rhinorrhoea/csf-leak",
+  "Thin bone at the roof of the nose, brain in fluid -> basic anatomy"
+ ],
+ "note": "",
+ "reviewed": true
+}

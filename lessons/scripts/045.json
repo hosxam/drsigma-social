@@ -1,0 +1,16 @@
+{
+ "no": 45,
+ "lesson": 16,
+ "name": "nightpatrol",
+ "title": "You breathe in germs every night. Why aren't you sick?",
+ "text": "Tonight, while you sleep, germs will slide into your lungs. So why will you wake up healthy?\nRide down with one, in a tiny drop from your throat. The night patrol is waiting.\nThe first guard is your cough. It throws the big stuff out.\nThe second is a carpet of slime, riding on millions of tiny hairs. They sweep it up and out, all night.\nAnd in the deepest air sacs, the last guard walks around, and eats whatever got past. By morning, it's clean.\nBut this man has smoked for thirty years. His hairs are damaged, and the carpet has slowed. Same drop. Only now it stays, and it multiplies. The air sacs fill up. Fever. A wet cough. A sharp pain when he breathes in.\nHe says, I caught it today. Maybe. But often, the germ already lived in his throat. The patrol changed.\nSo treat the pneumonia. Then fix the patrol. Help him quit, and check his vaccines.\nTonight, the germs come back. Sleep well.",
+ "story": "Hook: a sleeper's face on a pillow, one glinting drop slips over the back of the tongue at 0.3 s and we fall in with it. Place: the airway as a long moonlit corridor. Guard one: a cough blast throws a clump upwards. Guard two: hair-like cilia beating in waves, the slime carpet moving UP towards the throat, germs stuck on it. Guard three: a round macrophage patrolling an air sac, swallowing two germs. Morning light, clean sac. Score: GERMS IN THE LUNG counter, falling to zero. Second sleeper, an older man, ashtray on the night table: short broken cilia, carpet crawling, same drop arrives, counter climbs, fluid and white cells fill one lobe, that lobe turns white on an X-ray. Card crossed out: HE CAUGHT IT TODAY. Then antibiotics, cigarette put out, vaccine plaster on the arm, cilia start to move. End: lamp off, a new drop slides, loop.",
+ "facts": [
+  "Healthy people microaspirate throat bugs all the time; cough, mucus clearance and macrophages clear them; pneumonia starts when defences are overwhelmed -> cards.pnu-patho-02",
+  "Smoking breaks the defences -> cards.pnu-patho-04; damaged cilia -> basic pathology",
+  "Fever, productive cough, pleuritic pain -> cards.pnu-presentation-02",
+  "Stop smoking, flu and pneumococcal vaccines -> cards.pnu-complications-19"
+ ],
+ "note": "Crossed-out line softened to 'Maybe... but often': flu and Legionella really can be caught from outside, and an overwhelming dose can beat normal defences.",
+ "reviewed": true
+}

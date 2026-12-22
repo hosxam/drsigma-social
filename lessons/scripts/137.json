@@ -1,0 +1,19 @@
+{
+ "no": 137,
+ "lesson": 102,
+ "name": "corkedtunnel",
+ "title": "She washes her face five times a day. Why won't the spots go?",
+ "text": "She washes her face five times a day. So why won't the spots go away?\nFollow the soap. It lands on the skin, wipes the oil off the top, and disappears down the sink.\nThe trouble is lower down. Every pore is a narrow tunnel, with an oil gland at the side. In the teenage years, hormones open the oil tap. And dead skin cells, which should drift out, stick together. They make a cork.\nBehind the cork, oil piles up. Germs that live on everybody's skin move in and feed on it. The wall gets irritated, it swells, and there's your red spot.\nEven a blackhead isn't dirt. It's the cork.\nSo scrubbing harder only makes the skin sore. Gentle washing, twice a day, is plenty.\nThen send something down the tunnel. A retinoid loosens the cork. Benzoyl peroxide kills the germs. One gel, every evening, for twelve weeks. Expect results from week six. But no retinoid in pregnancy, or when planning one.\nShe was never dirty. She was blocked.",
+ "story": "Hook: water splashes off a teenage girl's face at the sink, hair covered, and as the foam clears the same spots are still there (0.4 s); a tally on the mirror shows five. Place: skin in section, one follicle as a narrow tunnel with a hair and an oil gland opening into its side. Foam slides over the top and never enters. Hormone beads turn a small tap on the gland, gold oil rises; flat skin cells stick and form a cork. Score: PRESSURE BEHIND THE CORK, always visible, unchanged by every wash. Oil backs up, small rod-shaped bacteria feed, the wall swells, a bump rises. Closed cork: whitehead; open cork with a dark top: blackhead. Card crossed out: SCRUB HARDER. Evening gel: one bead type loosens the cork, another clears the germs, gauge falls. Calendar 12 WEEKS, gauge starts to fall from week 6. Small pregnancy caution sign. End: gentle wash, splash, loop.",
+ "facts": [
+  "Problem is the follicle, not the soap -> cards.acn-definition-01; not hygiene -> cards.acn-definition-04, cards.acn-patho-06",
+  "Sebum, plug, C. acnes, inflammation, androgens -> cards.acn-patho-02, 04b",
+  "Blackhead is an open plug -> cards.acn-definition-02b",
+  "Wash twice daily, gentle cleanser -> cards.vulgar-s0-add01",
+  "Adapalene plus benzoyl peroxide gel each evening; unplugs and kills bacteria -> cards.acn-management-02",
+  "Benefit in 6 to 8 weeks -> cards.vulgar-s4-add01",
+  "Retinoids contraindicated in pregnancy or planning -> cards.acn-management-10b"
+ ],
+ "note": "Hook changed from 'Why more spots?' to 'Why won't the spots go?': the lesson does not say washing causes acne. Review: course length corrected to twelve weeks, with results from week six (cards.acn-management-02, cards.vulgar-s4-add01), so nobody stops early.",
+ "reviewed": true
+}

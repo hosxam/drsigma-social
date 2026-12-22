@@ -1,0 +1,17 @@
+{
+ "no": 227,
+ "lesson": 149,
+ "name": "zigzags",
+ "title": "She sees zigzags before her headache. Why is this pill off the list?",
+ "text": "First come the zigzags. Then the headache. So why is her doctor crossing out her pill?\nThose zigzags aren't in her eye. A slow wave is crossing the back of her brain. Cells fire, then go quiet, and the blood flow there can dip for a while. That's called an aura.\nIt passes. But people who get auras carry a higher risk of stroke. At her age it's small. It's still there.\nNow add the combined pill. It contains oestrogen, and oestrogen makes the blood a little more ready to clot.\nSo that's one stroke risk, stacked on another.\nShe says, it's only a headache. But the headache isn't the clue. The clue is what comes before it. So ask her. Any lights, any lines, any blind spots, before the pain?\nIf it's yes, no combined pill. No patch, and no ring. They carry oestrogen too.\nAnd she isn't stuck. The progestogen only pill is fine. So is a coil.\nThe zigzags may come back. That extra risk doesn't have to.",
+ "story": "Hook: woman in hijab reading her phone; a shimmering zigzag arc bursts open across the screen, seen from her eyes (0.4 s). A doctor's pen hovers over a pill strip. Travel to the BACK of the brain (visual area): a slow glowing wave rolls forward across the folds, cells flash then dim behind it, vessels there carry less for a while. No vessel clamping shut. Score: STROKE RISK as two stacking blocks, no numbers: AURA, then PILL. In a blood vessel, oestrogen beads drift in and clotting strands form a little more easily; no full stroke shown. Card crossed out: IT'S JUST A HEADACHE. Question bubble with three small icons: lights, lines, blind spot. Pen crosses out pill strip, patch, ring. Beside them, lit green: progestogen only pill, coil. PILL block lifts off, AURA block stays. End: phone in hand again, zigzag begins.",
+ "facts": [
+  "Migraine with aura is a category 4 stop sign for combined pill, patch and ring, which all contain estrogen -> sum.148-s2-09, cards.fpl-diagnosis-11",
+  "Progestin-only methods are category 1 with aura; IUDs are not stopped -> cards.fpl-diagnosis-18",
+  "Migraine with aura and combined hormones are each independently linked to ischaemic stroke -> https://stacks.cdc.gov/view/cdc/153658/cdc_153658_DS1.pdf",
+  "Aura is attributed to a spreading wave in the cortex; reduced flow is seen in some studies -> https://pmc.ncbi.nlm.nih.gov/articles/PMC6734357 and https://www.ncbi.nlm.nih.gov/books/NBK554611/",
+  "Oestrogen raises clotting tendency; young women's absolute stroke risk is low -> basic textbook"
+ ],
+ "note": "Corrected the visual: aura is a brain wave with a possible dip in flow, not a vessel in spasm. Stroke link is outside the lesson, so CDC is cited.",
+ "reviewed": true
+}

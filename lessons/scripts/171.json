@@ -1,0 +1,16 @@
+{
+ "no": 171,
+ "lesson": 122,
+ "name": "eyelidwire",
+ "title": "They operated above his collarbone. So why is his eyelid drooping?",
+ "text": "They operated above his collarbone. The next morning, his eyelid drooped. How?\nHe was born with an extra rib, low in the neck. It squeezed the nerves to his arm, so they took it out. Now one lid hangs, and that pupil is small.\nFollow the wire. It goes from the brain to the eye, the long way round.\nDown the spinal cord, past the neck, to the top of the chest. Out over the tip of the lung, just beside that rib. Then all the way back up.\nIt lifts the lid. It opens the pupil in the dark. And it lets that side of the face sweat.\nHurt it down here, and three lights go out up there.\nJust tired? Tired lids droop as a pair. Tiredness doesn't shrink one pupil.\nIt's called Horner syndrome. And if nobody operated? Then scan along that wire, neck to lung. New, with neck pain or a headache? Emergency. The artery beside it may be torn.\nThe lid is only where the wire ends.",
+ "story": "Hook: a man of thirty looks in a bathroom mirror, small dressing low on the RIGHT side of his neck; his RIGHT lid slides down 2 mm and that pupil shrinks. Keep the right side throughout (mirror flips it, so show him directly after). Flash: extra rib above the first rib, lifted out. Then the ride along a gold wire: brain, down the cord past the neck, out at the top of the chest, over the lung tip beside the missing rib, U-turn, up the neck along the big artery, to the eye. Three lamps at the end: LID, PUPIL, SWEAT, the score. A bruise on the wire by the rib: three lamps go out. Room light dims: left pupil opens wide, right stays small. Card crossed out: HE'S TIRED. Scanner beam sweeps neck to lung tip. Red card: NEW + NECK PAIN OR HEADACHE = EMERGENCY, the neck artery beside the wire glows. End: camera runs up the wire back into the mirror, loop.",
+ "facts": [
+  "Horner syndrome: drooping lid, small pupil, no sweating from a broken sympathetic pathway -> cards.snv-complications-02",
+  "Occurs after cervical rib excision by injury to the cervical sympathetic chain -> sum.121-s2-34",
+  "Cervical rib or first rib surgery for thoracic outlet syndrome -> sum.121-s2-33",
+  "Path from brain to C8 to T2, over the lung apex, up with the carotid to the eye; mild ptosis; pupil difference greater in the dark; unexplained cases need neck and chest imaging -> https://eyewiki.aao.org/Horner_Syndrome"
+ ],
+ "note": "The wire starts in the brain and only passes the top of the chest, so the script says that rather than 'travels through the chest first'. Review: Added the missing exception: new Horner with neck pain or headache is carotid dissection until excluded, same-day imaging (https://pmc.ncbi.nlm.nih.gov/articles/PMC10506494).",
+ "reviewed": true
+}

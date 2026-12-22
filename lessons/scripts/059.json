@@ -1,0 +1,17 @@
+{
+ "no": 59,
+ "lesson": 33,
+ "name": "loststreams",
+ "title": "She Itches All Night With No Rash. Why Look at Her Liver?",
+ "text": "She's fifty two. She scratches all night, and there isn't a mark on her skin. So why look at her liver?\nGo in close. The liver makes bile, and thousands of tiny streams carry it away.\nBut her own immune cells have turned on those streams. One by one, the streams close. Quietly, for years.\nNow the bile backs up. And something that should have left with it, stays in her blood, and wakes the itch nerves in her skin. We're still arguing about what.\nSo it isn't dry skin. And cream can't open a stream.\nTest her blood. An enzyme from the bile ducts, A.L.P., is high. The scan looks clean. These streams are too small to see. And there's an antibody, called A.M.A. It isn't the killer. It's the witness. And it gives you the name. Primary biliary cholangitis.\nA bile acid tablet slows it down. She'll usually need it for life. The itch needs its own medicine.\nNo rash. Just an itch. Somebody should ask about the liver.",
+ "story": "Hook: in a dark bedroom a woman's hand rakes along her forearm at 0.3 seconds; the lamp clicks on and the skin is clear (hair covered with a soft scarf). Travel through the skin into the blood, up to the liver (her right side, viewer's left). The world: a green hillside of liver cells with many thin golden streams joining into bigger ones. T cells gather on one small stream, its lining crumbles, it silts up and closes; then another. Score: STREAMS OPEN counter bar falling slowly as calendars flip. Bile pools, liver cells dull; small unlabelled sparks, marked with a question mark, travel in blood to nerve endings in the skin. Cream card crossed out: IT'S DRY SKIN. Blood tube ALP high, ultrasound clean, AMA shown as a witness holding a sign, not touching the ducts. UDCA steadies the bar. End: lamp off, hand still, then scratch, loop.",
+ "facts": [
+  "Woman of 52, itch, no rash, high ALP, clean scan, AMA -> sum.chl-summary-01",
+  "Immune system slowly destroys small intrahepatic ducts, cholestasis -> cards.chl-definition-02, cards.chl-patho-06",
+  "T cells kill the ducts; AMA is the witness -> cards.chl-patho-04",
+  "UDCA for every patient, usually life-long; does not treat itch; cholestyramine taken apart -> sum.32-s2-02",
+  "Cause of cholestatic itch unsettled, several candidate substances act on skin itch nerves -> https://pubmed.ncbi.nlm.nih.gov/36307649/"
+ ],
+ "note": "Hook changed: the antibody does not cause the itch or the damage, so the video opens on the itch and makes AMA the witness. Review: Reworded so 'for life' means taking the tablet, not how long it slows the disease.",
+ "reviewed": true
+}

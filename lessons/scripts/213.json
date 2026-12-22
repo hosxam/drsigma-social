@@ -1,0 +1,18 @@
+{
+ "no": 213,
+ "lesson": 140,
+ "name": "shirtbutton",
+ "title": "Her mole is tiny. Why does its depth decide everything?",
+ "text": "The mole on her leg is no wider than a shirt button. So why is the lab measuring how deep it goes?\nCut through the skin, and look from the side. On top, a thin roof, with no blood vessels. Underneath, a floor that's full of them.\nRight at the border sit the cells that make your colour. One day, a few stop obeying. At first, they often creep sideways, under the roof. The edge goes crooked. A second colour shows up.\nThen it turns, and grows down, into the floor. And there are the roads. Blood, and lymph, to the rest of the body.\nShe says, it's been there for years. But it didn't look like this last year. Change is the alarm.\nSo don't freeze it, don't shave the top, and don't take a photo and wait. Cut it out whole, with a narrow rim. Then the lab can measure it, in millimetres. Thin is the good news.\nAny button looks small. It matters how deep it's sewn.",
+ "story": "Hook: a shirt button lands on skin on a woman's lower leg, lifts, and under it is a dark mole of the same size; the camera drops straight down through the skin at 0.4 s. Place: skin in section: epidermis roof without vessels, wavy border with pigment cells, dermis below with red and blue vessels and a green lymph channel. Dark cells spread sideways under the roof while an inset from above shows the outline going uneven and a second colour. Then a cone of cells turns down. Score: a millimetre ruler at the side, DEPTH bar falling, no numbers. First cell touches a vessel, the road lights up. Card crossed out: IT'S BEEN THERE FOR YEARS, with last year's photo beside today's. Small crossed icons: freeze, shave, wait. A full-depth ellipse is lifted out. Lab ruler measures it. End: button sewn on with a long thread, drops again, loop.",
+ "facts": [
+  "Melanoma grows from melanocytes and spreads -> cards.ssk-definition-02; spread follows depth -> cards.ssk-definition-05",
+  "In situ stays in the epidermis, can metastasise once in the dermis -> cards.ssk-c21-02",
+  "Horizontal growth before invading downward in superficial spreading type -> https://pmc.ncbi.nlm.nih.gov/articles/PMC4998523/",
+  "Irregular border, colour, evolution is the big one -> cards.ssk-s2-add03, cards.ssk-presentation-20",
+  "Full-depth excisional biopsy, 1 to 3 mm margin -> cards.ssk-diagnosis-02; no cryotherapy or shave -> cards.ssk-s3-aud01; no photo and wait -> cards.ssk-management-09",
+  "Breslow thickness is key for staging and prognosis -> cards.ssk-diagnosis-07"
+ ],
+ "note": "Sideways-first is worded as 'often': nodular melanoma goes down from the start. Rule clarified: narrow margin first, wider excision only after the lab result.",
+ "reviewed": true
+}

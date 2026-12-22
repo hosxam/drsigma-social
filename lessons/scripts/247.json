@@ -1,0 +1,18 @@
+{
+ "no": 247,
+ "lesson": 157,
+ "name": "twodates",
+ "title": "Her calendar says 30 weeks. Her first scan says 26. Which one do you trust?",
+ "text": "By her calendar, she's thirty weeks. By her first scan, twenty six. Which one is guessing?\nThe calendar counts from her last period. It trusts the egg to come out two weeks later. But eggs don't read calendars. If this one came late, the count was wrong from the start.\nNow go back to the scan, at eleven weeks. A tiny body, measured from head to bottom. This early, babies grow at almost the same speed. So the length gives away the age.\nLater, one baby grows big. Another stays small. So a late scan tells you the size, not the age.\nSo does the early scan win every time? Not for a few days. In Dubai, you change the date when the gap is ten days. Hers is four weeks. The scan wins.\nWrite it down, and leave it alone. The next tests are timed by that date.\nSo she isn't thirty weeks. She's twenty six. The calendar was guessing.",
+ "story": "Hook: a paper calendar slaps onto the table stamped 30 WEEKS and an ultrasound print slides over it stamped 26 WEEKS. Travel into one place: the womb at eleven weeks, a small fetal silhouette, side view. First the calendar's story: a red ring on the first day of the last period, an egg expected at two weeks, but it leaves the ovary late and the counting line starts wrong. Then the ruler: head-to-bottom line drawn over the fetus (crown to rump, legs not included), and three babies in a row, all the same length. Same three later: small, middle, big. Score: a sliding GAP bar with a mark at 10 DAYS, needle runs past to 4 WEEKS. Card crossed out: HER LAST PERIOD. Pen writes the date once, a lock clicks shut, test icons line up behind it. End: the calendar slides back under the scan print, loop.",
+ "facts": [
+  "Due date from LMP plus 280 days, conception about 2 weeks after LMP with regular cycles -> cards.ant-c21-04, cards.ant-definition-02",
+  "LMP 30 weeks versus early scan 26, keep the early scan -> cards.ant-diagnosis-01",
+  "First-trimester CRL is the most accurate measure -> cards.ant-diagnosis-04",
+  "Later scans show growth, not age -> cards.ant-c21-11",
+  "DHA: change the date only if the scan differs by 10 days -> cards.ant-diagnosis-08",
+  "Once set, the date rarely changes and is documented; tests are timed by it -> sum.156-s2-02, sum.156-s2-03"
+ ],
+ "note": "Rule corrected: the early scan does not simply set the date. The lesson (DHA) changes it only when the gap from the period date is ten days, so the script says that.",
+ "reviewed": true
+}

@@ -1,0 +1,8 @@
+# Independent medical review of video scripts
+You did not write these. Be the strictest consultant in the room. For every script file in your list (JSON; "text" is what 100,000 people will hear, "title" is what they read, "story" is what is drawn):
+1. Check that number, title, text and story belong to the same topic and to the lesson named in "lesson" (/home/claude/px/lessons/<LLL>.txt), and match the video's line in scripts/todo_*.md.
+2. Check every medical claim, number, sequence, side (left/right) and instruction in text, title and story against the lesson file and, where the lesson is silent or you doubt it, against a guideline or MSD Manual/NICE/CDC/WHO/NHS (WebSearch/WebFetch; never Wikipedia or blogs; at most 25 web calls in total). UAE guidance in the lesson wins over foreign guidance. Ask: could a listener who acts on this be harmed? Could a specialist fairly say "that is wrong"? Is a needed safety exception missing?
+3. Suicide/self-harm/eating-disorder topics: no method, no numbers that work as a method, respectful, ends with help.
+4. The 45-second story must be understandable to a normal person on first hearing: fix a sentence that isn't.
+Fix problems directly in the JSON (python json.load/json.dump), with the smallest wording change that makes it right, in the same voice; keep 145 to 172 words, no digits, no dashes. Add what you changed and why to "note", and set "reviewed": true in every file you have checked. Use only a private temp folder named after your list. Touch nothing else. Spawn no agents.
+Return under 90 words: number reviewed, each change in a few words, and separately any line in a LESSON file that you believe is wrong (lesson number, line id, what is wrong, source), because the website uses those lessons.

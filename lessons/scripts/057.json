@@ -1,0 +1,17 @@
+{
+ "no": 57,
+ "lesson": 29,
+ "name": "thincoat",
+ "title": "The pill was for her knee. How did it hurt her stomach?",
+ "text": "The pill was for her knee. So how did it leave a sore in her stomach?\nStart with a puzzle. Stomach acid is strong enough to digest meat. So why doesn't the stomach digest itself? It wears a coat. A layer of slime, with a natural antacid mixed in.\nAnd that coat needs orders. They come from little messengers, called prostaglandins.\nIn her sore knee, the same family of messengers brings the swelling and the pain. So the pill shuts down the machine that makes them. Her knee feels better.\nBut the pill can't tell a knee from a stomach. So here, the orders stop. The coat wears thin. And the same acid as yesterday, touches bare wall.\nEveryone blames stress. Look in her handbag. Ibuprofen. Naproxen. Even aspirin.\nStop the painkiller if you can. Aspirin for the heart? Ask first. Turn the acid down, so the wall can heal. And test for H. pylori, a germ that ruins the same coat.\nOne pill, two addresses. She only knew about the knee.",
+ "story": "Hook: an older woman in a hijab rubs her knee and swallows a tablet, and at 0.4 s two glowing address labels pop out of it: KNEE and STOMACH. Place: the stomach wall in section, wearing a thick shiny slime coat with pale antacid grains, small vessels below, acid as green droplets bouncing off above. Little couriers (prostaglandins) leave a small machine and keep the coat thick. Split screen: the same machine in the knee sends couriers that make it swell. The tablet switches off both machines: knee calms, coat thins. Score: COAT THICKNESS gauge falling, ACID gauge beside it that does NOT move. A droplet reaches bare wall, a shallow clean crater forms. Card crossed out: IT'S STRESS. Handbag opens: plain unbranded painkiller boxes. Tablet put away, acid gauge lowered, coat grows back, breath test bag for the germ. End: she reaches for the tablet, two labels again, loop.",
+ "facts": [
+  "Mucus and bicarbonate, blood flow, prostaglandins keep it running -> cards.pud-patho-02",
+  "NSAIDs block COX, thinner mucus, normal acid does the damage, no extra acid -> cards.pud-patho-04",
+  "Ibuprofen, naproxen, aspirin; nearly all ulcers are H. pylori or NSAID -> cards.pud-definition-04",
+  "Stop NSAID where possible, PPI to heal -> sum.28-s2-02; test for H. pylori -> cards.pud-management-02",
+  "Prostaglandins drive joint pain and swelling -> basic pharmacology"
+ ],
+ "note": "'Stop' softened to 'if you can', as in the lesson. Suggest a caption line: aspirin prescribed for the heart is not stopped without asking the doctor. Review: spoken safety exception added: nobody should stop heart aspirin on their own after hearing 'even aspirin, stop'.",
+ "reviewed": true
+}

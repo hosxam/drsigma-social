@@ -1,0 +1,17 @@
+{
+ "no": 272,
+ "lesson": 170,
+ "name": "tiredchest",
+ "title": "His asthma went quiet and he looks sleepy. What now?",
+ "text": "An hour ago, he was fighting for air. Now he's quiet, on his mother's lap. Why does the nurse look worried?\nHe's six. The pipes in his lungs are swollen, squeezed, and full of mucus. Getting air in is hard. Getting it out is harder.\nSo he calls for help. The muscles in his neck pull. The skin between his ribs sucks in. His belly pumps. Like running up a hill, with no top.\nThen the muscles run out. The pulling fades. The whistle fades. His eyes close.\nHe's settling, someone says.\nLook again. There's no whistle, because there's hardly any air to make one. The carbon dioxide he can't blow out is making him sleepy.\nHe didn't win the fight. He's too tired to go on.\nSo don't leave him to sleep. Oxygen. Salbutamol, again. A steroid. And call intensive care now, while you treat him. At home? Call an ambulance.\nA child who's getting better sits up, and talks to you.\nThis one is only quiet. And quiet isn't calm.",
+ "story": "Hook: a small boy heaving on his mother's lap (she wears a hijab), shoulders jerking; hard cut, one hour later, he is still, a nurse's head snaps round. No distress close-ups. Travel into a small airway: muscle ring tight, wall swollen, mucus plug, air trapped behind it. Pull back to the chest as a machine: neck muscles, rib spaces and belly as three helpers pulling ropes. Score: two bars together, EFFORT and AIR MOVED. Effort drops and it looks like peace, but AIR MOVED drops with it; a sound wave of the whistle flattens. Grey carbon dioxide dots build up and dim the light in his head. Card crossed out: HE'S SETTLING. Then oxygen mask, spacer and puffer, steroid, phone to INTENSIVE CARE, all at once. The whistle comes back, he sits up and points at a toy. End: back to the heaving first frame, loop.",
+ "facts": [
+  "Drowsy, confused or silent chest means intensive care -> cards.lrt-diagnosis-15, cards.lrt-complications-06",
+  "Exhaustion and drowsiness are respiratory failure; call runs alongside treatment -> cards.pae-lrt-management-r15-02",
+  "Exhaustion and poor effort are life-threatening features; wheeze gets less apparent as obstruction worsens; normal or raised carbon dioxide means worsening -> https://rightdecisions.scot.nhs.uk/asthma-pathway-bts-nice-sign-sign-244/managing-acute-asthma/management-of-acute-asthma-in-children/acute-asthma-in-children",
+  "High carbon dioxide causes confusion and drowsiness -> https://www.msdmanuals.com/professional/critical-care-medicine/respiratory-failure-and-mechanical-ventilation/ventilatory-failure",
+  "Salbutamol, oxygen, steroid -> cards.lrt-management-29, sum.169-s2-13"
+ ],
+ "note": "Kept apart from the finished adult 'silentchest' script: this one is about muscles tiring, in a child. Review: Added what a parent should do: a sleepy or exhausted child in an asthma attack needs an ambulance (https://frimley-healthiertogether.nhs.uk/parentscarers/ask-about-asthma/asthma-attack).",
+ "reviewed": true
+}

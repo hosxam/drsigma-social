@@ -1,0 +1,19 @@
+{
+ "no": 61,
+ "lesson": 35,
+ "name": "yellowlunch",
+ "title": "His eyes just turned yellow. So why is he hungry again?",
+ "text": "Last week he felt terrible, and he looked fine. Today his eyes are yellow. So why is he asking for lunch?\nGo back a month. He drank some dirty water. A virus slipped through his gut, and moved into his liver. Hepatitis A. It copied itself, and he felt nothing.\nThen his immune system noticed, and attacked the infected cells. That was his terrible week. Fever, nausea, an ache under the ribs.\nBut liver cells also clear a yellow waste, called bilirubin. With so many hurt, the yellow backs up into his blood. First his urine goes dark. Then his eyes change.\nSo the colour comes late. Like smoke, when the fire is already shrinking. The virus is on its way out, and so are the fever and the nausea.\nWhat should scare you? Confusion, or easy bleeding. That's a liver failing. It's rare with this virus, but it means hospital, now.\nOtherwise, no alcohol. And protect his family.\nYellow eyes need a blood test. His says hepatitis A. Believe the lunch.",
+ "story": "Hook: a man lifts his head from a pillow, his eyes flip from white to yellow, and in the same second his hand reaches for a plate. Travel into one place: the liver, rows of brown cells. Rewind a calendar month: a glass of cloudy water, small round virus beads go from the gut up into the liver and copy quietly. White cells arrive, infected cells flicker and dim. Each healthy cell was sweeping yellow beads into a green bile pipe; now the sweepers stop, yellow beads flood back into the blood, colour the urine dark first, then the whites of the eyes. Score: two lines on one clock, VIRUS falling and YELLOW rising, crossing. Fire shrinking under rising smoke. Card crossed out: YELLOW MEANS WORSE. Warning corner, serious: confusion, bruises, hospital door. Glass of alcohol pushed away; family gets a shield. End: plate pushed forward, eyes flip, loop.",
+ "facts": [
+  "Faecal-oral, contaminated water; prodrome then dark urine then jaundice -> sum.34-s2-01",
+  "Fever and aches fade as the yellow deepens, feels better while looking worse -> cards.hep-presentation-02",
+  "Virus excretion peaks before illness and declines by 7 to 10 days after symptoms start -> https://cdc.gov/pinkbook/hcp/table-of-contents/chapter-9-hepatitis-a.html",
+  "Liver injury is mainly immune-mediated, virus not cytopathic -> https://pmc.ncbi.nlm.nih.gov/articles/PMC8151331",
+  "Confusion plus clotting failure = acute liver failure; rare in hepatitis A -> cards.hep-complications-02, sum.34-s2-28",
+  "No alcohol, supportive, bed rest has no evidence -> cards.hep-management-02",
+  "Vaccine, immune globulin for contacts -> sum.34-s2-03"
+ ],
+ "note": "Added the liver failure warning, because 'yellow means better' alone would be unsafe. Review: 'rare here' could be heard as rare in this country, now 'with this virus'. The reassurance only holds for confirmed hepatitis A, so jaundice needing a blood test was added.",
+ "reviewed": true
+}

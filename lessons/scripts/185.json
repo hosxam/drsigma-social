@@ -1,0 +1,19 @@
+{
+ "no": 185,
+ "lesson": 128,
+ "name": "quietstones",
+ "title": "The scan found gallstones. So why does nobody book the operation?",
+ "text": "They scanned her for something else, and found stones in her gallbladder. So why does nobody book the operation?\nThe gallbladder is a small bag, under the liver. It stores bile, and when she eats, it squeezes. Hers has five stones, rolling about at the bottom. They shuffle, and she feels nothing.\nBecause a stone in the bag isn't the trouble. A stone in the exit is.\nAbout eight in ten gallstones stay silent, just like these. And every operation has a risk. Why take it, for a pain she doesn't have?\nNow watch this one. It rolls up, and plugs the way out. The bag squeezes against a shut door. That's the pain. High on the right, building within the hour. Then the stone drops back, and it fades.\nThat changes the deal. It's likely to hurt again. So now you take the gallbladder out.\nAnd pain that won't stop, or comes with a fever, or yellow eyes? Hospital, today.\nBut no pain, no fever? Let sleeping stones lie.",
+ "story": "Hook: an ultrasound probe slides, the picture lights up, and five stones rattle like marbles in a bag; a scalpel tray rolls in and stops halfway. Travel into one place: the gallbladder, a pear-shaped green bag under the right lobe of the liver, narrow exit pipe at the top joining the main bile duct. Meal arrives, bag squeezes, stones shuffle and settle, face stays calm. Score: a PAIN line along the bottom, flat. Ten stones in a row, eight stay grey, two glow. Card crossed out: TAKE IT OUT. Then one stone rolls up into the exit pipe, bag squeezes against it, pain line climbs, holds, falls when the stone drops back. Now the bag is lifted out cleanly (no blood). Red corner flags: clock (pain that won't stop), thermometer, yellow eyes, hospital door. End: stones roll down and settle in the bag, probe slides again, loop. Hijab; liver on HER right.",
+ "facts": [
+  "Stones found by accident, no symptoms: reassure, no treatment -> cards.sbl-definition-09, sum.127-s2-02",
+  "About 80 percent silent -> cards.sbl-c21-04",
+  "Colic: stone briefly blocks the cystic duct, then passes -> cards.sbl-c21-08",
+  "Pain intense within 15 minutes to 1 hour, then fades -> cards.sbl-presentation-02",
+  "Pain returns in 20 to 40 percent per year, so symptomatic stones go to surgery -> sum.127-s2-03",
+  "Fever or jaundice with pain: cholecystitis or cholangitis -> cards.sbl-c21-09, cards.sbl-presentation-08",
+  "Gallbladder stores bile and squeezes after meals; surgery carries risk -> basic physiology or anatomy, any textbook"
+ ],
+ "note": "Review: added pain that won't stop as a reason for hospital (cards.sbl-c21-09, NHS gallstones page).",
+ "reviewed": true
+}

@@ -1,0 +1,16 @@
+{
+ "no": 161,
+ "lesson": 118,
+ "name": "borrowedache",
+ "title": "She fell on her ribs. So why is it her shoulder that aches?",
+ "text": "She fell off a horse, onto her left ribs. But it's her shoulder that aches.\nPress on it. Nothing. Move it. Nothing. That shoulder is fine.\nGo lower. Under those ribs sits the spleen. It's soft, and it's packed with blood. The fall tore it. And now it leaks.\nThe blood creeps upward, and collects under the diaphragm. That's the sheet of muscle she breathes with. And blood irritates it.\nHere's the strange part. The nerve of the diaphragm doesn't come from the belly. It comes from the neck. And the same part of the neck listens to the tip of the shoulder.\nSo a call comes in on that line. And the brain guesses. Shoulder.\nYou could X-ray it. You'd get a beautiful picture of the wrong place.\nCheck her pulse and pressure instead. Crashing? Ultrasound the belly. Full of blood? Straight to surgery. Steady? A C.T. Many torn spleens heal without a knife, if you keep watching.\nShe points to her shoulder. You look under her ribs.",
+ "story": "Hook: riding helmet and a woman in hijab hit the sand on the LEFT side (dust, no injury shown), she sits up and grabs her LEFT shoulder. A finger presses the shoulder: green tick. Camera slides down to the left lower ribs and through them: the spleen, a plum-coloured soft organ behind the stomach, a thin tear, dark red pooling upward under the left dome of the diaphragm. The dome glows. A gold wire (phrenic nerve) runs from the dome UP past the heart to the neck, where a second wire from the shoulder tip joins at the same switchboard. The brain's map lights SHOULDER. Score: BLOOD LOST bar, always visible. Card crossed out: X-RAY THE SHOULDER. Pulse and pressure monitor, then two doors: CRASHING, ultrasound, theatre; STEADY, CT, bed with monitor. End: her hand on the shoulder, camera drops to the ribs, loop to the fall.",
+ "facts": [
+  "Spleen is the organ injured most often by blunt trauma, left shoulder-tip pain -> sum.117-s2-01",
+  "Blood under the diaphragm, phrenic nerve rooted in the neck, brain places pain at the shoulder tip -> cards.st2-patho-08",
+  "Unstable with positive FAST goes to laparotomy, stable goes to CT -> sum.117-s2-25, card list line 3",
+  "Stable spleen injury: non-operative management with monitoring -> sum.117-s2-02, cards.st2-definition-08b"
+ ],
+ "note": "",
+ "reviewed": true
+}

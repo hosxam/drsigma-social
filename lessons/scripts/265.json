@@ -1,0 +1,18 @@
+{
+ "no": 265,
+ "lesson": 166,
+ "name": "latedip",
+ "title": "His heart slows after the squeeze is over. Why is that worse?",
+ "text": "The squeeze is over, and only now does this baby's heart slow down. Why is late worse than early?\nTake three babies, one squeeze.\nIn the first, the womb presses on his head, and a nerve slows his heart. Down together, up together. If the rest of the trace is good, that's harmless.\nIn the second, the cord gets pinched. A sharp drop, then a quick recovery. Common, and often fine, if it's brief.\nNow the third. The squeeze comes. It peaks. It fades. And then his heart sinks.\nHere's why. Each squeeze cuts the blood to the placenta, briefly. Most babies have enough oxygen in reserve. He doesn't. By the time he runs low, the squeeze is already leaving.\nSo don't only ask how deep. Ask when.\nIs it late? Stop the oxytocin. Get her off her back. Call the senior. And if the line between the dips has gone flat, he may need to be born soon.\nThe squeeze is over. His heart should be back by now.",
+ "story": "Hook: CTG paper runs; a contraction hill rises and falls, and AFTER its peak the heart line above it sinks, a red ring snaps round the gap (0.4 s). Three lanes, same contraction hill in each, a vertical line marking its peak. Lane 1 HEAD: womb presses the head, nerve glows, a smooth dip mirrors the hill exactly. Lane 2 CORD: cord squeezed, abrupt V shapes, each different, quick return. Lane 3 OXYGEN: placenta close-up, womb wall tightens, mother's vessels narrow, the baby's oxygen tank gauge drains; smooth dip starts after the peak and recovers after the hill ends. Score: OXYGEN RESERVE tank, always visible in lane 3. Card crossed out: ALL DIPS ARE THE SAME. Actions: oxytocin pump off, she (hijab) turns onto her side, senior runs in. Wiggly baseline turns flat: theatre light. End: paper runs, next hill rises.",
+ "facts": [
+  "Early dips mirror the contraction, head compression, vagal, benign if no other changes -> sum.165-s2-12, sum.165-s2-14",
+  "Variable dips are abrupt and vary, cord compression, very common, concerning if over 60 seconds or slow to recover -> sum.165-s2-15",
+  "Late dips start after the peak, uteroplacental insufficiency, suggest hypoxaemia -> sum.165-s2-18",
+  "Late dips are red whatever their length: stop oxytocin, urgent senior review -> sum.165-s2-19",
+  "Reposition, avoid lying flat -> sum.165-s2-09; absent variability: low threshold for expedited birth -> cards.fhs-presentation-06",
+  "Contractions briefly reduce placental blood flow -> basic physiology"
+ ],
+ "note": "Rule corrected: NICE scores late dips red on their own, so act on them without waiting for flat variability. Flatness makes birth more urgent.",
+ "reviewed": true
+}

@@ -1,0 +1,17 @@
+{
+ "no": 175,
+ "lesson": 124,
+ "name": "stackedcoins",
+ "title": "The X-ray was normal. Why did his leg stop growing?",
+ "text": "The X-ray was normal. A year later, one leg is shorter than the other. What did everybody miss?\nHe's eleven. He jumped off a wall, and landed hard. It hurt just above the ankle. Just a sprain, they said.\nBut look near the end of that bone. There's a thin disc of living cartilage. Its cells sit in columns, like stacks of coins. They divide, the stacks get taller, and the bone gets longer. That's how he grows.\nIn a child, that disc is the weakest part of the bone. And when he landed, the stacks were crushed.\nFind that on the X-ray? You can't. Cartilage doesn't show. It's just a dark line.\nSo trust your thumb. If it's sore right over the growth plate, treat it as a fracture. Splint it, and check again in a few days. A crush needs a children's bone specialist.\nYou may not be able to save the growth. But you won't be the last to know.\nThe picture was normal. The boy wasn't.",
+ "story": "Hook: two bare feet stand on a line, one heel does not reach the floor, at 0.4 s a ruler snaps in beside the legs. Flash back: boy of eleven jumps from a low wall, lands hard on one foot. Travel into the lower shin bone (tibia), just above the ankle: pale disc between the shaft above and the bone end below. Inside: columns of flat cells stacked like coins, dividing, pushing the shaft up. Score: GROWTH bar rising with each new coin. Landing replay: force comes up from the foot, disc is squeezed, stacks flatten, GROWTH bar stops. X-ray view: dark line, looks the same before and after. Card crossed out: JUST A SPRAIN. A thumb presses ABOVE the ankle bump on the growth line. Splint, calendar flips, thumb again, specialist. End: normal film beside the uneven heels, loop.",
+ "facts": [
+  "Growth plate is a cartilage disc, weakest part of a growing bone; a 'sprain' can be a plate fracture -> cards.so2-defi-02",
+  "Type V is a crush; types I and V can look normal, V usually found after growth has stopped -> cards.so2-defi-08",
+  "Type V almost always gives growth problems, goes to paediatric orthopaedics -> sum.123-s2-02, sum.123-s2-03",
+  "Tenderness over the plate with normal films: assume a fracture, splint or cast, re-examine in several days -> https://www.msdmanuals.com/professional/injuries-poisoning/fractures/pediatric-physeal-growth-plate-fractures",
+  "Columns of dividing cartilage cells lengthen bone; cartilage is not seen on X-ray -> basic physiology"
+ ],
+ "note": "Rule was not in the lesson: confirmed in the MSD Manual. The script says honestly that treatment may not save growth after a crush.",
+ "reviewed": true
+}

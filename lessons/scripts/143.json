@@ -1,0 +1,19 @@
+{
+ "no": 143,
+ "lesson": 106,
+ "name": "flickerlamp",
+ "title": "On Monday she beat you at cards. On Wednesday she's lost. What happened?",
+ "text": "On Monday, she beat you at cards. On Wednesday, she can't follow one sentence. What happens to a mind in two days?\nThink of attention as a lamp. It lights up whatever you're looking at. At eighty two, it still works, with less power to spare.\nThen she catches a chest infection. She stops drinking. There's a new tablet for her bladder, which blocks a chemical that attention needs. Each one drains the lamp.\nIt starts to flicker. At breakfast, she knows you. By evening, she's talking to someone who isn't there. Or she's just quiet, and that one gets missed.\nThey say, her dementia got worse. But dementia dims slowly. It doesn't switch off by Wednesday. Sudden, and up and down? That's delirium, until you've proved it isn't.\nSo get her to hospital, today. Find what's draining her. Check her oxygen, her sugar, her fluids, her tablets. Then help the lamp. Her glasses, her hearing aid, a calm room, a face she knows.\nIt can take weeks. But deal the cards.",
+ "story": "Hook: an old woman in a hijab slaps down a winning card, grinning; calendar flips MON to WED at 0.4 s and the same cards slide out of her hand. Place: kitchen table, later a ward bed, grandson beside her. Travel behind her eyes: a dark room, one lamp lighting words and faces; a battery beside it is the score (POWER TO SPARE). Baked drains, one at a time: chest infection, empty glass, new tablet whose beads plug the doors of the attention messenger. Lamp flickers; words fall out of the light. Two clocks: 8 AM bright, 9 PM dim. Split: loud patient, quiet patient, QUIET COUNTS TOO. Card crossed out: HER DEMENTIA GOT WORSE, a slow dimming line beside a sudden jagged one. Ticks: OXYGEN, SUGAR, FLUIDS, TABLETS. Glasses and hearing aid go on, lamp steadies. End: cards dealt, loop.",
+ "facts": [
+  "Acute, fluctuating inattention over hours to days, often with a trigger -> sum.105-s2-01, cards.del-definition-02",
+  "Medicines, dehydration and infection are the commonest triggers and stack up -> cards.del-patho-02",
+  "Anticholinergics block acetylcholine, needed for attention -> cards.del-patho-06b",
+  "Fluctuates, worse at night -> cards.del-presentation-04; hallucinations -> cards.del-presentation-02; quiet type missed -> cards.del-presentation-13",
+  "Sudden change in dementia is delirium until proved otherwise -> cards.del-presentation-10; dementia starts slowly -> cards.del-definition-04",
+  "Oxygen, glucose, electrolytes -> cards.del-diagnosis-07; room, glasses, hearing aids -> cards.del-management-04",
+  "Recovery can take weeks or months -> sum.105-s2-03"
+ ],
+ "note": "Review: Added hospital today: sudden confusion is an emergency (https://www.nhs.uk/symptoms/confusion/).",
+ "reviewed": true
+}

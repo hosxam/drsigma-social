@@ -1,0 +1,19 @@
+{
+ "no": 58,
+ "lesson": 31,
+ "name": "loudwire",
+ "title": "The camera found nothing. The pain is real. How can both be true?",
+ "text": "The camera found nothing. The blood tests found nothing. And she's still bent double. Who's right?\nBoth of them.\nWatch this bubble. It's just gas. It stretches the bowel a little. The nerve whispers, and the brain ignores it. That happens in you, all day long.\nNow, the same bubble, in her. Same size. But here, the volume is turned up. The nerve doesn't whisper. It screams.\nAnd her bowel rushes, or it stalls. Loose one week. Stones the next.\nSo is it in her head? No. It's in the wire, between the gut and the brain. And a camera can't see volume.\nBut you can hear it in the story. Months of pain, tied to the toilet, and stools that changed. That's irritable bowel syndrome. A real diagnosis.\nFirst, rule out coeliac, and inflammation. Blood, weight loss, starting after fifty, or it wakes her to go? Look again.\nThen turn it down. Regular meals. Oats, not bran. A medicine for the worst symptom.\nThe camera was right. So was she.",
+ "story": "Hook: a camera screen shows a perfect pink bowel with a green tick; the view snaps back and a young woman in hijab is bent over on the trolley, arms round her belly. Travel into the bowel, cut-away wall with one gold nerve running up to the brain. Split: YOU on the left, HER on the right. The same gas bubble rolls through both, wall stretches equally (draw a measuring line). Left wire flickers, volume dial at 2. Right wire blazes, dial at 9, brain lights up. Score: the VOLUME dial, always visible. Bowel on the right races, then stalls. Card crossed out: IT'S IN HER HEAD; an arrow points to the wire. Three clues tick in: PAIN, TOILET, STOOLS CHANGED. Blood tube and stool pot, both clear. Red flag tray: blood, weight scale, 50+, moon. Oats, one tablet: dial turns down. End: bubble rolls by quietly, camera screen again, loop.",
+ "facts": [
+  "Normal gas and stretch felt as pain, normal bowel -> cards.fbw-patho-02",
+  "Disorder of gut-brain interaction -> cards.fbw-definition-02",
+  "Faster or slower transit -> cards.fbw-patho-04",
+  "Positive diagnosis: months of recurrent pain with defecation link or stool change -> cards.fbw-definition-04",
+  "Coeliac serology and calprotectin first -> cards.fbw-diagnosis-03",
+  "Red flags -> cards.fbw-presentation-06",
+  "Regular meals, soluble fibre such as oats not bran, drug by main symptom -> sum.30-s2-02"
+ ],
+ "note": "Review: age 50 or over is now spoken, because it is a lesson red flag (cards.fbw-presentation-06) and bowel cancer is the harm if missed. Anaemia and family history still belong in the caption.",
+ "reviewed": true
+}

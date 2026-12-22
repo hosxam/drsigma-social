@@ -1,0 +1,20 @@
+{
+ "no": 238,
+ "lesson": 153,
+ "name": "thinlawn",
+ "title": "Her periods flood. Why leave a tiny device inside instead of scraping?",
+ "text": "Every month, she plans her life around the nearest bathroom. So why is the answer smaller than a matchstick?\nCome inside the womb. Each month, the lining grows, thick and soft, like a lawn in spring. If there's no pregnancy, it's shed. And hers bleeds far too much.\nYou could scrape it away. But the roots are still there. Next month, the lawn is back.\nInstead, you leave a tiny gardener inside. A coil, that lets out a little hormone, right where it's needed. The lining stops building up. And when there's less to shed, there's less to bleed. Usually, a lot less.\nIt isn't instant. The first months can be spotty. So give it six cycles, before you judge it.\nFirst, check the womb is normal, or has only small fibroids. And check her blood, because heavy periods drain her iron.\nHoping for a baby, or no hormones? There are tablets, just for the days she bleeds. Some are risky after a blood clot.\nNext month, she books the window seat.",
+ "story": "Hook: a calendar page rips off at 0.3 s, a woman in a hijab on a plane looks from her aisle seat to the toilet sign. No blood shown, red squares on the calendar carry it. Travel into the womb, front view, clean cutaway: velvety pink lining grows like a lawn, then sheds. Score: BLEEDING bar per month, high. Card crossed out: SCRAPE THE WOMB: a rake clears the lawn, roots glow in the deep layer, next month it is back, bar high again. Then a small T-shaped coil sits at the TOP of the cavity, arms toward the tube openings, letting out soft gold beads; lining stays short in baked steps. Months 1 to 6 tick by with small uneven dots, then the bar drops. Checks: WOMB NORMAL, BLOOD COUNT. Side card: NO HORMONES? TABLETS. End: window seat, calendar page turns, loop.",
+ "facts": [
+  "LNG-IUS first when there is no pathology or fibroids under 3 cm; judge after at least 6 cycles -> cards.aub-management-02",
+  "Cuts menstrual volume by about 70 to 95% -> cards.aub-management-06",
+  "Do not offer D and C for heavy bleeding -> cards.aub-management-26",
+  "Hormone stops the lining building up -> https://nbt.nhs.uk/our-services/a-z-services/gynaecology/gynaecology-patient-information/intra-uterine-system",
+  "Irregular bleeding for 3 to 6 months after fitting -> https://www.nhs.uk/contraception/methods-of-contraception/ius-hormonal-coil/side-effects-and-risks",
+  "Heavy bleeding causes iron deficiency; full blood count -> cards.aub-presentation-05, cards.aub-complications-02",
+  "No hormones or trying to conceive: tranexamic acid or an NSAID during menses -> cards.obg-aub-management-r15-01",
+  "Lining regrows from its deep layer -> basic physiology"
+ ],
+ "note": "Rule holds. Conditions kept in: normal womb or small fibroids, blood count, a non-hormonal choice. Review: added that some tablets are risky after a blood clot (tranexamic acid: sum.152-s2-03, NHS medicines page).",
+ "reviewed": true
+}

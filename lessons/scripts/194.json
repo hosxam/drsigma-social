@@ -1,0 +1,18 @@
+{
+ "no": 194,
+ "lesson": 132,
+ "name": "oldscar",
+ "title": "Her operation was twenty years ago. Why is it blocking her bowel tonight?",
+ "text": "The scar on her belly is twenty years old. So why is it blocking her tonight?\nThe operation went well. The skin healed, and she forgot about it. But the inside heals too. And sometimes, it leaves a tough little band, stretched between two places that should never touch.\nFor twenty years, her bowel slid past it. Tonight, one loop slipped underneath.\nNow nothing gets through. Above the band, food and fluid pile up, and the bowel swells. Below it, everything is empty. The muscle keeps pushing against a closed door. That's the cramp. It comes, it goes, and then she vomits.\nSomeone brings a laxative. Please don't. You can't push through a knot.\nAn old scar, and no hernia? Think of that band. Rest the bowel. A tube through the nose, to empty it from above. Fluids. A C.T. scan. Often, it slips free.\nBut if the pain stops coming in waves, and just stays? The band is choking the blood supply. That's surgery, tonight.\nThis scar didn't hurt. It waited.",
+ "story": "Hook: a finger traces a pale old scar on a belly (only a strip of skin shown), then a string snaps tight behind it with a twang. Dive through: small bowel loops sliding slowly, one thin fibrous band stretched from the inner belly wall to a loop. Calendar flips twenty years while loops glide past. Tonight one loop slips under. Above the band the bowel swells with fluid and gas, below it is flat; keep this order correct. Squeeze waves hit the band; a PAIN line shows waves. Card IT'S CONSTIPATION crossed out with a laxative bottle. Groin check: no hernia. Nose tube drains from above, swelling falls, loop slips free. Rewind, second path: PAIN line goes flat and high, veins darken first, the loop turns dusky; operating light comes on, clean, no gore. Woman in hijab, calm. End: finger on the scar again.",
+ "facts": [
+  "Adhesions are fibrous bands after abdominal surgery, 60% of small-bowel obstruction; scar plus no hernia -> cards.sab-patho-02",
+  "Distended above, collapsed below -> cards.sab-patho-04",
+  "Cramps, vomiting, no wind -> cards.sab-presentation-08",
+  "No laxatives; nil by mouth, nasogastric tube, fluids, review -> sum.131-s2-02",
+  "CT with contrast if stable -> cards.sab-diagnosis-06",
+  "Severe steady pain means strangulation, surgery without delay -> sum.131-s2-03, cards.sab-c21-05"
+ ],
+ "note": "Review: last line no longer claims that old scars never hurt.",
+ "reviewed": true
+}

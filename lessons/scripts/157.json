@@ -1,0 +1,17 @@
+{
+ "no": 157,
+ "lesson": 116,
+ "name": "sieve",
+ "title": "Litres are running into his arm. So why is he drying out?",
+ "text": "Litres are running into his arm. So why is this man drying out?\nHe was burned an hour ago. Chest, and both legs.\nGo into his smallest vessels. The wall is a row of flat cells, fitted together like tiles. The burn sends out an alarm, and the tiles pull apart.\nNow the watery part of his blood slips out, into the tissue. He swells up. And his vessels run empty. You're pouring water into a sieve.\nSo do you just pour faster? Careful. Too little, and his organs starve. Too much, and it floods his tissues, and his lungs.\nSo what do you steer by? Not the blood pressure. That falls late.\nLook under the bed, at the urine bag. Kidneys only make urine when blood is reaching them. In an adult, you want half a millilitre for every kilo, every hour.\nLess than that? Turn the drip up. A lot more? Turn it down.\nDon't stare at what goes in. Watch what comes out.",
+ "story": "Hook: drip chamber pouring in a solid stream, cut in 0.4 s to the man's lips and sunken veins; the vein flattens while the drip runs. Burns shown only as clean dressings. Travel down the drip line into a capillary: lining cells as neat tiles; small orange alarm sparks arrive and the tiles slide apart in steps. Pale gold plasma streams out through the gaps, most red cells stay in and crowd together. Outside, the tissue puffs up. Match cut: water poured into a kitchen sieve. Score: urine bag with a level line at 0.5 ML/KG/H. Two short futures: too little (organs dim), too much (tissue and lungs waterlogged). Card crossed out: WAIT FOR LOW PRESSURE. A hand turns the drip wheel up, then down, and the urine drops settle on the line. Formula sheet stamped FIRST GUESS. End: urine drop falls, becomes the drip drop, loop.",
+ "facts": [
+  "Burn mediators open endothelial gaps and plasma leaks out -> 116 cards.sbc-patho-02",
+  "Too little: organ failure; too much: oedema in tissues and lungs -> 116 cards.sbc-patho-05",
+  "Low blood pressure is late; urine and perfusion lead -> 116 cards.sbc-management-11, sum.115-s2-03",
+  "Adult target 0.5 mL/kg/h, adjust the rate -> 116 cards.sbc-management-07",
+  "The formula is a starting point -> 116 cards.sbc-management-02"
+ ],
+ "note": "",
+ "reviewed": true
+}

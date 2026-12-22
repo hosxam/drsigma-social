@@ -1,0 +1,19 @@
+{
+ "no": 100,
+ "lesson": 71,
+ "name": "windowseat",
+ "title": "Eleven Hours in a Window Seat. What Was Growing in Her Calf?",
+ "text": "Eleven hours in a window seat. She didn't want to wake the man beside her, so she never got up. What was growing in her calf?\nBlood falls into your legs easily. Coming back up is the hard part. There's no pump down there. Only your calf. Every step squeezes the vein, and little valves stop the blood from falling back.\nBut she isn't stepping. So the blood slows. And behind each valve there's a small pocket, where it hardly moves. The oxygen runs low. And the blood starts to set, like jelly.\nTwo days later, one calf is swollen, and it aches. A pulled muscle? She didn't pull anything.\nSo don't rub it and hope. Score it. It's called the Wells score. Two points or more, scan the leg. Fewer, start with a blood test, called a D dimer. If that's negative, a clot is unlikely.\nIf it's there, a blood thinner helps stop it growing. Breathless, or chest pain? Emergency.\nNext time, wake the man. Go for a walk.",
+ "story": "Hook: night cabin, a woman in hijab at the window, a sleeping passenger blocks the row; at 0.3 s her knee shifts, stops, and the clock spins eleven hours. Travel: into the deep vein of one calf (keep the same leg throughout), muscle on both sides, valve flaps opening UPWARDS. Demo: a step, muscle squeezes, blood jumps up, valve shuts. Now nothing moves. Red cells drift and pile in the pocket behind a valve, strands knit, a dark jelly plug grows upwards with the flow. Score: FLOW bar at zero beside a growing CLOT marker. Two days later: two calves side by side, one bigger. Cream card IT'S A MUSCLE STRAIN crossed out. Checklist WELLS: 2 OR MORE, ultrasound probe on the leg; 1 OR LESS, blood tube. Thinner beads stop the growth. Small red flag: BREATHLESS OR CHEST PAIN, EMERGENCY. End: she taps his shoulder, walks the aisle, calf pumps, back to the seat.",
+ "facts": [
+  "long flight, calf pump off, stasis -> 071 cards.vte-patho-03, cards.vte-patho-01",
+  "clots start in valve pockets, low oxygen, irregular flow -> https://www.jci.org/articles/view/60229",
+  "one-sided swelling and ache in a walking patient -> 071 cards.vte-presentation-02",
+  "Wells 2 or more: ultrasound; 1 or less: D-dimer -> 071 cards.vte-diagnosis-03b",
+  "negative D-dimer helps rule out -> 071 cards.vte-diagnosis-04",
+  "anticoagulation; clots climbing to the thigh can reach the lung -> 071 cards.vte-management-02, cards.vte-complications-11a",
+  "walking and calf exercises on flights over 4 hours -> 071 cards.disord-s1-add02"
+ ],
+ "note": "Rule refined: score it, then scan it only if likely; unlikely gets a D-dimer first. Review: added the missing red flag, breathlessness or chest pain is an emergency (NHS DVT page); 'stops it growing' softened to 'helps stop'.",
+ "reviewed": true
+}

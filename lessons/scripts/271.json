@@ -1,0 +1,19 @@
+{
+ "no": 271,
+ "lesson": 170,
+ "name": "pluggedpipes",
+ "title": "The inhaler works for his brother. Why won't it help the baby?",
+ "text": "Two brothers, the same wheeze. The inhaler helps the older one. Why won't it help the baby?\nGo down to the smallest pipes in the lung. The older boy has asthma. A ring of muscle is squeezing his pipe shut. The inhaler tells that muscle to let go. The pipe opens.\nNow the baby. He's four months old. It began as a runny nose, and the virus crept down. It killed the lining of these tiny pipes. The walls swelled. Dead cells and mucus piled up inside.\nSo the air whistles past a plug. Same sound. Different blockage. You can relax the muscle all day. The plug stays.\nSteroids don't clear it. Antibiotics don't touch a virus.\nWhat he needs is help, while the pipes clear themselves. Small feeds, more often. And oxygen, if his level stays under ninety percent.\nPauses in his breathing? Too tired to feed? He goes to hospital.\nThis is bronchiolitis. Put the inhaler back in his brother's bag. The baby needs milk, air, and time.",
+ "story": "Hook: two boys side by side, one shared whistle line shakes the frame; a blue inhaler puffs at 0.3 s and only the older boy's line goes flat. Travel down the windpipe to two small airways shown in cross-section, left ASTHMA, right BABY. Left: clean lining, a muscle ring clamps, inhaler beads land on it, the ring lets go. Right: the ring is relaxed, but the lining peels, the wall swells and grey-green mucus with dead cells plugs the middle. The same beads arrive and nothing changes. Score: AIRFLOW bar under each pipe. Card crossed out: SALBUTAMOL, then two small ones, STEROIDS and ANTIBIOTICS. Baby in a parent's arms with a bottle, small sips, soft nasal prongs, oxygen reading climbing from under 90. The plug slowly thins with a day counter that has no numbers. End: the inhaler drops into the older boy's school bag, both chests move, loop.",
+ "facts": [
+  "virus spreads from nose, kills lining, swelling and exudate block tubes -> cards.lrt-patho-03",
+  "mucus and swelling, not spasm, so no salbutamol -> cards.lrt-management-14",
+  "no steroids or antibiotics -> cards.lrt-management-13",
+  "oxygen if persistently under 90 percent at 6 weeks and over -> cards.lrt-management-06",
+  "frequent small feeds -> https://www.msdmanuals.com/en-in/professional/pediatrics/respiratory-disorders-in-young-children/bronchiolitis",
+  "apnoea, exhaustion, poor feeding: admit -> sum.169-s2-03",
+  "salbutamol relaxes airway muscle in asthma -> basic pharmacology"
+ ],
+ "note": "Added the asthmatic brother so the inhaler is not made to look useless in general. The 90 percent line fits a baby over 6 weeks without an underlying condition (it is 92 percent below that age).",
+ "reviewed": true
+}

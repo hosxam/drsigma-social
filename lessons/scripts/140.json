@@ -1,0 +1,18 @@
+{
+ "no": 140,
+ "lesson": 105,
+ "name": "parkedcar",
+ "title": "Two Women Lose Their Cars. Only One of Them Is Ill.",
+ "text": "She can't find her car. Neither can the woman beside her. Why is only one of them ill?\nThe first one walks up and down, annoyed. Ten minutes later, there it is. Level two. Of course.\nThe second one sits down, and waits for a bus. She doesn't remember that she drove here.\nThink of memory as a library. In the first woman, the librarian is slow. But the book is on the shelf. That's normal ageing.\nIn the second, the book never reached the shelf. The part of her brain that files each new day is losing its cells.\nSo trust one low memory score? No. That can come from a bad night, or a bad ear.\nAsk her daughter. Who pays the bills now? Who cooks? When she can't run her own day, that's dementia.\nAnd before you say the word, look for what you can fix. Her thyroid. Vitamin B twelve. Depression. Her tablets.\nLosing the car isn't the question. Can she still get home?",
+ "story": "Hook: huge pixel car park, two older women, one with a red handbag, one with a blue shawl, both in hijab, press a key fob at 0.3 s and nothing beeps. Woman A paces, ten minutes flick on a clock, LEVEL 2 lights up, beep. Woman B lowers the key and sits at a bus stop. Travel: into two libraries inside two heads. A: old slow librarian, full shelves, finds the book. B: trolley of new books, the filing desk (inner temporal lobe, both sides) loses its lamps one by one, books fall away before the shelf. Score: a DAILY LIFE bar with icons for bills, cooking, driving; A stays full, B empties. Cream card FORGETFUL MEANS DEMENTIA crossed out. Daughter answers questions. Four fixable things as jars: THYROID, B12, MOOD, TABLETS. End: A offers B her arm, back to the car park and the silent fob.",
+ "facts": [
+  "normal ageing: slower recall that returns later -> 105 cards.dem-definition-02b",
+  "dementia is decided by lost independence, not by one low score -> 105 cards.dem-definition-10, cards.dem-definition-12",
+  "hippocampal cell loss impairs new memory in Alzheimer disease, the commonest dementia -> basic textbook",
+  "poor hearing among factors to fix -> 105 sum.104-s2-03; poor sleep lowering test performance -> basic physiology",
+  "ask an informant about daily function -> 105 cards.dem-diagnosis-02",
+  "fixable causes: thyroid, B12, depression, drugs -> 105 cards.dem-diagnosis-05, cards.dem-patho-11"
+ ],
+ "note": "The filing picture is Alzheimer type memory loss; other dementias may start elsewhere, so the script speaks only about this woman. Review: missing word in the story fixed, no medical change.",
+ "reviewed": true
+}

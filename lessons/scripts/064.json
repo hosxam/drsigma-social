@@ -1,0 +1,19 @@
+{
+ "no": 64,
+ "lesson": 38,
+ "name": "dinnerlid",
+ "title": "Her eyes are fine at breakfast. Why do they droop by dinner?",
+ "text": "At breakfast, her eyes are wide open. By dinner, one lid has sunk. What happened in between?\nShe used it.\nWhere the nerve meets the muscle, they don't quite touch. So the nerve throws a messenger across the gap, and the muscle catches it, with rows of tiny hands.\nBut her own immune system has been destroying those hands. Many are gone.\nThe first throws of the day? Enough hands catch them. The lid goes up. But the nerve keeps throwing, and each throw gets a little smaller. You'd never notice. She drops one. Then another. And the lid comes down.\nShe rests, and it lifts again. That's myasthenia gravis.\nSo she isn't just tired. Her pupils are normal. The nerve itself is healthy.\nPut ice on the closed lid, for two minutes. If it lifts, that's a strong clue. Then test her blood for the antibody. A negative doesn't rule it out.\nWeak swallowing, or breathing? Hospital, straight away.\nTomorrow at breakfast, she'll look perfect. So ask about dinner.",
+ "story": "Hook: a woman in hijab at the table, the kitchen clock spins from morning to evening and one upper lid slides down (0.4 s); pupils equal and normal. Travel along the nerve to the lid muscle: nerve ending above, a clear gap, the folded muscle wall below with rows of cupped hands. Gold beads are thrown and caught, the muscle lights and the lid lifts. Y-shaped antibodies sit on hands, which crumble away. Score: a row of CAUGHT lamps plus a small inset of the lid height. Repeated throws, fewer beads each time, lamps go out, lid sinks; beside it a healthy junction with all lamps lit. Rest: beads refill, lid rises. Card crossed out: SHE'S JUST TIRED. Ice pack on the closed lid, 2 MINUTES, lid lifts. Blood tube with a Y. End: breakfast again, eyes wide, clock starts spinning.",
+ "facts": [
+  "Antibodies destroy ACh receptors; worse with use, better with rest -> cards.mya-definition-02",
+  "First signal copes, repeated signals fail -> cards.mya-patho-07",
+  "Less transmitter released with each repeated signal -> basic physiology",
+  "Pupils normal, nerve healthy -> cards.mya-presentation-10",
+  "Ice pack 2 minutes -> cards.mya-diagnosis-02",
+  "AChR antibodies first; only 50% positive in ocular MG -> cards.mya-diagnosis-05",
+  "Bulbar or breathing weakness: admit -> sum.37-s2-08"
+ ],
+ "note": "Added that a negative antibody does not exclude it (only half of eye-only cases are positive in the lesson).",
+ "reviewed": true
+}

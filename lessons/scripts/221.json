@@ -1,0 +1,19 @@
+{
+ "no": 221,
+ "lesson": 144,
+ "name": "warmpatch",
+ "title": "His eye ulcer hurts. Why is a patch the worst thing for it?",
+ "text": "His eye is red, it's streaming, and he can't stand the light. A soft patch would feel so kind. Why would it be the worst thing you could do?\nHe slept in his contact lenses. And on the clear window of his eye, there's a white spot. The surface has broken. Bacteria have moved in.\nNow, an open eye defends itself. Every blink wipes it. Tears rinse it.\nPut a patch on, and all of that stops. It's warm in there. It's still. Nothing gets washed away. So one germ becomes two, and two become four. And the ulcer can go deep, fast.\nAnd the patch keeps something else out. The medicine.\nSo leave it open. Lenses out. He needs an eye specialist, urgently. They take a sample, and start antibiotic drops, again and again.\nAnd no steroid drops on their own. They can make the infection worse.\nA sore finger wants a plaster. A sore eye wants to blink.",
+ "story": "Hook: a white patch comes down over a red watery eye and at 0.4 s a hand stops it in mid air. Man in his twenties on his bed, contact lens case beside him. Close side view of the eye: clear dome at the front, thin lens on it, small white spot on the dome with a gap in the surface, green dye glows in the gap. Open eye: lid sweeps, tear film rinses, single rods slide off. Patch on: warm orange light, fluid stands still, rods double 1, 2, 4, 8; the white spot sinks deeper in baked steps (clean, no gore). Score: GERMS counter. A drop falls and bounces off the patch. Card crossed out: PATCH IT, second small one STEROIDS ALONE. Patch off, specialist's lamp, sample, frequent drops, counter falls. End: eye blinks freely, patch hovers, loop.",
+ "facts": [
+  "Corneal ulcer: infected sore, white infiltrate with broken surface, stains with dye -> cards.se2-c21-05",
+  "Contact lens wear, sleeping in lenses -> cards.se2-patho-07",
+  "Patching makes a warm, stagnant environment that favours bacteria and blocks drops -> cards.se2-management-15",
+  "Pseudomonas ulcers develop rapidly and deeply -> sum.143-s2-27",
+  "Urgent specialist review, frequent fluoroquinolone drops -> sum.143-s2-26; culture -> cards.se2-diagnosis-12",
+  "A steroid alone can worsen infection -> cards.se2-s4-aud02",
+  "Blinking and tears clean the surface -> basic physiology"
+ ],
+ "note": "Rule holds. The lesson blames warmth and stagnation, not darkness, so 'dark' is left out.",
+ "reviewed": true
+}

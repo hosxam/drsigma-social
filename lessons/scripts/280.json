@@ -1,0 +1,19 @@
+{
+ "no": 280,
+ "lesson": 174,
+ "name": "thirstycells",
+ "title": "He's bone dry. So why is the doctor giving him water so slowly?",
+ "text": "He's seven months old, and he's bone dry. So why is the doctor giving water back so slowly?\nAfter days of diarrhoea, he's lost more water than salt. So his blood is too salty.\nAnd salt pulls. It drags water out of his cells. Even out of his brain. The cells shrink.\nBut brain cells adapt. They make tiny particles of their own, to hold on to the water they have left.\nThen someone pours water in, fast. The blood turns thin. But the cells are still packed. So now, they pull. Water rushes in. They swell. And he has a seizure.\nThe salt didn't do that. The rescue did.\nIf he's in shock, he gets saline, fast. It's nearly as salty as blood, so it stays outside the cells. After that, slow down. Spread the rest over forty eight hours. And check his blood, every few hours.\nHis skin feels like dough. He's jittery. He may be drier than he looks.\nHe's thirsty. Give it back. Just not all at once.",
+ "story": "Hook: a drip chamber in close-up, a gloved hand reaches out and turns the roller DOWN, drops slow from a stream to single beats; behind it a baby lies in a cot, dry lips, awake (calm, dignified). Travel through a vessel in the brain: blood with white salt crystals on one side, round brain cells on the other. Salt pulls water beads out, cells shrink. Gold particles appear inside the cells, they steady. FAST version: water floods the vessel, crystals thin out, beads rush INTO the packed cells, they balloon against the skull, a storm flickers; the cot rattles once. Score: SODIUM gauge, always visible, falling like a stone. Card crossed out: FIX IT FAST. Rewind. Shock branch: clear bag marked SALINE, goes in quickly, cells do not change. Then SLOW: gauge steps down over 48 HOURS, gold particles fade. End: hand on the roller, loop.",
+ "facts": [
+  "Stool loses more water than sodium, so sodium rises -> cards.gas-patho-02",
+  "Brain cells shrink, then make osmotically active substances that hold water -> https://www.msdmanuals.com/professional/nephrology/electrolyte-disorders/hypernatremia",
+  "Fast correction risks brain swelling and seizures -> sum.173-s2-07, cards.gas-management-33",
+  "Shock: fast 0.9% saline, about as salty as plasma -> cards.gas-management-19, cards.gas-s4-aud01",
+  "Replace over 48 hours -> cards.gas-management-31",
+  "Electrolytes every 4 to 6 hours -> sum.173-s2-07",
+  "Doughy skin, jittery, signs underestimate the deficit -> sum.173-s2-05"
+ ],
+ "note": "Added the shock exception: a fast saline bolus comes first (lesson), only the rest is slow.",
+ "reviewed": true
+}

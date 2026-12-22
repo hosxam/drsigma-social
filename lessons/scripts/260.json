@@ -1,0 +1,18 @@
+{
+ "no": 260,
+ "lesson": 163,
+ "name": "twodoses",
+ "title": "The Injection Is for the Mother. The Patient Is Someone Else.",
+ "text": "The needle goes into her thigh. But the medicine isn't for her. So who is it for?\nShe's twenty eight weeks pregnant, and the contractions have started. Her baby isn't ready.\nLook at his lungs. They're wet, and they're stiff. The tiny air sacs stick shut. He hasn't made enough of the soap that keeps them open.\nNow look at his brain. Deep inside, there's a patch of new vessels, with walls as thin as wet paper. One rough day, and they can bleed.\nSo we send a steroid. It crosses the placenta, and tells his body to grow up. The lungs make their soap, and start to drain. The fragile vessels get a stronger wall.\nTwo injections, a day apart. If the waters haven't broken, and there's no infection, another drug can slow the contractions, and buy us that time.\nToo late by now? No. Even hours can help. Between twenty four and thirty four weeks, don't put it off.\nTwo needles, in her thigh. And he takes his first breath.",
+ "story": "Hook: a syringe tip meets a sleeve of skin on an outer thigh at 0.2 s, gold drops go in, camera follows them, not her. Mother in hijab, covered, one hand on her belly. Travel: along her vein, across the placenta (only the beads pass), into the baby. Lung: clusters of tiny sacs, stuck and full of water; gold beads arrive, lining cells release a soap film, water drains, sacs stay open one by one. Brain: a patch beside the fluid spaces, both sides, paper-thin vessels; support cells wrap them, the wall doubles. Score: two bars, LUNGS and VESSELS, rising with a clock, dose 1, 24 H, dose 2. A soft hand holds back the contraction waves. Cream card IT'S TOO LATE crossed out while the first bar is already moving. Ruler 24 TO 34 WEEKS. End: incubator light, chest rises, back to the needle.",
+ "facts": [
+  "steroids first, 24+0 to 33+6 weeks -> 163 cards.ptl-man-02, sum.162-s2-02",
+  "tocolysis buys about 48 hours, nifedipine with intact membranes -> 163 sum.162-s2-02",
+  "preterm risk of bleeding into the brain's fluid spaces, steroids lower it -> 163 cards.ptl-com-06, https://www.cochrane.org/CD004454/PREG_corticosteroids-for-women-at-risk-of-preterm-birth",
+  "two betamethasone doses 24 hours apart, benefit even if birth within 24 hours -> https://pmc.ncbi.nlm.nih.gov/articles/PMC7111495",
+  "surfactant up, lung fluid absorbed -> https://pmc.ncbi.nlm.nih.gov/articles/PMC8066880",
+  "germinal matrix vessels gain support cells -> https://pubmed.ncbi.nlm.nih.gov/20616316/"
+ ],
+ "note": "Two injections is the betamethasone regimen; dexamethasone uses more doses. Upper limit is 33+6, spoken as between twenty four and thirty four. Not for infected membranes (lesson), left out for length. Review: infection exception added for slowing the contractions; two filler words cut to fit.",
+ "reviewed": true
+}

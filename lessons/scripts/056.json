@@ -1,0 +1,17 @@
+{
+ "no": 56,
+ "lesson": 29,
+ "name": "nightbiscuit",
+ "title": "A biscuit at 2 a.m. stops his pain. What kind of wound wants feeding?",
+ "text": "It's two in the morning, and a biscuit has just fixed his pain. What kind of wound wants to be fed?\nFollow the food down. Just past the stomach, there's a bend. The duodenum. And in its wall, a small raw hole. Acid from the stomach lands right on it.\nWhen he eats, the food soaks up the acid, and the sore spot gets a rest. Two or three hours later, the food is gone. The acid isn't. Drip. Drip. And he's awake.\nMost would say stomach ulcer. But in the stomach, eating often makes it worse.\nIt's a good clue, not proof. Only about half of ulcers follow the script.\nAnd a biscuit can't close a hole. So find out what made it. Usually it's a germ, H. pylori, or a painkiller like ibuprofen. Test for the germ, and kill it. Stop the tablet. Then turn the acid down for weeks, and let it heal. Black stools? Hospital, now.\nTwo in the morning. He's asleep. And nobody has touched the biscuits.",
+ "story": "Hook: dark kitchen, clock 2:00, a hand snaps a biscuit in half; the man's frown melts as he chews (0.4 s). Travel down the food pipe, through the stomach, out of its gate into the FIRST bend of the small bowel: duodenum, with a small clean crater in the wall. Empty: green acid drops fall one by one and the crater glows. Food arrives: crumbs soak the acid like a sponge, glow fades. Clock runs 2 to 3 hours, food moves on, drops return. Score: ACID ON THE SORE SPOT gauge, falls with food, climbs at night. Card crossed out: IT'S A STOMACH ULCER, with a quick stomach view where food makes the glow brighter. HALF chip: two men, one follows the script. Then culprits: spiral germ (breath test bag) and ibuprofen box. Acid tap turned down, crater closes. End: clock 2:00, bed, full biscuit tin.",
+ "facts": [
+  "Duodenal ulcer: pain when acid arrives with no food to buffer it, eased by food, back 2 to 3 hours later, wakes him at night -> cards.pud-presentation-02",
+  "Gastric ulcer: eating can make it worse -> cards.diseas-s2-add01",
+  "Only about half follow the script -> sum.28-s2-01",
+  "Nearly always H. pylori or NSAIDs -> lesson header (Peptic ulcer line)",
+  "Stop the NSAID, acid suppression for weeks -> sum.28-s2-02, cards.pud-management-11"
+ ],
+ "note": "Softened the rule: only about half follow the pattern, so it is told as a clue, not proof. Review: treating H. pylori was missing (test only), so the germ is now killed; black stools added as the bleeding warning (sum.28-s2-09).",
+ "reviewed": true
+}

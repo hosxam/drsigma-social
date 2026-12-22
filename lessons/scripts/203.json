@@ -1,0 +1,18 @@
+{
+ "no": 203,
+ "lesson": 136,
+ "name": "quietmanager",
+ "title": "A lump in her neck. Why does the doctor start with blood?",
+ "text": "She found a lump in her neck. So why is the doctor asking for her blood?\nThink of the thyroid as a small factory. It makes the hormone that sets your body's speed. And at the base of the brain, there's a manager. If hormone runs low, the manager shouts, work harder. That shout is T.S.H. If there's too much, the manager goes quiet.\nNow one corner of the factory has a lump. Is it just sitting there? Or is it making hormone by itself, and listening to nobody?\nA needle won't say. But the manager knows.\nIf the T.S.H. is low, do a tracer scan, to see if the lump is overworking. Those are mostly harmless. If it's normal or high, skip that scan.\nNext, an ultrasound, of the lump and the nodes around it. And the needle comes last, only when the picture and the size call for it.\nFewer than one in ten of these lumps is cancer.\nSo before you stab it, ask the manager.",
+ "story": "Hook: a woman in a hijab touches her neck, the lump glows, and a syringe swings in, then freezes as a blood tube slides in front of it (0.4 s). Place: the thyroid as a butterfly-shaped factory below the voice box; chimneys release gold hormone beads into blood. Above, the pituitary as a loudspeaker: loud when beads are few, silent when many. Score: a TSH VOICE meter, always visible. A lump grows in one lobe. Version one: it pours out beads by itself, meter falls, scan camera shows one bright spot, MOSTLY HARMLESS. Version two: lump is dark and idle, meter normal, scan skipped. Ultrasound probe on the neck shows lump and nodes. Ten lumps in a row, fewer than one red. Card crossed out: NEEDLE IT FIRST. Order board: 1 BLOOD, 2 ULTRASOUND, 3 NEEDLE IF NEEDED. End: loudspeaker, then her hand on her neck, loop.",
+ "facts": [
+  "TSH is the first test in every nodule, before ultrasound -> cards.sth-diagnosis-02",
+  "TSH feedback from the pituitary -> basic physiology",
+  "Low TSH: radionuclide scan; normal or high: no scan first; autonomous nodules mostly benign -> cards.sth-diagnosis-11",
+  "Ultrasound of thyroid and neck nodes in every nodule -> cards.sth-diagnosis-06",
+  "Needle decided by TI-RADS level plus size -> cards.sth-diagnosis-13",
+  "Fewer than 1 in 10 are cancer -> sum.135-s2-01"
+ ],
+ "note": "Rule refined: a low TSH adds a radionuclide scan, and not every nodule needs the needle (TI-RADS level plus size decides). Review: 'Tracer scan' so listeners do not confuse it with the ultrasound that follows.",
+ "reviewed": true
+}

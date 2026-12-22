@@ -1,0 +1,17 @@
+{
+ "no": 219,
+ "lesson": 143,
+ "name": "wetwallpaper",
+ "title": "A curtain is falling over his eye. Why can't it wait until Monday?",
+ "text": "A dark curtain is sliding across his eye. It doesn't hurt, so he's waiting for Monday. Why is that a mistake?\nIt began with sparks, then a sudden shower of black specks.\nThe eye is filled with a clear jelly. With age, it shrinks. And as it pulled away, it ripped a small hole in the retina, the thin film at the back that does the seeing.\nFluid slips through that hole, and gets behind the film. And the film starts to peel, like wet wallpaper. Wherever it peels, it stops working. That's his curtain.\nNew glasses can't hang wallpaper. And it's still peeling. For now, the centre is holding. That's the part he reads with. The part that knows a face. If the centre comes off, clear sight may not fully return.\nSo new flashes, new floaters, or a curtain mean an eye specialist, today. They seal the hole, and the film can settle back.\nPainless isn't harmless. Monday is too far away.",
+ "story": "Hook: his view of a living room, and a dark grey curtain edge slides in from the lower, nose side within 0.4 s. Place: inside the eyeball, side section: lens in front, clear jelly, retina as a thin glowing film on the back wall, macula as a small bright spot beside the optic nerve on the temple side. Sparks where the jelly tugs, specks drift. The jelly shrinks, tears a horseshoe hole in the upper outer film. Fluid creeps behind, the film lifts in baked steps, sagging towards the macula. Picture in picture: his view, curtain growing from the OPPOSITE side to the peel (upper retina off means shadow from below; keep this right). Score: CENTRE STILL ON, with the distance to the macula shrinking. Card crossed out: HE NEEDS GLASSES. Laser spots or freezing round the hole, film settles flat. Calendar: MONDAY crossed out, TODAY circled. End: curtain edge returns, loop.",
+ "facts": [
+  "Painless flashes, sudden floaters, then a curtain -> cards.se1-presentation-11",
+  "Vitreous contracts with age, tears the retina, fluid lifts it -> cards.se1-patho-10",
+  "Spreads across the retina; macula involved means poor central vision -> cards.se1-complications-07",
+  "Urgent ophthalmology; breaks are sealed -> cards.se1-s4-add05",
+  "'Today': same-day ophthalmology for shadow or field loss -> https://www.rightdecisions.scot.nhs.uk/tam-treatments-and-medicines-nhs-highland/adult-therapeutic-guidelines/eyes/ophthalmology-emergencies-guidelines/sudden-visual-loss-guidelines/ ; examined right away -> https://www.aao.org/eye-health/diseases/detached-torn-retina"
+ ],
+ "note": "Lesson says 'urgent'; 'today' comes from NHS Highland (same-day, or next day if out of hours). Hook changed from 'How long does he have?' because no honest number exists. Review: 'and' changed to 'or': nobody should wait for all three signs. Curtain direction in the hook now matches the upper outer tear.",
+ "reviewed": true
+}

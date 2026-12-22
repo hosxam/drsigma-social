@@ -1,0 +1,18 @@
+{
+ "no": 307,
+ "lesson": 198,
+ "name": "fadedroom",
+ "title": "He says he's just tired. So why has he stopped watching the football?",
+ "text": "He says he's just tired. So why has he stopped watching the football?\nHe used to shout at the screen. Now he looks at the wall. They took a holiday. He came back the same.\nImagine a room, where somebody turns the colour down a little every day. Food loses its taste. He wakes at four. He reads a page, and it's gone. And somehow, everything is his fault.\nThat isn't laziness. The brain systems behind mood, interest and sleep are out of balance. A week on a beach doesn't reset them.\nSo ask what he still enjoys. Ask how he sleeps. Then, kindly, ask if he has thoughts of ending his life.\nIf he says yes, stay with him, and get him help today.\nFive signs like these, for two weeks, getting in the way of his life? That's depression. Check his blood and thyroid. And it can be treated. Talking therapy. For some, a medicine too.\nHe said tired. Somebody asked the next question. And a little colour came back.",
+ "story": "Hook: a living room, football on the screen, a cheer; at 0.3 s the colour drains from the edges and he does not look up. Place: the same room all through, seen as his inner world. Calendar of 14 days: each day one thing goes grey, the plate, the radio, the bed at 4 AM, the open book. Brief look inside: brain sprite, three soft lights, MOOD, INTEREST, SLEEP, flickering out of step. Score: a COLOUR bar. Holiday postcard drops in, he sits on a grey beach; cream card crossed out: HE NEEDS A HOLIDAY. Then a chair is pulled up beside him. Three quiet question tiles: ENJOY, SLEEP, SAFE. Someone stays next to him, a phone, a doctor's door. Blood tube, two talking chairs, small tablet. No method, no crying face, no dark drama. End: one warm lamp colours the room, he glances at the screen, loop.",
+ "facts": [
+  "Five or more symptoms in the same two weeks, including low mood or loss of interest, with impairment -> sum.197-s2-01, cards.dep-defi-02",
+  "Symptoms: anhedonia, fatigue, sleep disturbance, guilt, poor concentration -> cards.dep-defi-06; waking at 4 a.m. -> cards.dep-pres-01",
+  "Brain signalling, stress and thyroid systems out of balance -> cards.dep-path-07",
+  "Direct question about suicidal thoughts for every patient; active thoughts go for emergency psychiatric evaluation -> cards.dep-mana-02, sum.197-s2-02",
+  "Full blood count, thyroid function and other bloods -> cards.dep-diag-21",
+  "Therapy first for mild, SSRI added or combined by severity -> cards.dep-mana-18"
+ ],
+ "note": "Rule widened: interest, sleep and safety open the conversation, but the diagnosis needs five symptoms, two weeks and impairment, so that is spoken.",
+ "reviewed": true
+}

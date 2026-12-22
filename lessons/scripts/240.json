@@ -1,0 +1,19 @@
+{
+ "no": 240,
+ "lesson": 154,
+ "name": "strayashes",
+ "title": "Her scan is perfect. So why is she on the floor every month?",
+ "text": "Another month on the bathroom floor. Another perfect scan. What is everyone missing?\nEvery month, the womb grows a lining, and sheds it. That's a period.\nBut some of that tissue can travel backwards, up the tubes, and out into the belly. And there, it lands. On the ovary. On the bowel. Behind the womb. And it takes root.\nIt still listens to her hormones. So when the womb bleeds, these little patches bleed too. Only they have no way out.\nThe blood sits there, and it burns. It scars. And things that should slide past each other, get glued together.\nSo why is the scan clear? Because a scan is good at lumps. These can be flat spots, like specks of ash. It looks straight past them.\nA clean scan doesn't mean that she's fine. It's called endometriosis. And her story is enough to start. A painkiller first. Then hormones that quiet those patches, unless she's trying for a baby.\nThe scan is empty. Her calendar isn't. Read that.",
+ "story": "Hook: a calendar page tears off, the same red-circled day drops into place, and a woman in hijab slides down a bathroom wall, knees up, arms round her belly; a scan film stamped NORMAL floats down beside her. Travel into the pelvis, front view: womb in the middle, a tube and an ovary on each side, bowel behind. Lining sheds downward; a few glowing flakes drift up the tube and out. They land on ovary, bowel and behind the womb. Calendar turns: womb and patches pulse together, tiny dark drops with no exit, the wall reddens, thin scar strings glue bowel to womb. Score: a PAIN wave under the calendar, one peak each month. Ultrasound beam sweeps: a round lump lights up, the flat specks do not. Card crossed out: SCAN NORMAL, SO IS SHE. Painkiller, then hormone pack: patches fade, wave flattens. End: next page tears, loop.",
+ "facts": [
+  "Endometrial-like tissue outside the uterus -> cards.fib-definition-04",
+  "Cells travel back at menstruation, implant, carry hormone receptors and bleed with the cycle -> cards.fib-patho-06",
+  "Bleeding causes inflammation, adhesions, scarring and pain -> cards.fib-patho-08",
+  "Sites ovary, bowel, behind the womb -> cards.fib-s1-add02",
+  "Superficial disease invisible on ultrasound -> cards.fib-presentation-11",
+  "Clinical diagnosis is enough to start treatment -> cards.fib-diagnosis-02",
+  "Painkiller, then pill or progestogen, no hormones if trying to conceive -> sum.153-s2-06"
+ ],
+ "note": "",
+ "reviewed": true
+}

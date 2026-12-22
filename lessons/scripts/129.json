@@ -1,0 +1,18 @@
+{
+ "no": 129,
+ "lesson": 96,
+ "name": "hungryjaw",
+ "title": "Her jaw aches when she chews. Why is the doctor worried about her eyes?",
+ "text": "She's seventy four, and chewing has started to hurt. It could cost her her sight.\nWatch her eat. The first bite is fine. By the tenth, her jaw aches. She stops, and it fades. A bad tooth doesn't behave like that. A muscle running out of blood does.\nGo into the artery. Her own immune cells have moved into the wall. It swells. And it swells inward. So the pipe gets narrow, and the muscle goes hungry.\nIt's in her temple too. That's the new headache.\nAnd the same disease can reach the tiny arteries behind the eye. They feed the nerve that sees. But that nerve can't ache. It just goes dark. Maybe for a few minutes. And then, for good.\nIt's called giant cell arteritis. An ultrasound or a biopsy can prove it. But the steroid doesn't wait for proof. High dose. Today.\nAnd if her sight has changed? An eye doctor, the same day.\nHer jaw could complain. Her eyes won't. So listen to the jaw.",
+ "story": "Hook: an older woman in hijab bites into bread at a family table, chews, and at 0.4 s her hand flies to her jaw, bread drops on the plate. A bite counter runs 1 to 10 with an ACHE bar rising, then falling as she rests. Travel into the artery at the temple, cut-away: immune cells crowd into the wall, some fuse into giant cells, the wall thickens INWARD, the stream becomes a thread. Map view of the head: separate branches to chewing muscle, temple and, deeper, to the optic nerve; the same orange glow appears in each (they are different arteries, one disease). Score: FLOW TO THE EYE bar, always visible. A grey curtain drops over her view, then lifts. Card crossed out: IT'S HER TEETH. Steroid goes in first, stamped TODAY; ultrasound and biopsy queue behind it. Walls calm, flow returns. End: bread lifted again, loop.",
+ "facts": [
+  "Over 50, new headache, jaw claudication, visual loss -> cards.vas-presentation-23",
+  "Immune cells and giant cells in the wall of temporal and other carotid branches -> cards.vas-patho-04",
+  "Wall thickening narrows the vessel; small posterior ciliary arteries feed the optic nerve -> https://eyewiki.aao.org/Giant_Cell_Arteritis",
+  "Brief loss may be followed by irreversible blindness -> cards.vas-presentation-23b",
+  "High-dose steroid at once, never waiting for ultrasound or biopsy -> sum.95-s2-25, cards.vas-management-02",
+  "Visual change: ophthalmology the same calendar day -> cards.vas-management-04"
+ ],
+ "note": "The brief said the temple artery also feeds the eye. It does not: separate arteries, same disease. Script and storyboard corrected.",
+ "reviewed": true
+}

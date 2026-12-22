@@ -1,0 +1,16 @@
+{
+ "no": 266,
+ "lesson": 167,
+ "name": "loosecork",
+ "title": "Her Waters Broke, Feet First. Why Is the Midwife Moving So Fast?",
+ "text": "Her waters just broke, and the midwife isn't smiling. She's already putting on a glove. What is she afraid of?\nMost babies come head first. And a head is a good cork. Nothing gets past.\nBut this baby is upside down. Bottom first, with one foot hanging low. That's a breech. And a foot is a terrible cork.\nSo when the water rushes out, it can carry something with it. The cord. It slides down, past the foot.\nNow the baby drops, and leans on it. And that cord is his air supply. It's pinched, between his own body and her bones. His heart slows down.\nWait for the contractions? Each one squeezes it harder.\nAsk her, and check with your hand. Right now. A soft loop, often pulsing? That's the cord.\nThen you call for help. Keep that hand there, and lift the baby up, off the cord. Get her onto her knees, chest down. And go for a caesarean.\nNothing there, heartbeat steady? Good. Now the midwife can smile.",
+ "story": "Hook: a splash hits the floor at 0.2 s, midwife's head snaps round, glove goes on with a stretch. Mother in hijab, covered, calm. Travel: into the womb, side view, baby head UP, bottom and one foot low, cord from the belly button to the placenta. Compare: head-first baby as a cork in a bottle neck, tight; foot as a thin stick in the same neck, gaps all round. Water rushes, cord loop slides down past the foot, bottom sinks and pins it against the pelvic bone; red beads in the cord stop. Score: BABY'S HEART line, steady, then slow. Cream card WAIT FOR CONTRACTIONS crossed out while a squeeze flattens the cord more. Gloved hand (schematic, internal view only) lifts the bottom, beads flow, heart line recovers. Knee-chest silhouette, theatre doors. No pulling on the cord, no pushing it back. End: empty check, heart line steady, midwife smiles, back to the glove.",
+ "facts": [
+  "breech: head up, bottom or feet leading; footling has a leg below -> 167 cards.bre-def-02",
+  "breech and footling raise the risk of cord prolapse -> 167 cards.bre-pat-04, cards.bre-s2-aud01",
+  "waters break in breech labour: examine at once for cord prolapse -> 167 cards.bre-com-10, sum.166-s2-03",
+  "compression slows the fetal heart -> basic physiology; bradycardia as a sign and lifting the presenting part, knee-chest, call for help, caesarean if not fully dilated -> https://www.rightdecisions.scot.nhs.uk/maternity-gynaecology-guidelines/maternity/common-obstetric-problems-intrapartum-labour-ward/umbilical-cord-prolapse-344/"
+ ],
+ "note": "What to do when the cord is felt is not in the lesson, taken from the NHS Scotland guideline. At full dilatation an instrument birth can be an option, left out for length. Review: added the heartbeat check: NHS Scotland says listen to the fetal heart after the waters break, an empty check alone is not the all-clear.",
+ "reviewed": true
+}

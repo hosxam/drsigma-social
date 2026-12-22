@@ -1,0 +1,20 @@
+{
+ "no": 254,
+ "lesson": 160,
+ "name": "afterstorm",
+ "title": "Her seizure is over. So why isn't she safe?",
+ "text": "Her seizure is over. So why isn't she safe?\nShe's thirty seven weeks pregnant. This morning she had a headache, and flashing lights in her eyes. Then her whole body shook. And now, she's still.\nThat was only the lightning. Find the storm.\nIt begins in the placenta. The vessels that feed it never opened up properly. Short of blood, it sends out signals. And those damage the lining of her own vessels. Kidneys. Liver. And in the brain, fluid leaks out, and the tissue swells.\nThe shaking stopped. None of that did. Her pressure is still climbing, and it can happen again.\nSo clear her airway. Then magnesium, into the vein. It makes another seizure less likely.\nThen bring that pressure down, within the hour, before it causes a stroke.\nAnd once she's steady, deliver the baby. The placenta comes out too. That's where the storm lives.\nKeep watching. A seizure can still come, up to six weeks after birth.\nThe lightning has stopped. Keep your eyes on the sky.",
+ "story": "Hook: a flash of white light over a hospital bed at 0.2 s, the bed rattles, then stillness (seen from behind, woman in hijab under a blanket, no face contortion). One person sighs with relief, but the pressure number keeps climbing. Place: her circulation as a landscape under a storm cloud that rises from the placenta. Baked steps: narrow feeding vessels, pale placenta, purple signal beads drift out, vessel lining frays in kidney, liver, brain; fluid seeps, brain swells slightly. Score: BLOOD PRESSURE gauge, never out of frame. Cream card crossed out: IT'S OVER. Numbered tiles: 1 AIRWAY, 2 MAGNESIUM, 3 PRESSURE, 4 BIRTH. Magnesium settles a net over the brain, gauge falls, then a wrapped peaceful newborn, the placenta fades and the cloud thins. Calendar: 6 WEEKS, one small cloud left. No birth scene. End: cloud regathers, flash, loop.",
+ "facts": [
+  "Eclampsia drill: airway, magnesium, BP control, deliver after stabilising -> cards.pec-complications-02",
+  "The seizure is over, the disease is not -> cards.pec-complications-01",
+  "Magnesium reduces recurrence -> cards.pec-s5-aud01",
+  "Headache and visual symptoms as warning signs -> cards.pec-presentation-02",
+  "Poorly developed spiral arterioles; damaged vessel lining attacks kidney, liver, brain -> cards.pec-patho-02, cards.pec-c21-07",
+  "Placental factors reach the mother's blood; leaky brain vessels cause swelling and seizures -> https://www.msdmanuals.com/professional/gynecology-and-obstetrics/antenatal-complications/preeclampsia-and-eclampsia",
+  "Severe BP treated within 30 to 60 minutes; maternal stroke is why -> sum.159-s2-07, cards.pec-management-02",
+  "Delivery is the definitive cure -> cards.pec-c21-08; seizures up to 6 weeks postpartum -> cards.pec-c21-17"
+ ],
+ "note": "",
+ "reviewed": true
+}

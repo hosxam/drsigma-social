@@ -1,0 +1,18 @@
+{
+ "no": 147,
+ "lesson": 108,
+ "name": "blankline",
+ "title": "Day Three After Surgery, He's Fighting Insects. What Did Nobody Ask?",
+ "text": "The operation went perfectly. So why, on day three, is he pulling insects off his bedsheet?\nThere are no insects. He's sixty, he's soaked in sweat, his heart is racing, and he doesn't know where he is.\nSomebody says he's psychotic. But he was making jokes on Monday. So what changed?\nRewind. He came in for a new hip. They asked about his allergies. They asked about his teeth. Nobody asked how much he drinks.\nEvery evening, for twenty years, alcohol has been calming his brain. And his brain pushed back, to stay awake. Then we gave him a bed, and took away the glass. Now it's still pushing, and nothing is pushing the other way.\nOn day one, his hands were shaking. They wrote, anxious. That was the warning.\nHe needs a benzodiazepine, thiamine before any sugar, and a very close watch. Look for infection too.\nBut the best treatment was on Monday. How much do you drink? When was the last one? Ask everyone. Kindly. Before the operation.",
+ "story": "Hook: hospital ward at night, a man's hand snatches at the bedsheet at 0.2 s, small beetle shapes scatter, blink, and are gone; only he sees them. Dignified face, sweat. Beside him a DAY 3 card. Tape rewinds: day 2, day 1 with trembling hands and a chart note ANXIOUS, back to Monday and a clipboard. ALLERGIES tick, TEETH tick, one line stays blank and glows. Travel: into the brain, two hands pushing on one door, alcohol from one side, the brain from the other, in balance over twenty years; the glass is lifted away and the door flies open, sparks. Score: HOURS SINCE LAST DRINK clock with a rising storm bar. Cream card HE'S PSYCHOTIC crossed out. Calm beads push the door back, vial 1 thiamine, then 2 sugar. End: Monday again, a nurse sits down, asks, he answers, the blank line fills, sheet lies still.",
+ "facts": [
+  "day 3: sweating, fast pulse, clouded mind, hallucinations is alcohol withdrawal delirium -> 108 cards.alw-presentation-12, cards.alw-presentation-01",
+  "early tremor from 6 to 24 hours after the last drink -> 108 cards.alw-definition-04",
+  "brain adapts to alcohol, overfires when it is removed -> 108 cards.alw-patho-04, cards.alw-patho-05, cards.alw-patho-08",
+  "benzodiazepine first line, thiamine before glucose, ICU level care -> 108 cards.alw-management-02, cards.alw-management-23, cards.alw-management-25",
+  "sepsis is a mimic, keep looking -> 108 cards.withdr-s2-add01, cards.withdr-s3-add03",
+  "screen all patients for alcohol before surgery -> https://pmc.ncbi.nlm.nih.gov/articles/PMC11825216/"
+ ],
+ "note": "Built around the missed question so it does not repeat the existing 'alcohol' video. Pre-operative screening is not in the lesson, sourced from the perioperative consensus statement.",
+ "reviewed": true
+}

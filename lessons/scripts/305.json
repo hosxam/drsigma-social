@@ -1,0 +1,17 @@
+{
+ "no": 305,
+ "lesson": 196,
+ "name": "brakefoot",
+ "title": "This pill calms her tonight. Why not every night?",
+ "text": "One pill, and the fear lets go of her chest. So why won't her doctor give her one for every night?\nIn her brain, there's an alarm, and there's a brake. The pill is a benzodiazepine, and it leans on that brake. The alarm goes quiet. It's fast, the relief is real.\nBut the brain adapts. Night after night, something else is pressing the brake. So it stops pressing so hard itself.\nThen one evening, she runs out. No foot on the brake. Her heart pounds. She can't sleep. And she thinks, you see? I need it.\nBut that can be withdrawal.\nSo keep it for a crisis, and keep it short. In panic disorder, don't start it.\nFor the long run, there's talking therapy, called C.B.T. It retrains the alarm. Or an S.S.R.I. That's slower. Give it a few weeks.\nAlready taking one every night? Don't stop suddenly. Come down slowly, with a doctor.\nTonight, the pill can hold the brake. But the plan is to give it back to her.",
+ "story": "Hook: a hand closes round a pill in the dark, and the red pulsing light over her bed snaps to calm blue (0.4 s). Woman in a hijab, sitting up in bed, dignified. Travel into the brain: a small control room with a ringing alarm bell and one brake pedal. Her own foot rests on the pedal; the pill arrives as a second, heavier foot and presses it down, bell quiet. Moon phases pass, and her own foot slowly lifts off. Score: ALARM level, plus a chip HER OWN BRAKE that shrinks night by night. Empty blister pack: second foot vanishes, pedal springs up, bell rings louder than before. Card crossed out: IT WORKS, KEEP GOING. Then two slow helpers: a therapist's chair, and a daily tablet with a calendar of weeks; her own foot returns. A gentle staircase down for tapering. End: her foot holds the pedal, loop.",
+ "facts": [
+  "Benzodiazepines boost GABA-A, the brake; relief is fast, sustained use risks dependence -> 196 cards.anx-patho-09, anx-complications-07",
+  "Only short term in a crisis for GAD; not for panic -> 196 cards.anx-management-04, anx-management-06",
+  "CBT or an SSRI is the treatment -> 196 cards.anx-management-02, sum.195-s2-06",
+  "Improvement after 3 to 6 weeks -> 196 cards.anx-s4-add01",
+  "Withdrawal causes anxiety and insomnia; taper gradually -> https://patient.info/doctor/mental-health/benzodiazepine-dependence , https://pmc.ncbi.nlm.nih.gov/articles/PMC4014015"
+ ],
+ "note": "Picture corrected. 'The brake pads wear out, so she needs more' claims tolerance to the anxiety effect, which a review found no solid human evidence for (PMC3321276). The script shows dependence and withdrawal instead. Please do not draw worn brake pads or rising doses. The brain easing off its own brake is a simplified picture of dependence. Review: added that panic disorder is not treated with benzodiazepines, even short term (cards.anx-management-06).",
+ "reviewed": true
+}

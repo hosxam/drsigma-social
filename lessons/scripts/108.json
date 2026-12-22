@@ -1,0 +1,19 @@
+{
+ "no": 108,
+ "lesson": 79,
+ "name": "twocages",
+ "title": "Two brothers, one positive test each. Why is only one of them sick?",
+ "text": "Two brothers, one positive test each. So why is only one of them sick?\nThey both breathed in the same germ. Tuberculosis. Deep in the lung, their cells swallowed it. But couldn't kill it.\nSo the body built a cage, out of living cells. The germ is alive in there. It just can't get out.\nThat's the first brother. He feels well. He doesn't cough. And he can't pass it on.\nThe second one takes steroids, every day. His guards got weak, and the cage fell open. Now there's a hole near the top of his lung. He coughs for weeks. He sweats at night. His clothes hang loose.\nBut the test asks one question. Has your body met this germ? And both of them say yes.\nSo a positive isn't the disease. Ask how he feels. X-ray his chest. If anything looks wrong, test what he coughs up.\nAnd the well one? Once his X-ray's clear, treat him too, before his cage opens.\nTwo cages. Find out which one is open.",
+ "story": "Hook: two identical blood test reports slap down side by side, both flash POSITIVE; behind them one brother stands calm, the other folds into a cough. Travel down the windpipe into one air sac: rod-shaped germs land, a big macrophage swallows one, the germ keeps glowing inside it. Cells lock arms in a ring and become a cage (granuloma with a pale cheesy centre). Split screen, same cage twice. Left: closed, guards on patrol. Right: steroid tablets fall, guards fade, bars drop, rods spill out, a clean dark cavity opens at the TOP of the lung. Score: a CAGE bar for each brother, full and empty. Card crossed out: POSITIVE MEANS TB DISEASE. Then three icons in order: symptoms, chest X-ray, sputum pot. Tablets go to the well brother, germs in his closed cage go dark. End: both reports again, side by side, loop.",
+ "facts": [
+  "Same tests positive in latent and active TB -> sum.78-s2-01, cards.tb-definition-05",
+  "Macrophages swallow it, TB survives, granuloma built -> cards.tb-patho-02a",
+  "Latent: alive, no symptoms, not infectious -> cards.tb-definition-02b",
+  "Steroids can wake it, apices favoured -> cards.tb-patho-08a, cards.tb-presentation-04a",
+  "Cough for weeks, night sweats, weight loss, cavity -> sum.78-s2-04",
+  "Symptoms, chest X-ray, sputum if the film looks active -> sum.78-s2-01",
+  "Treat latent TB once active disease is excluded -> sum.78-s2-02"
+ ],
+ "note": "Review: active TB must be excluded before latent treatment (sum.78-s2-02), now spoken. TB blood tests are lab reports, not strips.",
+ "reviewed": true
+}

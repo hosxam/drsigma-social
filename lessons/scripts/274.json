@@ -1,0 +1,18 @@
+{
+ "no": 274,
+ "lesson": 171,
+ "name": "cherrylid",
+ "title": "She's drooling and sitting very still. Why must nobody look in her throat?",
+ "text": "She's four. She's leaning forward, drooling, and sitting very still. Why must nobody look in her throat?\nAt the back of the tongue, there's a small lid. When you swallow, it covers the windpipe. Normally, it's thin as a leaf.\nHers is infected. Now it's red, and fat as a cherry. It's sitting right on top of her airway. All she has left is a slit.\nSo her body found the one position that works. Lean forward. Chin out. Mouth open. Swallowing hurts, so the spit just runs.\nNow push down her tongue. Or make her cry. And the slit can close.\nSo don't say open wide. Don't lay her flat. Don't send her for an X-ray. This is epiglottitis. You can suspect it from the doorway.\nLeave her on her mother's lap. And bring the airway team to her. Antibiotics come after the airway is safe.\nA barking cough, and she's still drinking? More like croup.\nAt home? Call an ambulance, and keep her upright. She's sitting still for a reason.",
+ "story": "Hook: a wooden stick swings toward the camera and a hand catches the wrist (0.4 s). Behind it a small girl on the lap of her mother (hijab), leaning forward on her hands, chin out, a drop of drool; tired face, no panic. Travel over the tongue: the epiglottis, thin and leaf-shaped, standing above the windpipe, food pipe behind. It swells in steps, cherry red and round, until only a slit of dark air remains. Score: the AIR slit, a thin white bar, always visible. She lies back, the bar shrinks; she leans forward, it returns. What-if tint: stick presses the tongue, bar goes to zero, rewind. Cards crossed out: OPEN WIDE, LIE DOWN, X-RAY. Quiet room, airway team walks in to her; antibiotic drip waits behind them. Croup inset: barking child with a cup. End: stick enters again, wrist caught.",
+ "facts": [
+  "Epiglottis covers the windpipe on swallowing -> cards.ent-definition-05",
+  "Abrupt, drooling, tripod -> cards.ent-presentation-03, cards.ent-s2-add01",
+  "Examining or upsetting may cause complete obstruction -> cards.ent-diagnosis-05, cards.ent-management-02",
+  "No spatula, no lying flat, no radiology, team comes to child -> cards.ent-management-06",
+  "Antibiotics once airway safe -> sum.170-s2-14",
+  "Croup: barking cough, drinking -> sum.170-s2-17"
+ ],
+ "note": "Hook corrected: 'silent' dropped, because the lesson says the child has stridor. Now 'sitting very still'. Review: 'Don't move her' could keep a parent at home. Now: call an ambulance, keep her upright (https://www.nhs.uk/conditions/epiglottitis/).",
+ "reviewed": true
+}

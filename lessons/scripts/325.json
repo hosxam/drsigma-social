@@ -1,0 +1,17 @@
+{
+ "no": 325,
+ "lesson": 214,
+ "name": "lastwall",
+ "title": "He's Wearing a Mask. So Why Is He Still Dizzy?",
+ "text": "He wears his mask all day. And by four o'clock, he's still dizzy. How is it getting in?\nIn the workshop, there's an open bath of solvent, for cleaning metal. All day, it breathes out a cloud you can't see.\nLook at the edge of the mask. There's a gap, where his beard lifts the seal. The filter is filling up. Once it's full, the vapour walks straight through.\nFirst, get him into fresh air.\nThe boss says, buy him a better mask. But count the walls between that bath and his lungs. One. And it's on his face.\nA fan? That just moves the cloud to the next man.\nGo back to the bath. Can you get rid of it? Can you use something safer? If not, put a lid on it, and suck the fumes away, right where they start. Then change the way they work.\nThe mask comes last. He still wears it, but it's the last wall.\nDon't dress the man for the poison. Take the poison away.",
+ "story": "Hook: a gloved worker lowers a metal part into an open bath, the clock flips to FOUR, and the whole workshop tilts at 0.4 seconds. One place: the workshop, warm light, the invisible cloud shown as pale violet pixels rising from the bath. Close-up of a half-face respirator: gap at the beard, vapour curling in; cut-away cartridge, charcoal grains turning violet one by one until vapour passes. Then into the airway and lungs, a few pixels crossing into blood. Score: CLOUD IN THE ROOM gauge. Cream card crossed out: GIVE HIM A BETTER MASK; the gauge does not move. Fan: cloud slides to his workmate. Then five walls rise in order from the bath: REMOVE, SWAP, ENCLOSE AND EXTRACT, CHANGE THE WORK, MASK, thickest first, thinnest last. Hood at the bath edge drops the gauge. End: worker at four o'clock, room steady, back to the bath.",
+ "facts": [
+  "Solvent bath, dizzy workers, respirators the weakest move -> cards.occ-def-01",
+  "Order: elimination, substitution, engineering, administrative, PPE last -> cards.occ-def-02",
+  "Local exhaust at the source; room fans only move the cloud -> cards.occ-def-08",
+  "PPE least desirable though it may still help -> cards.occ-c21-13",
+  "Facial hair and seal leaks, cartridges reach end of service life -> https://www.osha.gov/otm/section-8-ppe/chapter-2"
+ ],
+ "note": "Added that he keeps wearing the mask until the source is controlled, so nobody hears that masks are useless. Review: a dizzy worker leaves the vapour first, then the source is fixed (fresh air: OSHA 1910.1028 App A).",
+ "reviewed": true
+}

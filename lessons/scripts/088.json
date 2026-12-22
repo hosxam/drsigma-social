@@ -1,0 +1,17 @@
+{
+ "no": 88,
+ "lesson": 58,
+ "name": "overheard",
+ "title": "She's Making Milk. There's No Baby. Why Check Her Neck?",
+ "text": "She's making milk. But there's no baby. And the pregnancy test is negative. So why is the doctor looking at her neck?\nHer periods have stopped. The milk hormone is high. It's called prolactin, and it's made in a gland under the brain. So everyone is thinking, tumour.\nBut listen to that gland.\nHere in her neck, the thyroid has slowed down. Too little hormone comes out. So the brain shouts, work harder!\nThat shout is meant for the cells that wake the thyroid. But the milk cells live in the same gland. And they hear it too.\nSo they start working. Prolactin climbs. Milk comes. And the ovaries go quiet.\nNobody grew a tumour. Somebody overheard an order.\nSo before you scan her head, send one blood test. T.S.H. If it's high, and her thyroid hormone is low, start there. Give back what's missing. The shouting stops. And the prolactin can come down by itself.\nThe milk was the message. It came from her neck.",
+ "story": "Hook: a young woman in hijab finds a small damp spot on her blouse at 0.3 s, then a doctor's finger points at her neck. Travel: up to the pituitary, a small office hanging under the brain with two desks in one room, THYROID DESK and MILK DESK. Down in the neck the thyroid (butterfly, in front of the windpipe) runs slow, few gold beads leave. The hypothalamus above notices and shouts through a megaphone; sound waves hit the thyroid desk and, overheard, the milk desk. Prolactin beads pour out, ovaries dim. Score: PROLACTIN bar climbing with every shout. Cream card IT'S A BRAIN TUMOUR crossed out: both desks are simply busy, no lump drawn, no scan shown. One blood tube labelled TSH. Small tablet, gold beads return, megaphone lowers, bar slides down. End: her hand rests on her neck, the mirror, blouse dry, loop.",
+ "facts": [
+  "amenorrhoea, galactorrhoea, mildly raised prolactin, high TSH, low free T4 is hypothyroidism -> 058 sum.57-s2-20",
+  "low thyroid hormone raises TRH, which lifts TSH and prolactin -> 058 cards.hpt-patho-04",
+  "high prolactin suppresses the ovaries and drives milk -> basic physiology",
+  "check TSH before labelling a prolactinoma -> 058 sum.57-s2-22",
+  "levothyroxine first, can normalise prolactin -> 058 sum.57-s2-21, cards.hpt-management-22"
+ ],
+ "note": "Script keeps 'if it's high' because a normal TSH means the search, including a scan, goes on. Review: story no longer shows a head scan, because the rule is TSH before any scan.",
+ "reviewed": true
+}

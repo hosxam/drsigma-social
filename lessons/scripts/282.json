@@ -1,0 +1,20 @@
+{
+ "no": 282,
+ "lesson": 175,
+ "name": "chalknappy",
+ "title": "He's yellow at 3 weeks. Why is the doctor checking his nappy?",
+ "text": "He's three weeks old, he's feeding well, and he's a little yellow. So why is the doctor opening his nappy?\nYellow comes from old red blood cells. The liver sends it out in bile, down a pipe, into the gut. That's what gives poo its colour.\nIn this baby, the pipe is scarring shut. It's called biliary atresia. The liver keeps making bile, and it has nowhere to go.\nSo it spills back into his blood. Then into his urine, and that turns dark. But nothing reaches the gut. So his poo turns pale, like chalk.\nSomeone says, it's just newborn jaundice. But past two weeks, nobody should guess. It needs a test. And the blue light won't help. Light can't open a pipe.\nSo split the bilirubin. If the direct part is high, call the liver team the same day. A surgeon can join the bowel straight to the liver. Ideally, in his first month.\nHe looks well. The only one telling the truth, is the nappy.",
+ "story": "Hook: a nappy tab rips open in the first 0.4 s, yellow feet kick, the doctor's eyes widen; stool not shown yet. Travel into the liver, under the baby's right ribs. Yellow grains arrive, become green-gold bile, run down the duct outside the liver into the bowel and colour it brown. Then the duct wall scars inward in baked steps until it closes. Bile backs up: the liver greens, gold leaks into the blood, the urine drop turns dark, the bowel below fades to chalk. Score: a stool COLOUR strip, brown to white. Card crossed out: IT'S NORMAL JAUNDICE. Blue lamp shines on the closed pipe, nothing moves. Blood tube splits in two, DIRECT glows. Surgeon joins a bowel loop to the liver, gold flows. Calendar: FIRST MONTH. End: nappy tab closes, then rips open again.",
+ "facts": [
+  "Bilirubin from red cells, bile colours stool -> basic physiology",
+  "Duct outside the liver scars shut -> cards.nja-patho-10",
+  "Dark urine, pale stool, looks well -> cards.nja-presentation-06",
+  "Beyond 2 weeks is not physiological -> sum.174-s2-01",
+  "Phototherapy not indicated -> cards.nja-s4-add03",
+  "Total and direct bilirubin first -> cards.nja-diagnosis-16",
+  "Same-day referral -> cards.nja-s4-aud01",
+  "Kasai ideally in first month -> cards.nja-management-12"
+ ],
+ "note": "Review: harmless breast milk jaundice can last to about 12 weeks (https://medlineplus.gov/ency/article/000995.htm), so 'isn't the normal kind' was open to challenge; the action, test the bilirubin, is unchanged.",
+ "reviewed": true
+}

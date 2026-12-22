@@ -1,0 +1,18 @@
+{
+ "no": 220,
+ "lesson": 143,
+ "name": "thirstyfield",
+ "title": "He sees perfectly. So how is diabetes harming his eye?",
+ "text": "He can read the smallest line on the chart. So how can diabetes be ruining that same eye?\nPicture a farm in the desert, fed by thin water pipes. That's his retina. The pipes are his smallest blood vessels.\nYears of high sugar weaken them. They bulge. They leak. Some close. So out at the edge, a field goes dry.\nHe doesn't notice. He reads with the centre, and the centre is still green.\nThe dry field calls for help. So new pipes grow, but they're flimsy. They burst, and bleed into the clear jelly. They scar, and that can pull the retina off the wall.\nOr the leak reaches the centre, and it swells. Now the letters blur. Years late.\nSo, I see fine, isn't a test. Put drops in, and look at the back of the eye, every year. In type two, from the start. In type one, within five years.\nFound early, it can be treated.\nHe read the smallest line. Now look where he can't.",
+ "story": "Hook: an eye chart, the smallest line is read out and ticks green, and at 0.4 s the camera dives through the pupil to a landscape with one brown patch. Place: the retina as a night-orange oasis seen from above, thin pipes branching from the optic nerve, the macula as a green garden in the centre. Pipes bulge into red dots, drip yellow, some shut; an outer field turns grey-brown. Score: two gauges, WHAT HE SEES stays full, RETINA HEALTH slides down. Fragile new pipes sprout, burst, a red cloud drifts in the jelly; scar strands tighten and lift the film. Second path: fluid swells the centre, chart letters blur. Card crossed out: I SEE FINE. Eye drops, pupil widens, a camera flash photographs the back. Calendar: ONE YEAR, repeating; TYPE 2 FROM THE START, TYPE 1 WITHIN 5 YEARS. Laser and injection icons. End: chart again, smallest line, loop.",
+ "facts": [
+  "Capillaries bulge, leak and block -> cards.se1-definition-02, cards.se1-patho-02",
+  "Starved retina grows new vessels that bleed and scar, traction detachment -> cards.se1-patho-04",
+  "Early disease is quiet, vision falls when the macula swells -> cards.se1-presentation-01, 20",
+  "Macular edema commonest cause of vision loss -> cards.se1-c21-08",
+  "Annual dilated exam: type 2 all, type 1 from 3 to 5 years after diagnosis -> cards.se1-s3-add01",
+  "Laser, anti-VEGF, glucose and pressure control -> cards.se1-s4-add03"
+ ],
+ "note": "Rule refined: yearly from diagnosis in type 2, starting 3 to 5 years after diagnosis in type 1.",
+ "reviewed": true
+}

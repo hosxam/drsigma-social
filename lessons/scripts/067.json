@@ -1,0 +1,17 @@
+{
+ "no": 67,
+ "lesson": 40,
+ "name": "secondcoffee",
+ "title": "His arm works again. Why is this still an emergency?",
+ "text": "He dropped his coffee. Ten minutes later, his arm works again. So why can't he go home?\nI slept on it badly, he says.\nGo up, into his brain. A small clot had landed in the branch that feeds the arm area. The cells there went quiet. Not dead. Just out of breath. Then the clot broke up, the blood came back, and the arm woke up.\nSo is it over? Follow that clot backwards. Down, into his neck, where the artery splits in two. There's a rough, fatty patch on the wall. And another clot is already growing on it.\nThe next one may not break up.\nIt's called a T.I.A. See him next month? No. The risk of a stroke is highest in the first day or two.\nSo today, scan his brain. Scan his neck. Check his heart rhythm, because clots can start there too. Then give him the medicine that fits the cause.\nGood, his arm works. Now make sure it still does on Friday.",
+ "story": "Hook: a paper coffee cup slips from a man's right hand and hits an office floor in the first 0.4 s, the arm hangs; clock jumps ten minutes, the fingers move. Travel into the LEFT side of the brain (right arm): a small clot sits in a branch over the arm area, the patch dims but does not turn grey; clot crumbles, light returns. Then the camera rides backwards down the left internal carotid to the fork in the neck: a rough yellow patch with a new clot growing on it. Score: a STROKE RISK curve against days, tallest over day 1 and 2, then falling. Card crossed out: IT'S GONE, SEE HIM NEXT MONTH. Three stamps, TODAY: brain scan, neck scan, heart tracing (a clot leaving a quivering atrium). End: he lifts a new cup, it trembles for one frame, loop to the drop.",
+ "facts": [
+  "TIA: sudden deficit that fully resolves, no infarct, usually minutes -> sum.39-s2-05, cards.isc-definition-05",
+  "Most TIAs are emboli from the neck arteries, plaque at the carotid bifurcation -> sum.39-s2-29, cards.isc-patho-06",
+  "Risk peaks in the first 24 to 48 hours, work-up today -> sum.39-s2-08, cards.isc-complications-13",
+  "Brain imaging, urgent carotid imaging, rhythm monitoring -> cards.isc-diagnosis-14, cards.isc-diagnosis-19",
+  "Cardiac source needs anticoagulation, otherwise antiplatelets -> sum.39-s2-08, sum.39-s2-07"
+ ],
+ "note": "",
+ "reviewed": true
+}

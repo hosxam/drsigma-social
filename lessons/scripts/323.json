@@ -1,0 +1,16 @@
+{
+ "no": 323,
+ "lesson": 211,
+ "name": "twovillages",
+ "title": "Two women, one test, both positive. Why is only one probably ill?",
+ "text": "Two women, two villages, one test. Both are positive. So why is only one of them likely to be ill?\nThe test catches nine out of ten people who are ill. And it wrongly flags one in ten who aren't.\nFirst village. A hundred people, and half of them are ill. It catches forty five. It wrongly flags five. So fifty people hold a positive, and forty five really have it. Believe it.\nSecond village. A hundred people again. But here, only one is ill. Say the test catches her. Then it meets ninety nine healthy people, and it flags about ten.\nEleven positives. One of them is real.\nThe test didn't get worse on the road. It just met more healthy people, so it had more chances to be wrong.\nA good test isn't always right. So before you trust a positive, ask how common the disease is, in people like her. If it's rare, confirm it with another test.\nTwo women. Same paper, same word. Now ask where they live.",
+ "story": "Hook: two result sheets slam down side by side, both stamped POSITIVE (0.4 s); two women in differently coloured hijabs look at them, then at each other. Camera flies out over two small villages seen from above, a road between them. EXACTLY 100 people each, counted in code. Village A: 50 red, 50 pale. A scanner bar sweeps: 45 red and 5 pale raise a paper. Square: 50 papers, 45 red. Village B: 1 red, 99 pale. Same bar, same sound: 1 red and 10 pale raise a paper. Square: 11 papers, 1 red. Score: a REAL POSITIVES bar for each village, nearly full against nearly empty. The scanner travels the road unchanged, label SAME TEST. Card crossed out: A GOOD TEST IS ALWAYS RIGHT. Second, finer scanner in village B. End: the two sheets again, slam.",
+ "facts": [
+  "PPV falls when the disease is rare, most positives are false alarms -> cards.scr-patho-07",
+  "90% sensitive, 90% specific test -> sum.210-s2-07",
+  "Village sums by the lesson's method (cards.pub-scr-patho-r15-01): 50 ill gives 45 true, 5 false; 1 ill gives about 1 true, 9.9 false",
+  "Confirm a positive when rare -> follows from cards.scr-patho-07"
+ ],
+ "note": "Close cousin of the finished 'falsealarm' video (same lesson), so told as a two-village comparison with new, worked-out numbers instead of the 1,000 people sum.",
+ "reviewed": true
+}

@@ -1,0 +1,19 @@
+{
+ "no": 138,
+ "lesson": 103,
+ "name": "fourdayskin",
+ "title": "Your skin takes a month to renew. His takes four days. Why is that bad?",
+ "text": "You get new skin about once a month. He gets it in four days. So why does his look worse?\nStart at the bottom. That's where skin cells are born. They climb slowly, for about four weeks. On the way, they flatten, and harden. At the top, they let go. You never notice.\nBut in him, the immune system is standing at the bottom, shouting. Faster. Faster.\nSo the cells race up. They arrive in days, and they aren't finished. They don't let go. So they pile up. Thick, silver scale, on a red patch with a sharp edge. Elbows. Knees. Scalp.\nIt isn't a fungus. You can't catch it. It's called psoriasis.\nCalm the shouting. On the elbow, a strong steroid cream, for a few weeks, with vitamin D. On the face and in the folds, the skin is thin. A weaker one, and not for long.\nBut not steroid tablets. They can set off a far worse flare.\nA month, done in four days. Good skin takes its time.",
+ "story": "Hook: two forearms side by side on a table; on the right one, at 0.3 s, silver scale stacks up on the elbow like coins while a calendar whips through four days. Dive into the skin, cut-away like a tower with floors. Left tower: round cells born at the bottom, ride up slowly, flatten, let go at the roof as fine dust, counter 28 DAYS. Right tower: immune cells at the basement shout through sound rings, cells shoot up still round with their nuclei, jam at the roof, layers stack, vessels below widen and redden. Score: a lift counter in DAYS, 28 against 4. Card crossed out: IT'S A FUNGUS (microscope: no threads). Two tubes: STRONG goes to the elbow, WEAK to the face and folds. Tablet bottle slides in, red bar, pushed away. Shouting softens, right tower slows, roof clears. End: smooth elbow, then the first scale lands, loop.",
+ "facts": [
+  "Turnover falls from about 28 days to 3 to 5 days, cells fail to mature, scale piles up -> cards.pso-patho-02",
+  "Immune driven -> cards.pso-definition-02, cards.pso-patho-04",
+  "Sharp silvery plaques on elbows, knees, scalp -> cards.pso-diagnosis-07, cards.pso-definition-02b",
+  "Limbs: potent steroid up to 4 weeks with vitamin D -> cards.pso-management-04",
+  "Face and folds: lower potency, short course -> cards.pso-management-11",
+  "Oral steroids may precipitate pustular psoriasis -> cards.pso-management-20",
+  "Not contagious -> basic textbook fact"
+ ],
+ "note": "Lesson range is 3 to 5 days; four is the middle. Plaques that do not look classic still need a fungal test (cards.pso-diagnosis-11).",
+ "reviewed": true
+}

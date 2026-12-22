@@ -1,0 +1,18 @@
+{
+ "no": 293,
+ "lesson": 186,
+ "name": "brokenwheel",
+ "title": "He looked perfect at birth. Why is milk making him sick?",
+ "text": "He looked perfect when he was born. Three days later, he won't wake up for a feed. Could it be the milk?\nThe milk is fine. It's full of protein, and he needs that. But when the body breaks it down, there's waste. It's called ammonia. And it's poison to the brain.\nIn most of us, the liver deals with it. Ammonia goes onto a little wheel, and comes off as urea, and leaves in the urine.\nHis wheel is missing a tooth. It doesn't turn. So with every feed, the ammonia climbs. He vomits. He gets sleepier.\nHe needs hospital now. It looks like an infection, so treat him for one. But send one more tube of blood, for ammonia.\nIf it's very high, don't wait for the name of the disease. In hospital, they stop the protein. They run sugar into his vein, so he doesn't break down his own muscle. And they call the specialist centre, right away.\nThe milk was never the poison. The wheel was stuck.",
+ "story": "Hook: a tiny hand holding a parent's finger lets go and falls open (0.4 s), bottle untouched beside him. Newborn wrapped, peaceful face, mother in a hijab beside the cot. Travel with a drop of milk: protein chains come apart in the body, each leaving a sharp violet ammonia spark. In the liver: a healthy wheel first, sparks ride on, the wheel turns, pale urea grains fall off and wash out to the kidney. Then his wheel: one tooth missing, it jerks and stops, sparks pile up and drift to the brain, whose lights dim. Score: AMMONIA gauge climbing with each feed icon. Card crossed out: SEPSIS, NOTHING ELSE; antibiotic stays running beside it. One extra blood tube marked AMMONIA. Then in order: protein paused, 10% glucose drip, phone to the specialist centre, gauge starts to fall. End: small hand closes round the finger again, then loosens, loop.",
+ "facts": [
+  "Urea cycle turns toxic ammonia into urea; a broken step lets it build up -> 186 cards.met-c21-05, met-c21-19",
+  "Rises with protein load or tissue breakdown -> 186 cards.met-c21-19",
+  "Newborn: lethargy, vomiting, encephalopathy, very high ammonia -> 186 cards.met-c21-26",
+  "Normal at birth, then poor feeding and sleepiness within days -> https://www.ncbi.nlm.nih.gov/books/NBK1217/",
+  "Think sepsis and think metabolic; send ammonia -> 186 summary line 'Sick newborn', cards.met-dx-02",
+  "Stop protein, IV 10% glucose, transfer, do not wait for the diagnosis -> 186 cards.met-mg-04"
+ ],
+ "note": "Hook 'milk is poisoning him' corrected in the script, so parents do not blame breast milk. Stopping protein is stated as a hospital step only, with glucose. Sepsis is still treated: the mistake is stopping there. Review: added that a newborn who will not wake for a feed needs hospital now.",
+ "reviewed": true
+}

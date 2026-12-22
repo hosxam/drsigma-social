@@ -1,0 +1,18 @@
+{
+ "no": 216,
+ "lesson": 142,
+ "name": "twistedlamp",
+ "title": "He Said It Was His Stomach. He Had About Six Hours.",
+ "text": "He's fourteen. He says it's his stomach, because he's too embarrassed to tell the truth. Why does that matter tonight?\nThe pain is in one testicle. It came suddenly, and he vomited.\nA testicle hangs on a cord, like a lamp on its cable. All its blood comes down that cord. Tonight, the cord twisted. One turn. Then another.\nThe soft veins close first. Blood comes in, but can't get out. It swells. Then the artery closes too.\nEvery twist makes the cord shorter. The testicle sits high, and lies on its side.\nThat's torsion. After about four to six hours, the damage can be permanent. Later than that? Still go.\nGet a scan first? A scan can still show blood flowing, in a cord that's twisted. And the queue eats his hours.\nCall the surgeon, now. In theatre, untwist it, and stitch it in place. And the other side too, because it usually hangs the same way.\nHe's fourteen. Tell him early, that this is a pain you say out loud.",
+ "story": "Hook: night bedroom, a boy in pyjamas folds forward holding his belly in the first 0.4 s, mother in hijab at the door, his eyes slide away. Travel: past the belly to a clean schematic of the cord, shown as a lamp hanging on a cable beside the anatomical drawing (no nudity, organ only). Steps: cord makes one turn, second turn; blue veins pinch flat, organ swells and darkens; red artery pinches, flow beads stop; cord shortens, organ rises and tips horizontal. Score: HOURS dial, green to red at 4 to 6. Cream card GET A SCAN FIRST: screen shows a few flow beads although the cord is twisted (crossed out). Theatre lights: cord untwists, colour returns, stitch on this side, then on the other. Anatomy: a testis on each side, cord enters from above, same side throughout. End: boy points and speaks at once, back to the bedroom clock.",
+ "facts": [
+  "cord twists, cuts off blood; around puberty; sudden pain, vomiting, high horizontal testis -> 142 sum.141-s2-01, cards.su2-pres-10",
+  "veins compress before the artery, congestion then ischaemia -> basic physiology",
+  "window about 4 to 6 hours -> 142 cards.su2-def-03, sum.141-s2-03",
+  "Doppler flow does not exclude torsion, never delay surgery -> 142 cards.su2-man-10, cards.su2-diag-16",
+  "urgent exploration, detorsion, fix both sides in the same operation -> 142 sum.141-s2-02, cards.su2-man-21",
+  "predisposing anatomy usually bilateral -> 142 cards.su2-s4-aud02"
+ ],
+ "note": "Hook changed to the embarrassed boy who says stomach. The pain story is a narrative device, not a claim that torsion usually presents as belly pain. Lesson also says explore up to 24 hours, so the script says damage CAN be permanent, not that it is too late. Review: 'Later than that? Still go' added (lesson: explore up to 24 hours) and untwisting placed in theatre, so nobody gives up or tries it at home.",
+ "reviewed": true
+}

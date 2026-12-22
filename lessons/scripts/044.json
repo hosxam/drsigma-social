@@ -1,0 +1,19 @@
+{
+ "no": 44,
+ "lesson": 15,
+ "name": "meltingpatch",
+ "title": "A drug can melt the clot in his lung. Why leave it in the box?",
+ "text": "There's a drug that can melt the clot in his lung. So why is the doctor leaving it in the box?\nWatch what it does. It wakes up the body's own scissors, and they cut the threads that hold a clot together. The clot shrinks.\nBut the drug goes everywhere. And everywhere, small tears are held shut by useful clots. The scissors can't tell them apart.\nSo a patch lets go. And if it's in the brain, he bleeds there.\nIn one trial, the patients had strained hearts, but steady blood pressure. Without the drug, two in a thousand bled into the brain. With it, twenty.\nThis man's pressure is holding too. So he gets a blood thinner. It doesn't melt the clot. It stops it growing, while his body clears it slowly.\nAnd if his pressure crashes, and stays down? Then the right side of his heart is failing. Now the clot is usually the bigger danger. Open the box.\nSame clot. Same drug. The blood pressure holds the key.",
+ "story": "Hook: a glass-fronted red box on the wall, a hand shoots towards it and stops dead at 0.4 s, one finger from the latch; a monitor beeps steadily behind. Man of sixty sitting up, talking. Travel into the lung artery: a dark clot woven with fibrin threads. Beads wake small scissors, threads snap, the clot shrinks. Follow the same beads round the body to a tiny brain vessel: a neat patch over a tear, the scissors cut it, a soft red bloom. Score: BLOOD PRESSURE number, always visible and steady. Trial shown as two crowds of 1,000 dots, 2 lit against 20 lit, counted in code. Card crossed out: BUST EVERY CLOT. Blood thinner beads coat the clot, it stops growing and slowly fades. Then a second monitor: pressure falls, the RIGHT ventricle balloons (viewer's left), the box opens. End: box shut, steady beep, the hand reaches again, loop.",
+ "facts": [
+  "thrombolytic activates plasmin, which cuts fibrin -> basic pharmacology",
+  "haemorrhagic stroke 0.2 to 2.0 percent in stable intermediate-risk PE -> cards.pem-complications-10, cards.emboli-s5-add01",
+  "stable PE: anticoagulation is primary, stops new clots forming -> cards.pem-management-02",
+  "anticoagulants do not dissolve the clot, the body breaks it down -> https://www.msdmanuals.com/en-gb/home/lung-and-airway-disorders/pulmonary-embolism/pulmonary-embolism-pe",
+  "persistent low pressure: systemic thrombolysis reasonable -> cards.pem-management-12",
+  "RV failure lowers pressure -> cards.pem-patho-09",
+  "pressure holds: anticoagulate, fails: reperfuse -> cards.pem-management-19"
+ ],
+ "note": "Trial numbers are the lesson's PEITHO figures, given per thousand. The pre-shock group (category D, reperfusion may be considered) is left out for length. Review: 'usually' added: thrombolysis can still be barred by bleeding risk even in shock (cards.pem-management-12).",
+ "reviewed": true
+}

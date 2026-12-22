@@ -1,0 +1,19 @@
+{
+ "no": 214,
+ "lesson": 141,
+ "name": "dammedkidney",
+ "title": "This stone sat quietly for weeks. Why can't she wait until morning?",
+ "text": "For weeks, this stone was just a nuisance. Tonight, she's shaking with fever. What changed?\nHer kidney makes urine, day and night. It runs down a thin pipe, and it washes the germs out.\nBut the stone is stuck, and the pipe is shut. So the river becomes a pond. And in still water, germs grow.\nThe pond turns to pus. The kidney keeps adding more. The pressure climbs. And with no way down, the germs push back, through the wall of the kidney, and into her blood.\nThat's the shaking. Her heart races. Her pressure starts to fall.\nSo, antibiotics, and see her in the morning? Start them, yes. Right now. But no drug can drain a blocked kidney.\nShe needs a way out. Tonight. A thin tube, up past the stone. Or one through her back, straight into the pond.\nIt drains. The pressure drops. And the stone stays where it is, until the infection has gone.\nA stone alone can often wait. A stone with a fever can't.",
+ "story": "Hook: a thermometer shoots up and a woman in hijab, about sixty, pulls a blanket round herself, shaking, in the first 0.4 s; a small stone glows in her flank. Travel into the kidney: funnel and ureter as a clear stream, germs washed away. The stone wedges in the ureter, the stream stops, the funnel fills and stretches: a pond. Rods multiply, the water turns cloudy yellow-green. PRESSURE gauge climbs, always visible. Germs pass through the kidney wall into a red vessel; heart rate up, blood pressure bar down. Card crossed out: ANTIBIOTICS AND WAIT. Antibiotic beads stop at the pond. Moon and clock: TONIGHT. Two routes shown in turn: a curled stent from the bladder up past the stone, or a tube through the back into the funnel. Pond empties, gauge falls, stone left in place with a LATER tag. End: the quiet stone, then the thermometer, loop.",
+ "facts": [
+  "Stone blocks the ureter, infected urine trapped, kidney cannot clear it, emergency -> cards.su1-c21-10",
+  "Decompress urgently by stent or nephrostomy through the back -> cards.su1-c21-26, cards.su1-comp-02",
+  "Antibiotics and a scan next week is wrong -> cards.su1-comp-01",
+  "Fever, rigors, tachycardia, low pressure when systemic -> cards.su1-c21-30",
+  "Start antibiotics at once, delay stone treatment until sepsis resolves -> https://uroweb.org/guidelines/urolithiasis/chapter/guidelines",
+  "Small quiet ureteric stones can be observed -> sum.140-s2-02",
+  "Urine flow washes germs out, obstruction lets them grow -> basic physiology"
+ ],
+ "note": "Crossed-out card should read ANTIBIOTICS AND WAIT, not antibiotics alone: they are started at once, together with drainage.",
+ "reviewed": true
+}

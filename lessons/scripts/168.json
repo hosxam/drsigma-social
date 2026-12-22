@@ -1,0 +1,16 @@
+{
+ "no": 168,
+ "lesson": 121,
+ "name": "tubebug",
+ "title": "He has a fever and he's vomiting. Why does he need a surgeon today?",
+ "text": "A fever, and vomiting. Half his class has the same thing. So why does this boy need a surgeon today?\nEvery brain makes fluid. His can't drain it. So last month, he got a shunt. A thin tube under the skin, from his brain down to his belly.\nNow look inside it. Germs love plastic. A few can get on during the operation. They stick, and they cover themselves in slime, where antibiotics struggle to reach them.\nAnd if the tube gets infected, or blocked, the fluid has nowhere to go. But the brain keeps making it. The pressure climbs. Sometimes, very suddenly.\nFrom the outside, it looks like any tummy bug. He vomits. His head hurts. Then he goes quiet, and sleepy.\nSo for him, the rule is different. It isn't just a virus, until somebody has checked the tube. Hospital, today. No clinic slot next week. And no fever doesn't clear him either.\nHalf his class has a bug. Only one of them has a shunt.",
+ "story": "Hook: a row of school desks, half the children holding their bellies; the camera snaps to one boy of seven and a thin line lights up under his skin from behind the ear down the neck (0.4 s). See-through side view: tube starts in the right fluid chamber of the brain, passes behind the right ear, down neck and chest under the skin, and ends loose in the belly. Clear fluid drips down it. Travel inside the tube: a few round germs cling to the wall, a slime coat grows over them, antibiotic beads bounce off. The tube clogs. Score: PRESSURE gauge, calm at first, then jumping. Chamber swells against the skull. Card crossed out: IT'S A VIRUS. Second small card crossed out: CLINIC NEXT WEEK. Clock TODAY, hospital doors, scan ring, neurosurgeon's gloved hand on the tube line. Pressure settles. End: back to the desks, line glows again, loop.",
+ "facts": [
+  "Shunt drains extra CSF from the right lateral ventricle to the peritoneum -> 121 sum.120-s2-02",
+  "Blocked or infected shunt: headache, vomiting, lethargy, fever; pressure can rise suddenly; urgent hospital review -> 121 cards.sn2-management-02",
+  "Not a GP prescription or clinic slot -> 121 cards.sn2-management-01",
+  "Most infections start at surgery, most often in the first month; biofilm resists antibiotics; fever may be absent -> IDSA 2017, https://pmc.ncbi.nlm.nih.gov/articles/PMC5848239"
+ ],
+ "note": "'Germs riding inside' kept, but the guideline says they usually get on at the operation, so his shunt is one month old. Added that a missing fever does not clear him.",
+ "reviewed": true
+}

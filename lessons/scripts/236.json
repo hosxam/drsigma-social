@@ -1,0 +1,19 @@
+{
+ "no": 236,
+ "lesson": 152,
+ "name": "quietbeat",
+ "title": "Three missed periods. What do you check before anything else?",
+ "text": "Three missed periods. She's tired, she's cold, and her hair is thinning. Is it her thyroid?\nBefore you order that test, look at the womb. Every month it builds a soft lining. And the ovary makes a hormone that holds the lining up. No pregnancy? The hormone falls, and so does the lining. That's a period.\nSo why would it stop?\nMaybe the order never came. The brain, the thyroid, or the ovary went quiet.\nOr maybe somebody moved in. A tiny embryo sends its own signal. It tells the ovary, keep that hormone coming. So the lining stays.\nFrom the outside, both look the same. She's tired either way.\nHer thyroid might really be slow. But at her age, the commonest reason is pregnancy. And her dates can't rule it out.\nSo ask kindly, and test first. It's cheap, and it takes minutes. If it's negative, then check the thyroid, and the other hormones.\nAll the clues pointed at her neck. Somewhere lower, there may be a heartbeat.",
+ "story": "Hook: a calendar, three pages rip off in 0.4 s, each with an empty circle, and a big arrow swings round to point at a woman's neck. She wears a hijab; the thyroid is a small butterfly outline glowing low on her neck, over the clothes. The arrow wobbles, travel down to the womb, front view, lining growing like a soft carpet, ovary sending gold beads that hold it up. Version one: beads stop, the carpet slides away. Version two: a small glowing dot settles, sends green beads back to the ovary, the gold beads continue, the carpet stays. Score: HORMONE level beside the calendar. Card crossed out: THYROID TESTS, which moves to second place and is not thrown away. A test stick takes place one, thyroid, prolactin and ovary tubes queue behind it. End: a faint pulse of light in the womb, pull back to the calendar, loop.",
+ "facts": [
+  "the scenario and hCG before TSH -> cards.ame-diagnosis-01, cards.ame-diagnosis-05",
+  "history cannot exclude pregnancy; test cheap and fast -> cards.ame-diagnosis-05",
+  "pregnancy commonest cause in reproductive age -> cards.ame-complications-09",
+  "then TSH, prolactin, FSH -> cards.ame-diagnosis-13",
+  "cold intolerance suggests thyroid -> cards.ame-c21-21",
+  "progesterone holds the lining, hCG keeps the ovary making it -> basic physiology: menstrual cycle",
+  "pregnancy causes tiredness -> basic physiology: early pregnancy"
+ ],
+ "note": "'Pregnancy test first, always' is said as 'test first', to avoid the absolute word.",
+ "reviewed": true
+}

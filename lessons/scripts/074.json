@@ -1,0 +1,21 @@
+{
+ "no": 74,
+ "lesson": 48,
+ "name": "quietpressure",
+ "title": "He feels perfect. So what is slowly breaking inside him?",
+ "text": "Nothing hurts. He sleeps well. He plays football on Fridays. So what is slowly breaking inside him?\nFollow his blood into a small artery. Every heartbeat pushes on this wall, a little too hard. About a hundred thousand times a day.\nSo the wall does what your skin does in a tight shoe. It gets thick. The channel gets narrow. And that pushes the pressure up again.\nNow go downstream. In the kidney, the filters scar. In the eye, stiff arteries press on the veins. The heart has to push harder, so its own wall grows thick. And in the brain, a vessel can burst.\nHe feels none of it. No symptoms, no problem? The first symptom can be the damage.\nOne high reading isn't proof. Some people only run high in front of a doctor. So unless it's very high, check again at home.\nIf it's real, test his urine, his blood, his heart, and his eyes. Then treat it, while he still feels fine.\nHe feels perfect. Measure him anyway.",
+ "story": "Hook: a smiling man of about fifty heads a football; on the thud at 0.3 s the picture turns see-through and a hairline crack flashes in a vessel. Travel into one small artery, long section: red cells pulse, each beat knocks the wall. Fast-forward calendar: the muscle layer thickens in baked steps, the channel narrows. Score: PRESSURE gauge, creeping up with every loop. Four windows open around his smiling outline: kidney filters turning pale, retina with a stiff artery nipping a vein, left heart wall thickening (left ventricle, correct side), a brain vessel bulging. Card crossed out: NO SYMPTOMS, NO PROBLEM. White coat beside a high dial, the same dial normal at home for a second man, still high for ours with a 24 H cuff under his shirt. Urine cup, heart trace, eye light, tablets. Gauge comes down. End: he heads the ball again, cuff on his arm, loop.",
+ "facts": [
+  "usually silent until organs are hit -> cards.hpe-pres-02",
+  "walls thicken, lumen narrows, pressure rises -> cards.hpe-patho-cl2",
+  "kidney scarring -> cards.hpe-cx-04",
+  "stiff artery squeezes vein in the eye -> cards.hpe-dx-cl4",
+  "left ventricle thickens -> cards.hpe-cx-02",
+  "feeds stroke, especially haemorrhagic -> sum.47-s2-25",
+  "white-coat effect, confirm by home or 24-hour cuff -> cards.hpe-def-cl1, cards.hpe-dx-cl1",
+  "urine, bloods, fundi, ECG -> sum.47-s2-01",
+  "about 100,000 heartbeats a day -> basic physiology: 70 beats a minute x 1,440 minutes"
+ ],
+ "note": "'Treat it' covers lifestyle and drugs; the lesson's exact cut-offs are left out. At office 160/100 or more, or with organ damage, the lesson says treat promptly, which one line could not carry. Review: added 'unless it's very high': at 180/120 or more NICE NG136 wants organ damage checked at once, same day if there are symptoms, not a wait for home readings.",
+ "reviewed": true
+}

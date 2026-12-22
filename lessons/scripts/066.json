@@ -1,0 +1,16 @@
+{
+ "no": 66,
+ "lesson": 39,
+ "name": "mutedbleed",
+ "title": "The Worst Headache of Her Life. Then a Tablet Fixed It. Why Is That a Trap?",
+ "text": "The worst headache of her life. She takes her migraine tablet, and it goes. Why is that a trap?\nShe knows her migraines. They build. This one didn't build. In seconds, it was at its worst.\nLook at the base of her brain. On this artery, there was a weak spot, like a blister on a tyre. And it just gave way. Blood is spreading over the surface of the brain. That's the pain.\nNow the tablet arrives. It turns down the pain signal. That's all it does. The volume drops. The leak is still there.\nEveryone relaxes. The pain went, so it's a migraine. No. Relief doesn't tell you what's wrong.\nSo ask one question. How fast did it peak? Within minutes? Scan her head, now. The first six hours are when the scan sees best.\nClear, but she came late? Then a needle in the back, at least twelve hours after it began, to look for old blood.\nDon't ask if it's gone. Ask how it came.",
+ "story": "Hook: a cup slips from a woman's hand and shatters in the sink at 0.3 seconds as a white flash bursts behind her head (hijab, kitchen at dusk). Travel to the base of the brain: the ring of arteries, a berry-shaped bulge at a branch point; it opens and a thin red film spreads over the surface under the membrane (clean, translucent). Two graphs side by side: MIGRAINE climbs as a slope, THIS ONE is a vertical wall. Score: a PAIN volume knob and, beneath it, a LEAK light. Triptan beads reach the pain nerve endings, the knob turns down, the LEAK light stays red. Room relaxes. Cream card crossed out: THE PAIN WENT, SO IT'S A MIGRAINE. CT ring with bright blood in the central star shape, clock marked SIX HOURS. Then a clock at TWELVE HOURS and a yellow-tinged fluid tube. End: another cup under the tap, loop.",
+ "facts": [
+  "Known migraineur, peaked in seconds, triptan helped, can relieve a bleed too -> cards.hea-diagnosis-01, sum.38-s2-31",
+  "Thunderclap peaks within 1 to 5 minutes, flags subarachnoid haemorrhage -> sum.38-s2-29, cards.hea-diagnosis-06",
+  "Non-contrast CT best within 6 hours; if late and clear, LP at least 12 hours after onset -> cards.hea-diagnosis-06",
+  "Ruptured aneurysm at the base of the brain -> basic textbook pathology"
+ ],
+ "note": "Triptan mechanism is simplified to turning down the pain signal (it acts on trigeminal pain signalling and vessels).",
+ "reviewed": true
+}

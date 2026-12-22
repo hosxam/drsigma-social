@@ -1,0 +1,18 @@
+{
+ "no": 217,
+ "lesson": 142,
+ "name": "psacalendar",
+ "title": "His prostate test is high. So why a calendar, and not a needle?",
+ "text": "His prostate test came back high. So why is the doctor reaching for a calendar, and not a needle?\nHe's sixty one, and he's sure it's cancer.\nCome into the gland. Its cells make a protein, called P.S.A. Most of it stays home. A little seeps into the blood, and that's the number.\nWhat makes more of it seep? Cancer can. But so can an infection. So can a gland that has simply grown big with age. So can yesterday's long bike ride. Four different stories. One number.\nThe test can't tell you which.\nSo if it's only mildly raised, and the gland feels smooth, don't start with a needle. Treat an infection, if he has one, and give it weeks to settle. Two days off the bike. Then test again.\nStill high? Now he sees the urologist. And the M.R.I. comes first, because the picture shows the needle where to go.\nA hard, lumpy gland? Refer him now.\nOne high number is a question. Ask it twice.",
+ "story": "Hook: a lab sheet slides in, the number bar shoots into red at 0.3 s, a hand pushes the needle tray aside and flips a calendar page. Place: inside the prostate, warm amber glands with small gold protein beads; a few seep into a vessel. Score: PSA gauge, zones only, no invented values. Four doors open in turn, each pouring beads into the same vessel: CANCER, INFECTION, BIG GLAND, BIKE RIDE. Cream card crossed out: BIOPSY NOW. Calendar flips, gauge measured again: one branch falls to normal, one stays high. High branch: MRI ring slides over the pelvis, a small target lights up, only then does the needle line up with it. Quick aside: smooth gland versus hard nodule. Anatomy: prostate under the bladder, in front of the rectum; man clothed, no nudity. End: second sheet slides in, loop.",
+ "facts": [
+  "PSA 3 to 10 with no infection: repeat the PSA first -> sum.141-s2-26, cards.su2-diag-02",
+  "PSA can be raised in BPH but should prompt a cancer check -> cards.su2-s3-add02",
+  "Infection, bike riding and hard exercise can raise PSA; wait 48 hours after cycling, 4 to 6 weeks after a urine infection -> https://www.nhs.uk/tests-and-treatments/psa-test/",
+  "Still raised: urology, prostate MRI before biopsy, then MR-targeted biopsy -> sum.141-s2-27, cards.su2-diag-06",
+  "Hard irregular nodule with raised PSA is suspected prostate cancer -> sum.141-s2-26",
+  "PSA is made by prostate cells and normally only a little reaches the blood -> basic physiology"
+ ],
+ "note": "Rule limited to a mildly raised PSA (lesson: 3 to 10 ng/mL, no infection) with a smooth gland; a hard nodule is referred without waiting.",
+ "reviewed": true
+}

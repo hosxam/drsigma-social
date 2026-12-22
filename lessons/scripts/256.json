@@ -1,0 +1,21 @@
+{
+ "no": 256,
+ "lesson": 161,
+ "name": "headcount",
+ "title": "Her womb is empty. So why is her pregnancy hormone rising?",
+ "text": "The pregnancy is gone. The womb is empty. So why is her hormone climbing?\nIt was never a normal pregnancy. No baby. Just placenta, growing wild, like a bunch of grapes. A mole. Two months ago, it was removed.\nNow, placenta cells are built to invade. They dig into the womb, and find her blood. Normally, they know when to stop.\nAfter a mole, a few can stay behind. They may not stop.\nYou may not see them on a scan. But each one makes the pregnancy hormone. So that number is a head count. Falling? They're dying out. Stuck for three weeks, or climbing? They're growing.\nJust leftovers from a miscarriage? No. These cells can reach the lungs, the liver, the brain.\nSo test for a new pregnancy, then look for them. It's called G.T.N. At low risk, one chemotherapy drug is the usual start. And she can still have children later.\nAfter a mole, keep counting. An empty womb isn't the finish line. A number that stays normal is.",
+ "story": "Hook: an ultrasound screen shows an empty womb, and at 0.3 s a number line beside it jumps upward. Woman in hijab in a clinic chair, calm. Rewind two months: the womb holds a cluster of clear pixel grapes, no fetus, a soft suction light clears it. Travel into the womb wall: a few round violet placenta cells left in a fold, reaching little feet between the muscle fibres towards a vessel. Score: H.C.G. curve with a small head-count of cells below, exactly matched: falls, goes flat, climbs. Card crossed out: JUST A MISCARRIAGE. One cell slips into the blood, a body outline lights lungs, liver, brain, gently. Pregnancy excluded by a scan tick, then one drip bag, the violet cells fade one by one, the curve lands on NORMAL and stays there month after month. End: the empty womb screen again with the number at rest, then it twitches, loop.",
+ "facts": [
+  "mole: grapelike tissue, no fetus -> sum.160-s2-16",
+  "evacuated by suction -> sum.160-s2-17",
+  "GTD is overgrowth of trophoblast -> cards.sab-c21-09",
+  "trophoblast invades the uterus and maternal vessels, makes hCG -> basic physiology: placentation",
+  "plateau over 3 weeks or a rise means GTN -> cards.sab-complications-02",
+  "rising hCG with an empty-looking uterus must not be dismissed; lung, liver, brain -> cards.sab-complications-08",
+  "low risk: single-agent drug -> sum.160-s2-21",
+  "fertility not impaired -> sum.160-s2-22",
+  "a new pregnancy also raises hCG -> basic physiology: hCG"
+ ],
+ "note": "Patient set after a mole, where about 75% of GTN arises. Added 'test for a new pregnancy', the commonest innocent cause of a rising hCG. Review: one normal hCG is not the end; the lesson asks for monthly checks for 6 months after a complete mole.",
+ "reviewed": true
+}

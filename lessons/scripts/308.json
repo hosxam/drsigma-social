@@ -1,0 +1,17 @@
+{
+ "no": 308,
+ "lesson": 199,
+ "name": "slowwires",
+ "title": "Ten days on the antidepressant and no change. Is it failing?",
+ "text": "She has taken the tablet for ten days, and she feels exactly the same. Is it failing?\nLook at the gap between two brain cells. One sends serotonin across. Then a small pump pulls it back. The tablet blocks that pump. Within hours.\nSo why isn't she better tonight?\nBecause a mood isn't a tank you fill. The cells have to notice the change. They slowly adjust how they connect. We don't know every step. But it takes weeks.\nIt's like walking through tall grass. Do it every day, and a path appears.\nSo ten days isn't failure. It's early. Many people feel it within four weeks.\nBut don't leave her alone with it. Early on, some people feel more restless, or their thoughts get darker, especially the young. So see her within two weeks, and ask. If it gets darker, she calls for help that same day.\nNo better after six weeks at the right dose? Change the plan, together.\nTen days in. Keep walking. And let someone walk with her.",
+ "story": "Hook: a tablet falls into a daily box, ten lids snap shut in a fast row in 0.4 s, and her face in the bathroom mirror has not changed. Woman in her thirties, hijab, tired, dignified, no tears. Travel into the gap between two nerve cells: blue serotonin beads cross, a pump on the SENDING cell pulls them back, the tablet's bead sits in the pump, beads gather. A clock shows HOURS. Then the calendar takes over: new contact points grow one at a time. Same picture as a field of tall grass, a faint path deepening with each day. Two gauges: SEROTONIN, up at once, and MOOD, flat, then rising slowly. Card crossed out: IT DOESN'T WORK. A review visit, a doctor listening. WEEK 6 signpost with two paths. End: she closes lid eleven, someone walks beside her, back to the lids, loop.",
+ "facts": [
+  "SSRI blocks reuptake at the transporter -> cards.trd-path-02",
+  "transporter effect within hours, clinical effect days to weeks, autoreceptor desensitisation, slow plasticity, mechanism unsettled -> https://pmc.ncbi.nlm.nih.gov/articles/PMC5410405/",
+  "usually works within 4 weeks -> cards.trd-s1-add01",
+  "day 10 with no change: carry on; review within 2 weeks; change only after 6 weeks at optimum dose -> cards.trd-mana-24",
+  "agitation and suicidal thoughts can increase early, more so under 25 -> sum.198-s2-09"
+ ],
+ "note": "Hook moved from two weeks to ten days, to match the lesson's day 10 card and its review within two weeks. The biology is told as partly unknown, and serotonin is not called the cause of depression. Review: title matched to the ten days in the text; 'calls for help' made explicit.",
+ "reviewed": true
+}

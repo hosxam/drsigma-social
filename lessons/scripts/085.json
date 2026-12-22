@@ -1,0 +1,18 @@
+{
+ "no": 85,
+ "lesson": 57,
+ "name": "brickpedal",
+ "title": "She's Sitting Still. Her Heart Is Doing 120. Who's Pressing the Gas?",
+ "text": "She's sitting on the sofa, and her heart is doing a hundred and twenty. Who is pressing the gas?\nCome to her neck. This small gland sets the speed of the whole body. And normally, the brain has its foot on the pedal. A little more. A little less.\nBut her immune system has made a strange antibody. Most of them block or damage things. This one lands on the pedal, and presses. And it never lifts off.\nHormone pours out. Her hands shake. She sweats. She loses weight. The brain sees it, and takes its foot right off. It makes no difference. There's a brick on the pedal.\nJust stressed? Stress doesn't do this to a blood test. The brain's signal is low, and the thyroid hormone is high.\nOne more question. Is the gland making too much, or is it inflamed, and leaking? A leak doesn't need the drugs that slow the gland. That antibody in her blood means Graves disease.\nSlow the heart today. Then lift the brick.",
+ "story": "Hook: a woman in a hijab sits still on a sofa with a teacup; a car pedal slams down over her chest and the cup starts to rattle at 0.3 seconds. Travel into the front of the neck: butterfly-shaped thyroid in front of the windpipe, then one follicle cell with its receptor drawn as a pedal. A soft blue foot (TSH from the pituitary) taps it gently. Y-shaped antibody drops like a brick and holds it down. Hormone beads flood out. Score: HEART RATE dial climbing to 120; second small light, BRAIN SIGNAL, fades to off. Cream card crossed out: SHE'S JUST STRESSED. Blood tubes: TSH low, T4 high. Split view: left, gland OVER-MAKING, right, a cracked gland LEAKING stored hormone. Antibody tube glows: GRAVES. Beta-blocker calms the dial, then tablets quieten the gland. End: teacup still, brick hovering above the pedal, loop.",
+ "facts": [
+  "Stimulating antibody on the TSH receptor, most autoantibodies block, TSH undetectable -> cards.hyt-patho-02, cards.hyt-patho-01",
+  "Heart 120 at rest -> cards.hyt-patho-01",
+  "Tremor, sweating, weight loss -> sum.56-s2-01",
+  "Low TSH, high free T4, then TRAb confirms Graves -> cards.hyt-diagnosis-10, cards.hyt-s3-aud01",
+  "Leaking gland: no antithyroid drugs -> cards.hyt-management-13",
+  "Beta-blocker now, then thionamide or definitive treatment -> cards.hyt-management-15"
+ ],
+ "note": "Review: 'most block things' is too narrow, many autoantibodies damage tissue.",
+ "reviewed": true
+}

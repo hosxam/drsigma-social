@@ -1,0 +1,18 @@
+{
+ "no": 327,
+ "lesson": 215,
+ "name": "supplyline",
+ "title": "She cut from twenty cigarettes to five. Why isn't her baby growing?",
+ "text": "Twenty cigarettes a day, down to five. That was hard, and she's proud. So why isn't the baby growing?\nEverything he gets comes down one line. Food, and oxygen.\nNow, one puff. Nicotine tightens the vessels that feed that line. And carbon monoxide takes the seats meant for oxygen. So less blood arrives, and it carries less. His heart has to beat harder.\nBut there are only five now. So that's better, isn't it?\nLook at how she smokes them. Deeper. Longer. Her body wants its nicotine, and it finds a way. Fewer cigarettes. Often, nearly as much smoke.\nSo cutting down isn't the goal. Stopping is. And quickly, that gas leaves her blood, and the seats fill up again.\nDon't scold her. Help her. Real support, every visit. And if she needs it, a nicotine patch. Nicotine, without the smoke. Not the quit tablets, not now.\nEarly is best. Late still counts.\nFrom twenty to five was for her. From five to zero, he feels it.",
+ "story": "Hook: a full pack of twenty tips over, fifteen cigarettes fall away and five stand; behind them a pregnant woman in hijab, hand on her belly, half smiles, then a growth line on a chart goes flat. Travel to the womb: baby curled head-down, cord to the placenta, her vessels feeding the other side. One puff (smoke ribbon only): feeding vessels tighten, grey beads sit in the oxygen seats of her red cells, the cord dims, baby's heart line quickens. Score: SUPPLY bar, always visible. Side by side: twenty short puffs against five long deep ones, the five fill their jar of smoke almost as high. Card crossed out: CUT DOWN. The five fall too: ZERO. Grey beads float off, vessels open, SUPPLY rises, cord brightens. A midwife's hand, a patch; a tablet box is barred. End: growth line lifts, camera pulls back to the pack, loop.",
+ "facts": [
+  "Smoking reduces fetal growth, doubles low birth weight risk -> cards.lif-complications-03",
+  "Fewer cigarettes is not lower risk, stop completely -> cards.lif-management-06, cards.lif-c21-m3",
+  "Nicotine narrows vessels and cuts placental blood flow, less oxygen and nutrients -> https://www.tommys.org/pregnancy-information/im-pregnant/smoking-and-pregnancy/what-happens-when-pregnant-woman-smokes",
+  "Baby's heart beats harder, stopping late still helps -> https://www.nhs.uk/pregnancy/keeping-well/stop-smoking/",
+  "People who cut down puff deeper and longer and get similar carbon monoxide; it clears quickly -> https://www.ncsct.co.uk/library/view/pdf/Maternity-care-briefing.pdf",
+  "Support at every stage, consider nicotine replacement, no varenicline or bupropion -> cards.lif-c21-c1, cards.lif-c21-m3"
+ ],
+ "note": "Review: 'almost the same smoke' softened: people compensate, but not always fully (PMC3611991 shows a possible, non-significant gain from cutting down). The message to stop stands.",
+ "reviewed": true
+}

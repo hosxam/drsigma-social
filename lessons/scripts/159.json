@@ -1,0 +1,17 @@
+{
+ "no": 159,
+ "lesson": 117,
+ "name": "pinkwater",
+ "title": "He's bleeding, so they give him salt water. Why is he getting worse?",
+ "text": "He's losing blood, so they run in two litres of salt water. His pressure looks better. Why is he getting worse?\nHere's the torn vessel. A clot has just begun to form. It's soft, like wet paper.\nThen the saline arrives. The pressure jumps, and the clot is pushed off. He's bleeding again.\nAnd look at what's running out. It's pink. It's thin. Salt water can't clot. Every bag waters down what he has left.\nIt cools him, too. His blood turns acid. Cold, acid blood clots badly. So he bleeds more. So they hang another bag.\nThe number went up. The patient went down.\nSo stop the leak first. Press, hard. Still bleeding? A tourniquet, or the operating room. Then give back what he lost. Red cells and plasma, together. Tranexamic acid, early. And keep him warm.\nUntil it's sealed, don't chase a normal pressure. A head or spine injury is different. That needs more pressure.\nHe isn't losing salt water. So don't fill him with salt water.",
+ "story": "Hook: a clear bag is squeezed, the monitor number jumps up in green, and the man's face goes paler (0.4 s). No wound shown, only a clean dressing on the thigh. Travel into the torn artery: smooth red wall, a gap, a soft net of clot with red cells caught in it. Clear water rushes in, the net bulges, lifts, floats away. Red cells grow sparse, the stream turns pink. Score: three small gauges, CLOTTING, WARMTH and PRESSURE; only pressure rises while the others fall. A loop arrow: bleed, bag, cold, bleed. Card crossed out: TWO LITRES OF SALINE. Then hands press on the dressing, a tourniquet turns, red cells and yellow plasma hang as a pair, a warm blanket. A new net holds, the stream is red again. Side chip: HEAD OR SPINE INJURY IS DIFFERENT. End: clear bag lifted again.",
+ "facts": [
+  "Saline feeds acidosis and coagulopathy; blood not saline -> cards.st1-patho-09, cards.st1-management-23",
+  "Aggressive fluid raises pressure on the wound, dislodges clots, dilutes clotting factors, cools -> https://pmc.ncbi.nlm.nih.gov/articles/PMC4828865/",
+  "Exception: brain and spinal injury -> same source",
+  "Direct pressure, then tourniquet, surgical control -> cards.st1-management-19",
+  "Plasma to red cells 1 to 1, TXA early, warm, restrictive target -> sum.116-s2-14, cards.st1-management-27"
+ ],
+ "note": "Added the head and spine injury exception to the low-pressure target (European trauma guideline, 2016 edition). Review: last line made less absolute: NICE NG39 allows crystalloid before hospital when no blood products are available.",
+ "reviewed": true
+}

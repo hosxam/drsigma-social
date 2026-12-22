@@ -1,0 +1,19 @@
+{
+ "no": 105,
+ "lesson": 76,
+ "name": "squeezedcord",
+ "title": "His back has hurt for weeks. Why are his legs suddenly heavy?",
+ "text": "His back has hurt for weeks. This morning, it's his legs that won't climb the stairs. What just happened?\nHe's seventy four. Years ago, he had prostate cancer. And there are veins that run from the pelvis, straight up the spine. An open road. A few cells took it, and settled in the bone. That was the pain.\nBut behind that bone runs a tunnel. And in the tunnel is the spinal cord, every wire to his legs. Now the cancer is pushing in. The cord swells. The signals slow. Heavy legs. Numb feet. Then the bladder.\nIt sounds like an old man with a bad back. Book him next week. By next week, he may not walk again.\nSo today. A steroid, as soon as you can, to bring the swelling down. And an M.R.I. of the spine, always within a day. Then surgery, or radiotherapy, to free the cord.\nCancer in the past, and weak legs now? That's an emergency, not an appointment.\nHe's still standing. Keep him standing.",
+ "story": "Hook: a foot lifts for the first stair, hangs, and drops back with a thud; the man grips the rail. Travel back in time along valveless veins from the pelvis up beside the spine: a few dull purple cells drift up and settle in a vertebral body. The bone turns dense WHITE (prostate deposits are blastic, not holes). Side view of the spine: bone in front, cord in its tunnel behind; front of the body on screen left, all through. The deposit bulges backwards into the tunnel, the cord flattens and swells, gold signals to the legs slow, then flicker. SIGNAL TO LEGS gauge falls, clock runs. Card BOOK HIM NEXT WEEK crossed out as a calendar burns. Steroid tablet: swelling eases a step. MRI ring sweeps the whole spine inside 24 H. Pressure is lifted, signals flow. End: the foot lifts for the first stair again.",
+ "facts": [
+  "Valveless vertebral veins carry prostate cells to the spine -> cards.pca-patho-05",
+  "Pain worse at night, unremitting -> sum.75-s2-13, sum.75-s2-15",
+  "Cord compression: leg weakness, numbness, trouble walking, bladder; emergency in anyone with cancer -> cards.pca-complications-02b",
+  "Dexamethasone as soon as possible, spine MRI always within 24 hours -> cards.pca-complications-04, sum.75-s2-17",
+  "Then surgery or radiotherapy -> sum.75-s2-18",
+  "Current guideline wording checked -> https://www.nice.org.uk/guidance/NG234/chapter/recommendations",
+  "Steroid reduces cord swelling; delay risks lasting paralysis -> basic physiology"
+ ],
+ "note": "MRI wording follows the lesson: as soon as possible, always within 24 hours.",
+ "reviewed": true
+}

@@ -1,0 +1,19 @@
+{
+ "no": 98,
+ "lesson": 69,
+ "name": "missinglink",
+ "title": "Nobody hit him. So why is his knee full of blood?",
+ "text": "Nobody hit him. He didn't fall. So why is this boy's knee filling up with blood?\nSmall vessels in a joint can leak with everyday use. Normally, you fix them. First, platelets rush in and plug the hole. That part works perfectly in him.\nBut a plug is loose. It needs a net to hold it. So the clotting proteins pass a signal along, hand to hand, like a chain of people with buckets. And at the end, the net is tied.\nIn him, one person in the chain is missing. Factor eight. The signal stops. No net. And the plug washes away.\nThat's haemophilia. The joint slowly fills.\nNow, someone offers ibuprofen. But that weakens the platelets. The one part he had left. And an injection into the muscle? That's just a new hole.\nWhat he needs is the missing link. Factor, into the vein, now. Before the tests. Then rest, ice, and pressure.\nBecause every bleed scars that joint a little more.\nNobody hit him. Somebody was missing.",
+ "story": "Hook: a boy of nine sits on a school step doing nothing; his knee swells like a slow balloon and the football beside him rolls away untouched. Travel into the knee: joint space, lining with fine vessels, one tiny leak. Platelets as small round discs stack into a plug. Behind them a bucket chain of protein figures passes a glowing signal; one place is empty, labelled 8, the light falls and goes out. No net; the plug washes away. Score: JOINT FILLING gauge rises. Replay with a healthy chain to show the gold net tying down. Card IBUPROFEN FOR THE PAIN crossed out: the tablet makes platelets slide off. Syringe into thigh muscle crossed out. Factor 8 flows in through a vein, steps into the gap, signal runs, net ties, gauge stops. Ice and bandage. Clean, no gore. End: the boy on the step, ball rolling back.",
+ "facts": [
+  "Severe haemophilia bleeds into joints with no trigger -> cards.bld-definition-04",
+  "Platelet plug first, then factors knit fibrin; no factor VIII, no net -> cards.bld-patho-02",
+  "Haemophilia A is factor VIII, about 80% -> cards.bld-definition-02",
+  "No NSAIDs, no IM injections -> cards.bld-management-09",
+  "Ibuprofen weakens platelet function -> basic pharmacology",
+  "Factor IV at once, before tests, plus PRICE -> cards.bld-management-02, cards.bld-management-02b",
+  "Repeated bleeds destroy the joint -> cards.bld-complications-02"
+ ],
+ "note": "Selective COX-2 inhibitors are an exception in the lesson, so only ibuprofen is named in the script.",
+ "reviewed": true
+}

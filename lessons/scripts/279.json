@@ -1,0 +1,17 @@
+{
+ "no": 279,
+ "lesson": 174,
+ "name": "coldfeet",
+ "title": "She's limp, but her blood pressure is normal. Why is that no comfort?",
+ "text": "She's two years old, and she's limp. But her blood pressure is normal. Why is that no comfort at all?\nTwo days of vomiting and diarrhoea. So there's less blood to go around.\nThink of a garden hose, with the tap turned down. Pinch the end, and the jet still looks strong. Her body is doing exactly that. It pinches the small vessels, in her hands, her feet, her skin. And her heart runs faster to keep up.\nSo the number holds. But touch her feet. They're cold. Press on her skin, let go, and count. One. Two. Three. Four. The colour still isn't back.\nThat's shock, with a perfectly nice number on the screen.\nShe can't pinch forever. And when the pressure finally drops, it's already late.\nSo don't wait for it. Sterile salt water, straight into the vein, as fast as it will go. Ten to twenty millilitres, for every kilo. Then look at her again. And check her sugar.\nHer feet are warm now. That's the sign you wanted.",
+ "story": "Hook: a small arm slips limply off a cot edge while the monitor beside it flashes a calm green BP: NORMAL (0.4 s). Child shown gently from the side. Garden hose on grass: tap turned down, thumb pinches the end, jet stays long. In her body: small vessels in hands and feet narrow in steps and go pale, while brain and heart stay red. Heart beats faster. Score: two gauges, BP needle steady, FEET thermometer falling. A finger presses her skin, white patch, counter 1 2 3 4, still pale. Card crossed out: BP IS FINE. Short flash forward: the pinch slips, BP needle falls, stamp LATE, rewind. Drip bag of 0.9% SALINE runs in fast, chip 10 TO 20 ML/KG, vessels open from the centre outwards, toes turn pink, she lifts her head. End: hand on a warm foot, the arm rests back on the cot edge, loop.",
+ "facts": [
+  "Limp, cold hands and feet, capillary refill 4 to 5 seconds: shock -> 174 cards.gas-presentation-01, gas-management-01",
+  "Low blood pressure is a late sign -> 174 sum.173-s2-03, cards.gas-presentation-01",
+  "Vessels tighten, skin cold, refill slow -> 111 cards.shk-patho-04b, shk-patho-06",
+  "Fast heart is a red flag -> 174 cards.gas-presentation-04",
+  "10 to 20 mL/kg of 0.9% saline as fast as possible, then reassess -> 174 cards.gas-management-19"
+ ],
+ "note": "Patient changed to a girl for variety. Shares its mechanism with 149, so this one uses the hose and 149 uses a household budget. Review: 'sterile' added so nobody thinks of kitchen salt water; added a sugar check in a limp child (Queensland Children's gastroenteritis guideline).",
+ "reviewed": true
+}

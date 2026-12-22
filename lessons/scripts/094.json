@@ -1,0 +1,18 @@
+{
+ "no": 94,
+ "lesson": 65,
+ "name": "emptystore",
+ "title": "His blood count is back to normal. Why is he still taking iron?",
+ "text": "His blood count is perfect again. So why is his doctor still handing him iron?\nThink of a bakery. A shop at the front, full of bread. A storeroom at the back, full of flour.\nYour red cells are the bread. Iron is the flour. And when iron runs short, the storeroom empties first. The shop still looks fine.\nThen the bread comes out small, and pale. That's when he got tired on the stairs.\nNow he takes iron, once a day. The new flour goes straight into bread. The shop fills up. He feels great.\nOpen the back door. The shelves are still bare.\nStop now, and one small loss empties the shop again. So keep going, about three more months. Fill the back room too.\nAnd ask the bigger question. He's sixty one. Where did the flour go? A slow leak in the gut can be the first sign of a cancer. So a camera looks, from above and from below.\nA full shop can fool you. Check the storeroom.",
+ "story": "Hook: a doctor stamps NORMAL on a blood result, and in the same beat slides another box of iron tablets over the desk; the man's eyebrows go up. Match cut into the marrow drawn as a bakery: bright shop with red round loaves (red cells), dim storeroom with shelves of iron-grey sacks. Rewind: storeroom empties first while the shop stays full, then loaves come out small and pale, he stops on the stairs. Two gauges stay on screen: BLOOD and STORES. Iron tablets arrive: BLOOD climbs to normal, STORES stays near zero. Card HB NORMAL, STOP crossed out. Three calendar pages turn, sacks fill the shelves, STORES climbs. Follow a trail of spilt flour into the gut: a slow drip; two scope lights meet from above and below. End: shop door bell rings, stamp comes down again.",
+ "facts": [
+  "Stores empty first, anaemia comes last -> cards.ida-patho-04, cards.ida-definition-09",
+  "Small pale cells -> cards.ida-patho-06",
+  "Hb fills before the stores, continue about 3 months after Hb normalises -> cards.ida-management-10",
+  "Oral iron once a day at most -> sum.64-s2-02",
+  "Men need gastroscopy plus colonoscopy -> cards.ida-diagnosis-25",
+  "May be the first sign of gut cancer -> cards.ida-complications-02"
+ ],
+ "note": "Review: 'Look from above and below' was unclear when only heard: now says a camera.",
+ "reviewed": true
+}

@@ -1,0 +1,17 @@
+{
+ "no": 204,
+ "lesson": 136,
+ "name": "secondtumour",
+ "title": "They're Removing Her Thyroid. Why Check for Another Tumour?",
+ "text": "The theatre is ready. Her thyroid is coming out today. So why does the surgeon ask about her kidneys?\nHer cancer isn't the common kind. It's called medullary cancer. And in about one in four, it runs in the family.\nNow, the gene behind that can grow a second tumour. Not in the neck. Down here, in the gland that sits on top of the kidney. And that gland makes adrenaline.\nSo picture it. She's asleep on the table. Nobody knows it's there. And it empties itself into her blood. Her vessels clamp down. And her pressure goes through the roof. Over a lump in her neck.\nSo find it before. One test, blood or urine, called metanephrines. They're what adrenaline leaves behind.\nClear? Go ahead. Not clear? Then that tumour is treated first, and comes out first. The neck can wait.\nAnd test her for the gene, whatever it shows. Her family may need to know.\nTwo glands, one gene. Check the quiet one.",
+ "story": "Hook: theatre lights snap on over a covered patient and a gloved hand suddenly blocks the scalpel tray at 0.4 seconds. Travel into the neck: thyroid in front of the windpipe, orange C cells scattered between the follicles, one cluster growing. A glowing gene thread runs from the neck down the body to the adrenal gland, a small cap on top of the kidney, where a second tumour sits, packed with adrenaline beads. WHAT IF scene, tinted blue: anaesthesia starts, the tumour empties, vessels clamp all over a body outline. Score: BLOOD PRESSURE column shooting up, monitor flashing. Freeze, rewind. Cream card crossed out: OPERATE NOW. A tube and a urine bottle labelled METANEPHRINES. Two doors: CLEAR leads to the neck; NOT CLEAR leads to the adrenal first, then the neck. Family tree with a gene marker, women in hijabs. End: theatre lights again, the hand lifts away, loop.",
+ "facts": [
+  "Medullary cancer from C cells -> cards.sth-definition-04",
+  "About 25% familial, RET; MEN 2A adds pheochromocytoma -> cards.sth-definition-07",
+  "Metanephrines before surgery; treat pheochromocytoma first to avoid hypertensive crisis -> cards.sth-s3-aud06, cards.sth-s4-add01",
+  "Every patient needs germline RET testing -> cards.sth-s3-add03",
+  "Metanephrines are breakdown products of catecholamines; tumour usually in the adrenal -> lesson 049 cards.hse-patho-cl4, cards.hse-patho-13"
+ ],
+ "note": "Review: 'every vessel' was an overstatement.",
+ "reviewed": true
+}

@@ -1,0 +1,17 @@
+{
+ "no": 231,
+ "lesson": 150,
+ "name": "seenflames",
+ "title": "Her smear was normal. So why does she need a biopsy?",
+ "text": "The test says normal. But the doctor can see a lump. Which one do you believe?\nShe's forty four. She's been bleeding after sex. And last year, her smear was fine.\nA soft brush turns, and collects loose cells from the surface. That test was made for women with no symptoms. It hunts for changes too small to see.\nBut this one isn't too small to see. It's right there, on her cervix. And a brush only brushes the top. It can't show you what's growing underneath.\nSo, repeat the smear? Think of a smoke alarm. It's for the fire you can't see. When you can see the flames, you don't go and test the alarm.\nYou look closely, with a magnifying scope. And you take a small piece. A biopsy. Now you can see the whole slice, and not just the dust.\nIt may not be cancer. But only the tissue can tell her that. So don't wait.\nA normal smear, and a lump you can see? Believe your eyes.",
+ "story": "Hook: a paper stamped NORMAL slaps onto a desk, and a magnifier swings over it to a drawing of a cervix with a raised patch (0.5 s). A woman in hijab sits across from a woman doctor, calm, fully dressed; no exam scene. Travel to the cervix surface seen as a landscape: smooth pink dome, one rough raised growth. A soft brush sweeps past, lifts a few loose surface cells, and slides over the growth; cut-away shows the rest going down, untouched. Score: DEPTH SEEN bar, a sliver for the brush, full for the biopsy. Smoke alarm image: a flame burns in plain view while a hand presses the alarm's test button. Card crossed out: REPEAT THE SMEAR. The magnifying scope lights up, a tiny piece is lifted, and it becomes a glass slide with every layer visible. End: the slide's label slides under the NORMAL paper, loop.",
+ "facts": [
+  "Bleeding after sex and a visible lesion need further evaluation -> cards.cvx-presentation-02",
+  "A past normal smear does not clear a visible lesion -> cards.cvx-presentation-15",
+  "Screening is for women without symptoms and does not diagnose symptomatic cancer -> cards.cvx-definition-02, cards.cvx-s0-add01",
+  "Pap looks at cells; cytology cannot give a tissue diagnosis -> cards.cvx-definition-05, sum.149-s2-17",
+  "Colposcopy picks the site, biopsy now, not a repeat Pap -> cards.cvx-presentation-06, sum.149-s2-18, cards.cvx-s2-aud01"
+ ],
+ "note": "",
+ "reviewed": true
+}

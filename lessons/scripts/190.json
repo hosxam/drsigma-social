@@ -1,0 +1,20 @@
+{
+ "no": 190,
+ "lesson": 131,
+ "name": "paperpouch",
+ "title": "His gut is inflamed and there's a camera. Why not look inside today?",
+ "text": "Something in his gut is inflamed, and you own a camera. So why leave it in the cupboard?\nThis is his colon, low on the left. The wall has little pouches, bulging out through its weak spots, like an old bicycle tyre.\nThis one is inflamed. It's thin as paper. There may already be a pinhole in it, plugged by the fat outside. This is diverticulitis.\nTo see anything, the camera has to blow the colon open with air. The pressure climbs, and it finds the weakest spot. A pinhole that was sealed could tear open.\nSo today, look from the outside. A C.T. scan shows the thick wall, the angry fat, and any pocket of pus. And nothing pushes on the pouch.\nThe camera gets its turn when things settle. If he's behind on cancer screening, or if the scan looks worrying. Because a cancer can look just like this.\nHis whole belly turns hard? Call the surgeon.\nOtherwise, close the cupboard. The camera isn't wrong. It's early.",
+ "story": "Hook: a hand grabs the coiled scope from a cupboard and a second hand slams the door on it (0.4 s). Travel to the sigmoid colon, lower left belly of the patient (right side of the picture when he faces us). Small round pouches bulge outward between muscle bands; match-cut to an old tyre with a bulge. One pouch swells red, wall as thin as paper, a pinhole plugged by yellow fat. What-if in blue film tint: scope light arrives, air hisses, the colon balloons. Score: AIR PRESSURE gauge climbing; the plug trembles and lifts; freeze, rewind. Card crossed out: SCOPE IT TODAY. CT ring slides over him, slice shows thick wall, streaky fat, gauge at zero. Calendar flips, pouch calm, scope passes gently with a screening card. Rigid belly: surgeon light. End: the cupboard door closes, a hand reaches again.",
+ "facts": [
+  "Pouches of lining bulge through the wall -> cards.sco-definition-05",
+  "Left lower quadrant, sigmoid -> cards.sco-presentation-08",
+  "CT first, wall thickening and fat stranding -> cards.sco-diagnosis-02",
+  "Not scoping the inflamed sigmoid -> cards.sco-presentation-14",
+  "Air may turn a sealed perforation into a free one -> https://karger.com/vis/article/31/2/124/384351/Colonoscopy-in-Acute-Diverticulitis",
+  "Scope afterwards if screening overdue or imaging worrying -> cards.sco-diagnosis-06",
+  "Can be indistinguishable from cancer -> cards.sco-s3-add02",
+  "Rigid abdomen means perforation, surgery -> cards.sco-complications-06"
+ ],
+ "note": "Rule refined: the later scope is not for everyone. Lesson (ASCRS 2026): only if screening is overdue or imaging is worrying. The size of the perforation risk is debated, so worded 'could'.",
+ "reviewed": true
+}
