@@ -15,7 +15,7 @@ This repo makes and publishes one post a day to Instagram @drsigma.emree (owner:
 ## Medical content rules (hard)
 1. Every answer must be defensible from a guideline-grade source checked IN THIS RUN with WebSearch/WebFetch: NICE, ESC, ADA, ATLS, Resus Council UK, WHO, CDC, specialty societies, peer-reviewed consensus. Never Wikipedia, WikEM or blogs.
 2. If a UAE guideline (DHA, DoH Abu Dhabi, MOHAP) covers the point, it wins over newer foreign guidance and is taught as the answer.
-3. When guidelines disagree, the most recently published one wins.
+3. UAE guidelines always come first (Hossam, 22 Dec 2026). Only when the UAE has no guideline on the point does the most recently published foreign one win.
 4. Never invent statistics ("90% of interns get this wrong"). Hooks must be true without data.
 5. Name the source in `sources` of the spec, and on the slide/explanation when it matters.
 6. Topics marked "verify" in content/calendar.md must be verified against the UAE document or swapped out.

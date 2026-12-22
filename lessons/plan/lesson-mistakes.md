@@ -6,7 +6,7 @@ Saved 22 Dec 2026. Nothing on the website has been changed.
 
 | Part | What it is | Items |
 |---|---|---|
-| 1 | Looks wrong or unsafe: fix first | 5 |
+| 1 | Looks wrong or unsafe: fix first | 6 |
 | 2 | Not wrong, but something important is missing | 8 |
 | 3 | Doubtful: check before changing | 8 |
 | 4 | Videos teach something the lesson doesn't have | 19 |
@@ -19,7 +19,7 @@ Saved 22 Dec 2026. Nothing on the website has been changed.
 - **Cards:** 130: `cards.scr-definition-08`, `sum.129-s2-06`, `cards.scr-complications-08`, plus the overview line. 211: `sum.210-s2-15`, `cards.scr-c21-09`, `cards.scr-c21-10`, `cards.scr-c21-12`, plus the overview line.
 - **They say:** start at 45 (American rule). Lesson 211 chose this on purpose: "the newest guideline wins", so ACS 2026 beats Dubai 2024.
 - **Decided by Hossam, 22 Dec 2026:** UAE guidelines always come first. MOHAP, Abu Dhabi and Dubai all say 40, so 40 is the answer everywhere.
-- **Also fix:** `cards.scr-c21-12` teaches "the newest guideline wins". Change it to: UAE first; the newest one only decides between UAE guidelines, or when the UAE has none. Re-check the other examples on that card (lung, cervix, breast) the same way.
+- **Also fix:** `cards.scr-c21-12` teaches "the newest guideline wins". Change it to: UAE first; the newest one only decides between UAE guidelines, or when the UAE has none. Lung screening has the same problem (1.6).
 - **Family history:** lesson 130 says 40. MOHAP says 40 or ten years before the relative's diagnosis, whichever comes first. Lesson 211 already has this.
 - **Watch out:** videos 188 and 189 say 40. Lessons, question bank and videos must agree before the videos go in as cards.
 - **Sources:** [MOHAP guideline](https://mohap.gov.ae/assets/download/fe68c1de/Colorectal%20guideline.pdf.aspx), [Abu Dhabi](https://www.doh.gov.ae/en/news/ADPHC-revises-recommendations-for-early-colorectal-cancer-screening)
@@ -47,6 +47,11 @@ Saved 22 Dec 2026. Nothing on the website has been changed.
 - **Cards:** the overview line, `sum.156-s2-09`, `cards.ant-c21-05`
 - **They say:** after 14 weeks.
 - **Should say:** from 15+0 weeks (RCOG Green-top 8; the NHS says 15 to 20 weeks).
+
+### 1.6 Lung cancer screening ages (lesson 211)
+- **Cards:** the overview line, `sum.210-s2-18`, `cards.scr-presentation-12`, `cards.scr-presentation-17`, `cards.scr-c21-12`
+- **They say:** the American rule wins because it's newer: age 50 to 80 with 20 pack-years.
+- **UAE first means:** Abu Dhabi DoH 2018, age 55 to 75 with 30 pack-years. First check whether the UAE has published a newer rule.
 
 ---
 
