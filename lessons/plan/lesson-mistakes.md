@@ -124,7 +124,7 @@ These aren't mistakes. When a video becomes a card, the lesson should mention th
 | 192 | 299 openchart | The difference between harm, a dose that reached the patient and a near miss |
 | 202 | 311 emptyguards | Fever with very low white cells on clozapine is treated in hospital |
 | 215 | 327 supplyline | Cutting down on cigarettes gives little or no proven benefit |
-| 216 | 23 awake but can't move | Sleep paralysis itself isn't in the lesson |
+| 216 | 23 awake but can't move | The lesson lists sleep paralysis only as a narcolepsy sign. It doesn't say it can happen alone and is harmless |
 
 ---
 
