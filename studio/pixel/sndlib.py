@@ -23,7 +23,7 @@ def servo(d):t=T(d);return bp(np.sign(np.sin(2*np.pi*(180+25*np.sin(2*np.pi*3*t)
 
 def labels(film):
     # record label times by running the real frames' label() calls once
-    import importlib;m=importlib.import_module(film);seen={}
+    import importlib;m=(sys.path.insert(0,f'/home/claude/px/vid/{NM}'),importlib.import_module(film))[1];seen={}
     import film3
     def rec(v,t,a,b,s1,s2,*r):
         if a<=t<=b:seen[(round(a,3),s1,s2)]=1
@@ -41,4 +41,4 @@ def done(out,wet=()):
     q=np.arange(N)/sr;fl=np.zeros(N)
     for a,b in wet:fl+=np.clip((q-a)*6,0,1)*np.clip((b-q)*6,0,1)
     nz=rng.standard_normal(N);A[:,0]+=bp(nz,220,700)*.010*(1-fl)+bp(nz,250,800)*.026*fl*(.7+.3*np.sin(2*np.pi*1.5*q));A[:,1]+=bp(np.roll(nz,900),220,700)*.010*(1-fl)+bp(np.roll(nz,1300),250,800)*.026*fl*(.7+.3*np.sin(2*np.pi*1.5*q+.4))
-    e=np.convolve(np.abs(v),np.ones(3600)/3600,'same');dk=1-.45*np.clip(e/.07,0,1);w=v/np.abs(v).max()*.8;m=w[:,None]+fx*dk[:,None]*.9+A;m/=max(1,np.abs(m).max()/.95);sf.write('mx.wav',m,sr);subprocess.run(['ffmpeg','-y','-loglevel','error','-i','mx.wav','-af','loudnorm=I=-14:TP=-1.5','-ar','48000',out],check=True)
+    e=np.convolve(np.abs(v),np.ones(3600)/3600,'same');dk=1-.45*np.clip(e/.07,0,1);w=v/np.abs(v).max()*.8;m=w[:,None]+fx*dk[:,None]*.9+A;m/=max(1,np.abs(m).max()/.95);sf.write(f'mx_{NM}.wav',m,sr);subprocess.run(['ffmpeg','-y','-loglevel','error','-i',f'mx_{NM}.wav','-af','loudnorm=I=-14:TP=-1.5','-ar','48000',out],check=True)
