@@ -1,0 +1,13 @@
+Her test is positive, and it's a good test. So why is she probably healthy?
+
+Because the disease is rare. Test 1000 people when only 10 are ill. A test that is 90% accurate finds 9 of them, but it also flags 99 healthy people by mistake. That makes 108 positives, and only 9 are ill. Her chance is about 8%, not 90%.
+
+A positive screen is a reason to do the next test. It is not a diagnosis. Never treat on the first one.
+
+Now try this one: same test, same accuracy, but now you use it in a clinic where half the patients have the disease. What happens to a positive result? 👇
+
+Send this to the friend who panics at every lab result.
+
+Anatomy models adapted from the HuBMAP Human Reference Atlas, CC BY 4.0
+
+#EMREE #biostatistics #screening #medicalinterns #UAEdoctors

@@ -1,0 +1,75 @@
+import math,sys;sys.path[:0]=['/home/claude/px','/home/claude/px/vid/glassrash']
+import sndlib as L;L.load('glassrash','film');globals().update({k:v for k,v in vars(L).items() if not k.startswith('__')})
+c=C;E=D-.42;OUT='/home/claude/px/vid/glassrash/'
+for k in('most','fades','now','because','look','seeing','iff','hour','so','needle','blood','give','dark','no','fever','spots','dont','run'):cut(c[k])
+cut(E)
+def clink(d=.35):t=T(d);return sum(np.sin(2*np.pi*f*t)*np.exp(-t*k)*a for f,k,a in((2310,34,.5),(3970,46,.35),(6120,70,.25)))+.5*bp(rng.standard_normal(len(t)),2500,9000)*np.exp(-t*150)
+def squish(d=.35,f=260):t=T(d);return bp(rng.standard_normal(len(t)),f,f*4)*np.sin(np.pi*t/d)**2*(1+.6*np.sin(2*np.pi*29*t))
+def rip(d=.28):t=T(d);n=rng.standard_normal(len(t));return bp(n,900,6500)*(rng.random(len(t)//90+1).repeat(90)[:len(t)]>.45)*np.sin(np.pi*t/d)
+def pop():t=T(.06);return np.sin(2*np.pi*(380*t+2400*t*t))*np.exp(-t*60)+.5*bp(rng.standard_normal(len(t)),900,5000)*np.exp(-t*110)
+def creak(d):t=T(d);return bp(np.sign(np.sin(2*np.pi*(36*t+16*t*t)))*rng.uniform(.6,1,len(t)),200,1100)*np.sin(np.pi*t/d)**1.2
+def beat(a,b,p,g):
+    for t in np.arange(a,b,p):add(t,thud(),g);add(t+.16,thud(),g*.55)
+def press(t,g=1.):add(t,whoosh(.28,500,3800),.34*g);add(t+.25,thud(),.75*g);add(t+.25,rev(clink(),.5,.3),.40*g,.1);add(t+.29,squish(.3),.40*g)
+def swipe(t):
+    for d in(0,.16):add(t+d,whoosh(.16,900,6000),.42);add(t+d+.06,snap(),.8)
+def tick(t,g=.32,p=.4):add(t,key(),g,p);add(t+.012,snap(),g*.25,p)
+def cardin(t):add(t,snap(),.55);add(t,thud(),.35)
+press(.03,1.1);beat(.9,c['most']-.2,.62,.22);add(c['why'],whoosh(.4,250,2200,0),.18)
+# wide vessels
+beat(c['most']+.1,c['press'],.62,.20)
+for i in range(16):add(c['most']+.15+i*.14,drop(420+55*(i*5%7)),.055,rng.uniform(-.6,.6))
+press(c['press']-.14,.9);add(c['push'],creak(1.0),.16);add(c['push'],whoosh(1.0,160,1500,0),.30)
+for i in range(9):add(c['push']+.05+i*.09,drop(620-40*i),.10,(-1)**i*(.1+.07*i))
+add(c['fades']+.2,shimmer(.5),.10);add(c['fades']+.22,breath(.5,0),.12)
+add(c['now'],whoosh(.5,300,2600),.22);press(c['press2']-.13,1.2);add(c['stays'],thud(),.5);add(c['stays']+.02,rev(snap(),.6,.5),.5);add(c['stays']+.15,whoosh(.6,200,1500),.18)
+# blood out in the skin
+for i in range(20):add(c['because']+.15+i*.09,pop(),.07,rng.uniform(-.6,.6))
+add(c['because']+.1,rev(squish(1.1,150),.7,.4),.28);add(c['out']-.02,thud(),.75);add(c['out'],rev(squish(.4,170),.7,.4),.5);add(c['skin'],snap(),.6);add(c['skin']+.01,thud(),.4)
+# inside
+add(c['look'],whoosh(.6,150,2600,0),.32);beat(c['look']+.2,c['clots'],.56,.24);beat(c['clots'],c['seeing']-.1,.80,.20)
+for i in range(11):add(c['bact']-.3+i*.14,drop(900+90*(i*3%5)),.06,rng.uniform(-.7,.7))
+for i in range(5):add(c['tear']-.35+i*.07,key(),.5,(-1)**i*.4)
+for i in range(4):add(c['tear']+.10+i*.17,rip(.24),.34-.03*i,(-1)**i*.45)
+add(c['tear']+.1,creak(.9),.18);add(c['tear']+.1,thud(),.5)
+for i in range(16):add(c['leak']+i*.06,pop(),.16,rng.uniform(-.8,.8))
+add(c['leak'],squish(.9,170),.42)
+for i in range(18):add(c['clots']+i*.062,snap(),.16+.014*i,rng.uniform(-.5,.5))
+add(c['clots']+.1,creak(1.1),.18);add(c['clots']+1.05,thud(),.5)
+add(c['seeing'],whoosh(.7,250,3000,0),.30);add(c['seeing']+.1,rev(clink(.3)),.14)
+# everywhere
+beat(c['iff']+.1,c['hour'],.5,.30)
+for i in range(8):add(c['iff']+.2+i*.17,pop(),.12,-.5+.1*i)
+for i in range(30):add(c['every']-.32+i*.034,pop(),.17,rng.uniform(-.9,.9))
+add(c['every']-.35,whoosh(.8,140,1900,0),.32);add(c['every']+.1,thud(),.6)
+# clock turns
+for i in range(4):tick(c['hour']+.1+i*.2)
+for i in range(3):add(c['three']-.33+i*.09,snap(),.6,-.3+.3*i)
+for i in range(12):tick(c['three']+.3+i*.035,.4)
+for i in range(12):add(c['three']+.32+i*.034,pop(),.2,rng.uniform(-.7,.7))
+# do not wait
+for a in('so','needle'):cardin(c[a]+.08)
+add(c['so']+.05,servo(1.1),.07);swipe(c['so']+.62);swipe(c['needle']+.72)
+for t in np.arange(c['so']+.1,c['within'],.25):tick(t,.26)
+b=c['blood'];n=T(.95);add(b+.05,bp(rng.standard_normal(len(n)),500,2600)*(1+.5*np.sin(2*np.pi*17*n))*np.minimum(1,np.minimum(n,.95-n)*14),.24);add(b+.04,snap(),.7)
+for i in range(9):add(b+.12+i*.095,drop(380+45*i),.13,rng.uniform(-.3,.3))
+g=c['give'];add(g+.05,thud(),.35);add(g+.05,squish(.3,300),.2)
+for i in range(6):add(g+.12+i/3.1,rev(drop(760),.4,.35),.26)
+add(c['within'],thud(),.8);add(c['within'],snap(),.8);add(c['within']+.01,rev(clink(.4),.6,.3),.12)
+for i in range(5):tick(c['within']+.12+i*.11,.4,0)
+# eyelid
+add(c['dark']+.05,breath(.7,1),.10);add(c['lids']-.3,squish(.6,240),.36);add(c['lids']+.35,snap(),.4);add(c['lids']+.05,whoosh(.5,300,2400),.2)
+for i in range(5):add(c['lids']+.45+i*.07,key(),.3,-.3+.15*i)
+press(c['no']+.02,.9);cardin(c['clear']+.06);swipe(c['clear']+.55)
+add(c['fever'],bp(rng.standard_normal(24000),300,1400)*np.linspace(0,1,24000)**1.5,.26);add(c['fever']+.1,breath(.5,0),.22);add(c['fever']+.38,snap(),.4)
+press(c['spots']+.02,1.1);beat(c['spots']+.6,c['run'],.36,.34)
+for i in range(16):add(c['dont']+.02+i*.047,pop(),.15,rng.uniform(-.8,.8))
+for i in range(6):tick(c['dont']+.06+i*.12,.35)
+# run
+r=c['run'];q=T(E-r+.1);w=bp(rng.standard_normal(len(q)),180,1300)*(1+.5*np.sign(np.sin(2*np.pi*13*q)))*np.minimum(1,np.minimum(q*8,(q[-1]-q)*8));add(r,w,.20);add(r,thud(),.8)
+for i,t in enumerate(np.arange(r+.05,E-.02,1/9.4)):
+    s=bp(rng.standard_normal(3400),250,2200)*np.exp(-np.arange(3400)/sr*70);add(t,s,.50,.3*(-1)**i);add(t,thud(),.30,.3*(-1)**i)
+for t in np.arange(r+.1,E,.21):add(t,clink(.12),.05,-.4)
+for i in range(3):add(r+.1+i*.5,whoosh(.4,400,4200),.22,(-1)**i*.6)
+add(D-.3,whoosh(.3,500,3600),.22)
+done(OUT+'mix.wav',((c['most'],c['fades']),(c['because'],c['seeing']),(c['iff'],c['hour'])))
