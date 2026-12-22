@@ -1,0 +1,13 @@
+otassium is 3.2. Would you start the insulin?
+
+Insulin pushes potassium into the cells, so the level in the blood crashes and the heart can lose its rhythm.
+
+The order: fluids first, then potassium. Below 3.5, replace it and hold the insulin. Above 3.5, start, and keep the potassium running.
+
+Now try this one: DKA, glucose 30, potassium 6.0. Do you give potassium, yes or no? Tell me why 👇
+
+Send this to whoever is on nights.
+
+Heart and kidney models adapted from the HuBMAP Human Reference Atlas, CC BY 4.0
+
+#EMREE #DKA #medicalinterns #UAEdoctors #emergencymedicine

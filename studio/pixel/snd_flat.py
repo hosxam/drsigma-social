@@ -1,0 +1,27 @@
+
+import sndlib as L;L.load('flat','flat');globals().update({k:v for k,v in vars(L).items() if not k.startswith('__')})
+c=C;B=.588
+for k in('film','look','vf','shock','but','hands','adr','every','now','chaos'):cut(c[k])
+def beat(t,g=.34):add(t,thud(),g);add(t+.02,beep(),.045,.2)
+beat(.16);add(.42,thud(),.3);add(.62,tone_(740,2.1),.028,.2);add(.45,whoosh(.6,200,1800,0),.22);add(c['why']-.2,snap(),.6);add(c['why']-.15,rev(ting((392,415))),.07)
+for t in(c['film']+.6,c['film']+1.6):add(t-.35,servo(.35),.05);add(t,zap(),.5);add(t+.05,thud(),.5)
+for i in range(int((c['look']-c['film'])*24)):add(c['film']+i/24,key(),.05,.5)          # projector
+for d in(0,.16):add(c['x']+d,whoosh(.16,900,6000),.45);add(c['x']+d+.06,snap(),.8)
+for t in np.arange(c['look']+.2,c['vf']-.1,B):add(t,rev(ting((988,1482)),.3),.05,-.3);beat(t+.1,.3)
+for i in range(int((c['shock']+.35-c['vf'])*11)):add(c['vf']+.15+i/11+rng.uniform(0,.03),thud(),.10+.08*rng.random(),rng.uniform(-.5,.5))
+for i in range(26):add(c['vf']+.4+i*.24,drop(900+60*(i*7%9)),.028,rng.uniform(-.7,.7))
+for t in np.arange(c['thatvf'],c['shock'],.24):add(t,beep(1180,.09),.045)
+def shock(t):add(t-.33,servo(.33),.07);add(t,zap(),.62);add(t+.04,thud(),.6)
+shock(c['shock']+.35);add(c['again'],rev(ting((784,1175)),.6),.12)
+for t in np.arange(c['again']+.1,c['but']-.1,B):beat(t)
+add(c['but'],tone_(740,c['hands']-c['but']-.1),.022,.2)
+def comp(a,b):
+    k0=int(np.ceil(a*1.9))
+    for k in range(k0,int(b*1.9)+1):t=(k+.18)/1.9;add(t,thud(),.42);add(t,bp(rng.standard_normal(4800),300,1400)*np.exp(-np.arange(4800)/sr*40),.12)
+comp(c['hands']+.15,c['check']);comp(c['quiet']+.7,c['end']);add(c['hands'],whoosh(.3),.25)
+add(c['adr'],whoosh(.3,600,5000),.25);add(c['adr']+.5,hiss(1.05),.05);add(c['adr']+1.6,snap(),.5)
+for i in range(5):add(c['every']+.1+i*.24,key(),.4)
+add(c['check'],rev(ting((880,1320))),.10);add(c['check'],tone_(740,c['shakes']-c['check']),.02)
+for i in range(int((c['now']+.42-c['shakes'])*11)):add(c['shakes']+i/11,thud(),.13,rng.uniform(-.5,.5))
+shock(c['now']+.42);beat(c['now']+1.0);add(c['chaos']+.42,rev(ting((784,988,1175))),.12);add(c['chaos']+.4,zap(),.2);add(c['quiet']+.5,rev(ting((988,1319,1568))),.12)
+beat(c['end']+.2);done('mix_flat.wav')
