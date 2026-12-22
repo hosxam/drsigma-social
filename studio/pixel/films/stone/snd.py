@@ -1,0 +1,50 @@
+import sndlib as L;L.load('stone','film');globals().update({k:v for k,v in vars(L).items() if not k.startswith('__')})
+c=C
+for k in('man','pipe','thin','make','pipesq','kidst','waves','still','belly','what','down','scan','most','fever','infected','drain','wait','small','fit','loop'):cut(c[k])
+def noise_(d,l,h):t=T(d);return bp(rng.standard_normal(len(t)),l,h)
+def clink(t,g=.5,p=0.):q=T(.22);add(t,(bp(rng.standard_normal(len(q)),2600,9000)*np.exp(-q*70)+.35*sum(np.sin(2*np.pi*f*q)*np.exp(-q*e) for f,e in((3170,45),(4710,60),(6890,80)))),g,p);add(t,thud(),g*.35,p)
+def rustle(t,g=.2,d=.4,p=0.):q=T(d);add(t,bp(rng.standard_normal(len(q)),900,5200)*np.sin(np.pi*q/d)*(.5+.5*np.abs(np.sin(2*np.pi*9*q))),g,p)
+def groan(t,d=.7,g=.12):q=T(d);add(t,bp(rng.standard_normal(len(q)),300,1500)*np.sin(np.pi*q/d)**1.2*(.7+.3*np.sin(2*np.pi*21*q)),g)
+def step(t,g=.2,p=0.):q=T(.09);add(t,bp(rng.standard_normal(len(q)),160,900)*np.exp(-q*55),g,p)
+def bubble(t,g=.05,p=0.):add(t,drop(300+260*rng.random()),g,p)
+def bubbles(a,b,r=7,g=.05):
+    t=a
+    while t<b:bubble(t,g,rng.uniform(-.6,.6));t+=rng.uniform(.5,1.5)/r
+def click(t,g=.6,p=0.):add(t,snap(),g,p);add(t+.01,thud(),g*.7,p)
+def squeak(t,g=.08,d=.35):q=T(d);add(t,bp(np.sign(np.sin(2*np.pi*(150+120*q/d)*q)),400,2600)*np.sin(np.pi*q/d)*(.6+.4*np.sin(2*np.pi*33*q)),g)
+def slash(t):
+    for d in(0,.16):add(t+d,whoosh(.16,900,6000),.45);add(t+.06+d,snap(),.8)
+def squeeze(t,g=.4):add(t,noise_(.55,120,700)*np.sin(np.pi*T(.55)/.55)**2,g);squeak(t+.2,.06);add(t+.55,thud(),g*1.3);clink(t+.56,g*.5)
+def roll(a,b):
+    t=a
+    while t<b:rustle(t,.26,.45,rng.uniform(-.3,.3));step(t+.3,.45,rng.uniform(-.3,.3));groan(t+.15,.6,.13);t+=.62
+def flesh(t,d,g=.2):add(t,noise_(d,120,900)*np.sin(np.pi*T(d)/d)**1.5,g)
+add(0,whoosh(.24,900,5000),.3);clink(.24,1.1);clink(.46,.6,-.2);clink(.56,.35,-.3);clink(.62,.18,-.35)
+roll(c['man']+.04,c['pipe']-.2);add(c['man']+.05,thud(),.8);add(c['pipe']-.45,whoosh(.45,250,3000),.35)
+bubbles(c['pipe'],c['thin'],8)
+flesh(c['thin'],1.6,.25);bubbles(c['thin'],c['came'],7);flesh(c['thin']+1.2,.7,.2)
+for i in range(5):clink(c['came']+.1+i*.22,.18+.03*i,rng.uniform(-.3,.3))
+j=c['jam'];click(j,1.);clink(j,.8);add(j,rev(thud(),.7,.6),.9);add(j+.25,servo(.2),.05,.4)
+squeak(c['isnt']+.5,.05)
+bubbles(c['make'],c['climb'],11,.06);click(c['now']+.45,.5);bubbles(c['climb'],c['pipesq'],16,.05);add(c['climb'],noise_(1.1,200,1400)*np.linspace(0,1,int(1.1*sr))**2,.18)
+for a in(c['pipesq']+.12,c['ag1']-.12,c['ag2']-.18):squeeze(a,.5)
+d=c['thats']-c['kidst'];squeak(c['kidst']+.05,.10,.6);squeak(c['kidst']+.75,.12,.7);add(c['kidst'],noise_(d,200,2200)*(T(d)/d)**2,.24);click(c['thats'],.9);add(c['thats'],rev(thud(),.8,.8),1.);groan(c['thats']+.1,.8,.2)
+for i in range(3):q=c['waves']+.30+i*1.0;add(q,whoosh(.7,150,1500),.35);groan(q+.15,.6,.12);add(q+.35,thud(),.4)
+roll(c['still'],c['belly']-.1);slash(c['still']+.52)
+add(c['belly'],rev(thud(),.8,.8),.7);add(c['belly']+.3,breath(.5),.10);add(c['belly']+1.2,breath(.5),.10)
+add(c['what']-.05,whoosh(.3,300,2500,0),.35);click(c['what']+.24,.8);clink(c['what']+.26,.3);clink(c['what']+.38,.14)
+slash(c['mor']+.44);add(c['anti']-.24,whoosh(.35,300,3600),.5);click(c['anti']+.2,.7);clink(c['anti']+.22,.3);add(c['anti']+.25,shimmer(.3),.04)
+bubbles(c['down'],c['scan'],12,.06);add(c['down']+.1,hiss(1.1)*np.linspace(1,0,int(1.1*sr)),.10)
+add(c['scan']-.05,servo(.7),.12);add(c['scan'],noise_(.9,150,900),.14);click(c['scan']+.42,.4);add(c['scan']+.44,beep(1100,.07),.07)
+squeak(c['most']+.2,.06,.7);p=c['pass']+.10;add(p,rev(noise_(.12,250,2600)*np.exp(-T(.12)*34),.5,.4),.8);add(p,thud(),.6);add(p+.06,drop(260),.35);bubbles(p+.1,p+.7,16,.07)
+add(c['fever'],breath(.5),.22);add(c['fever']+.55,breath(.5,0),.2);add(c['fever']+.1,whoosh(.8,200,2600),.2)
+bubbles(c['infected'],c['drain'],9,.06)
+t=c['infected']
+while t<c['drain']:add(t,noise_(.05,900,3600)*np.hanning(int(.05*sr)),.10,rng.uniform(-.6,.6));t+=.06+.05*rng.random()
+add(c['trap'],rev(thud(),.6,.6),.7);squeak(c['trap']+.2,.09,.7);add(c['kill'],rev(thud(),.8,.8),1.);add(c['kill']+.6,thud(),.8);add(c['kill']+1.1,thud(),.8)
+add(c['drain'],whoosh(.5,300,3600),.4);click(c['drain']+.45,.6);q=c['small']-c['drain']-.45;add(c['drain']+.45,noise_(q,500,3800)*np.minimum(1,np.minimum(T(q)*8,(q-T(q))*2)),.13);bubbles(c['drain']+.4,c['small'],16,.07);add(c['wait']+.05,hiss(1.)*np.linspace(1,0,int(1.*sr)),.08)
+clink(c['small']+.08,.45)
+for i in range(3):clink(c['small']+.5+i*.4,.08)
+squeeze(c['fit']-.02,.4);squeeze(c['fit']+.62,.55)
+add(c['loop']+.05,breath(.5),.05);add(D-.2,whoosh(.2,900,5000),.2)
+done('/home/claude/px/vid/stone/mix.wav',((c['thin'],c['waves']),(c['down'],c['scan']),(c['most'],c['fever']),(c['infected'],c['small']),(c['fit'],c['loop'])))
