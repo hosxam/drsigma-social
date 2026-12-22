@@ -1,0 +1,21 @@
+{
+ "no": 316,
+ "lesson": 207,
+ "name": "fuelsaver",
+ "title": "Her blood tests are normal. Her pulse is 38. Which one matters?",
+ "text": "Her blood tests are perfect. Her pulse is thirty eight. Which one do you believe?\nShe's seventeen. She says she's fine.\nBut watch what a body does when too little food comes in. It saves. It turns the heat down, so she's always cold. It turns the pressure down, so the room sways when she stands. And then it turns down the heart.\nThe heart is a muscle too. Without fuel, it shrinks. And the pause it needs, to recharge between beats, can stretch. That's when a rhythm can break.\nThe blood can look normal the whole time. So a good result doesn't mean she's safe.\nCheck her pressure, lying and standing. Do a heart tracing. A pulse under forty, or fainting? Hospital, today. Whatever she weighs.\nFood comes back slowly, with careful checks. Then therapy, with her family beside her.\nIt's an illness, called anorexia nervosa. She didn't choose it. And people do recover.\nWorried about someone? Ask for help early. That slow heart isn't calm. It's running on empty.",
+ "story": "Hook: a lab sheet drops in, every line ticked green, and at 0.4 s a pulse monitor beside it lands on 38 and blinks. Girl of seventeen in hijab and a thick jumper, school books, dignified, no body shots, no scales, no weight numbers. Travel inside: her body as a quiet house at night, a hand turning dials down: HEAT, PRESSURE, HEART. The heart, clean cutaway, beats slowly; its muscle wall is thinner than the ghost outline around it. Electric wave: the recharge stretch gets longer. Score: PULSE number, always visible. Lab sheet stays green; card crossed out: NORMAL BLOODS, SHE'S FINE. She stands, room sways, pressure bar dips. Heart tracing strip, hospital door, warm light. Small bowl, slow clock, therapist and parents sit with her. Dials turn up, pulse climbs. End: sheet and monitor side by side, loop.",
+ "facts": [
+  "Pulse 38, polite, high-achieving, saving energy, not fitness -> cards.eat-patho-01",
+  "Slow pulse, low pressure on standing, low temperature -> cards.eat-patho-02",
+  "Heart muscle shrinks, QT lengthens, rhythm failure -> cards.eat-patho-07",
+  "Normal bloods do not rule out danger -> cards.eat-diagnosis-01, cards.eat-diagnosis-06",
+  "Under 40, prolonged QT, symptomatic low pressure are danger signs -> cards.eat-complications-03",
+  "No weight or BMI threshold for admission -> cards.eat-s4-add02",
+  "Refeed slowly with monitoring -> cards.eat-management-08",
+  "Family therapy for teenagers -> cards.eat-c21-11",
+  "People recover, seek help early -> https://www.nhs.uk/mental-health/conditions/anorexia/overview/"
+ ],
+ "note": "No weights, calories or behaviours are mentioned on purpose. Ends on help.",
+ "reviewed": true
+}

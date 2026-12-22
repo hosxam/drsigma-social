@@ -1,0 +1,18 @@
+{
+ "no": 97,
+ "lesson": 68,
+ "name": "redhooks",
+ "title": "One Wrong Letter in Her Blood. Why Does It Hurt This Much?",
+ "text": "There's one spelling mistake in her genes, from both parents. A single letter. So how can it put her on the floor, in this much pain?\nThat letter helps build haemoglobin, the part of blood that carries oxygen. A healthy red cell is soft. It can fold, and slip through the tiniest vessel.\nHers can too, while it holds oxygen. But when it lets the oxygen go, the wrong haemoglobin sticks together, into stiff rods. The soft cell bends into a hook.\nOne hook catches the wall. The next catches the first. Now the vessel is jammed. Behind it, bone is starving. That's the pain.\nGive her blood, to dilute the hooks? Not for a simple pain crisis. It doesn't help.\nShe needs strong pain relief, within the hour. Then ask her again.\nBut check for a fever. Sickle cell wears out the spleen, so an infection can run wild. Fever, chest pain, short of breath, or a weak arm? That's an emergency.\nOne wrong letter. Believe her the first time.",
+ "story": "Hook: a row of letters clicks along a tape, one flips to the wrong letter at 0.3 s and the young woman in a hijab clutches her thigh. Travel into a small vessel inside the thigh bone. Round, soft red cells fold and slide through. Oxygen dots leave one cell: inside it, short rods link end to end, the cell stiffens and bends into a sickle. First hook snags the wall, others stack, the queue stops. Baked steps: bone beyond the jam fades from pink to grey (clean, no gore). Score: PAIN bar, always visible, with an OXYGEN TO BONE bar falling. Card crossed out: GIVE HER BLOOD TO DILUTE IT. Clock under 1 H, strong painkiller, bar drops, nurse asks again. Fever branch: a small shrunken spleen, upper LEFT of the belly, bacteria slip past; EMERGENCY icons for chest, breath, arm. End: tape of letters clicks again, loop.",
+ "facts": [
+  "One amino acid (valine for glutamic acid) from a single-letter change; HbS polymerises when it loses oxygen and the cell sickles -> cards.scd-patho-01, cards.scd-patho-02",
+  "Stiff sticky cells plug small vessels, bone is the classic site -> cards.scd-patho-04b, cards.scd-presentation-08b",
+  "Transfusion does not help an uncomplicated crisis -> cards.scd-management-02b",
+  "Analgesia, usually an opioid, within 1 hour, reassess every 30 to 60 minutes -> cards.scd-management-02",
+  "Failed spleen, fever needs work-up and immediate antibiotics if serious infection possible -> cards.scd-presentation-06, cards.scd-management-06",
+  "Chest pain and breathlessness: acute chest syndrome; sudden deficit: stroke -> cards.scd-complications-07, cards.scd-complications-04"
+ ],
+ "note": "Rule sharpened: transfusion is wrong only for an UNCOMPLICATED pain crisis. It is right for stroke and acute chest syndrome, so the script says 'a simple pain crisis' and lists the emergencies. Review: 'from both parents' added: one copy is only sickle cell trait, usually without pain crises (CDC). Two small trims for length.",
+ "reviewed": true
+}

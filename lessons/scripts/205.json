@@ -1,0 +1,18 @@
+{
+ "no": 205,
+ "lesson": 136,
+ "name": "twoexits",
+ "title": "Two Thyroid Cancers, One Gland. Why Do They Turn Up in Different Places?",
+ "text": "Two women. The same lump in the neck. Both are cancer. So why does one turn up next door, and the other in a bone?\nIt depends on the way out. The thyroid has two. A drain, and a river.\nThe drain is the lymph. Thin, slow pipes, with checkpoints along the neck. Those are the lymph nodes.\nThe first cancer is papillary, the common one. It usually takes the drain. In about a third of patients, it's in the nodes nearby.\nThe second is follicular. It grows inside a capsule. If it breaks through, into a blood vessel, it's in the river. And the river goes everywhere. The lungs. The bones.\nSo a neck that feels clear doesn't clear her.\nAnd for this one, a needle can't settle it. It brings back cells. It can't show you a broken wall. For that, the surgeon takes out that half of the gland.\nMost thyroid lumps are harmless. Get a new one checked.\nPapillary, the drain. Follicular, the river. Same gland, two exits.",
+ "story": "Hook: two women in hijabs, side by side, each touches the same spot low in the neck at 0.3 s; one dot lights beside the first lump, another in the second woman's hip bone. Travel into the thyroid (butterfly shape, in front of the windpipe, below the voice box). Two exits: a thin pale green drain with bean-shaped checkpoints, and a wide red river. LEFT: papillary cells float into the drain and stop at a neck node, three patient icons, one lit. RIGHT: follicular cells inside a smooth capsule; the wall cracks, cells drop into a vessel, a body map lights lungs, then bones. Score: a DISTANCE FROM HOME meter for each woman, always visible. Card crossed out: CANCER SPREADS THE SAME WAY. Needle brings up loose cells, question mark; the whole lump under a lens shows the broken wall. End: both hands return to the neck, loop.",
+ "facts": [
+  "Papillary about 84%, spreads by lymphatics to neck nodes in about one-third -> sum.135-s2-05, cards.sth-patho-02",
+  "Follicular spreads by blood, higher risk of distant metastases -> cards.sth-patho-05",
+  "Follicular usually not to nodes, can reach lungs and bones -> https://www.cancer.org/cancer/types/thyroid-cancer/about/what-is-thyroid-cancer.html",
+  "Needle cannot prove follicular cancer; capsular or vascular invasion needs the removed specimen -> cards.sth-patho-08",
+  "Bethesda IV: diagnostic lobectomy -> sum.135-s2-10",
+  "Most nodules are benign -> sum.sth-summary-01"
+ ],
+ "note": "Rule kept as the usual route, not an absolute: papillary may also reach the lungs (cards.sth-patho-02), so the script says 'takes the drain' for the typical path only. Independent review: 'A needle can't settle it' sounded true of every thyroid lump; needle sampling is excellent for papillary cancer (sum.135-s2-05), so it is now limited to 'this one'.",
+ "reviewed": true
+}

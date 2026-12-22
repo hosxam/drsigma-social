@@ -1,0 +1,16 @@
+{
+ "no": 299,
+ "lesson": 192,
+ "name": "openchart",
+ "title": "You Gave the Wrong Dose and He's Fine. Do You Tell Him?",
+ "text": "You gave him the wrong dose. He's fine. He's even smiling at you. Do you tell him?\nThe chart is in your hand. And nobody else has noticed.\nA small voice says, no harm done. Why frighten him?\nNow watch what silence does. Nobody checks on him tonight. Nobody asks why two boxes look the same. And tomorrow, another tired doctor picks up the wrong one.\nAnd fine right now, isn't the same as safe.\nSo look after him first. Examine him. Call your senior. Then sit down beside him, and use plain words. This is what happened. This is what it could do. This is what we're watching for. And I'm sorry.\nThen write it in his notes. And report it, so the hospital can fix the trap, and not just blame the person who fell in.\nWhat if you'd caught it before it reached him? Still report it. Then ask your senior whether he should know.\nHe's still smiling. Only now, he has a reason to trust you.",
+ "story": "Hook: two nearly identical medicine boxes on a trolley, a hand takes the wrong one, the chart snaps shut and slides behind a white coat at 0.4 s. A man in a bed smiles. The doctor (hijab) stands with the chart half hidden behind her back. The place we travel into: the chart itself, opened like a small ward. Silent version: the chart stays shut, the lamp over his bed goes out, night, the two boxes sit side by side, a second hand reaches for the wrong one. Score: TRUST gauge sinking while the chart is hidden. Card crossed out: NO HARM, SAY NOTHING. Rewind. Steps light up: CHECK HIM, CALL SENIOR, TELL HIM, WRITE IT, REPORT IT. She sits at eye level, chart open between them. The boxes get different colours. Side scene: caught at the trolley, REPORT IT TOO. End: he smiles, chart open in her hand, loop.",
+ "facts": [
+  "If harm occurs, DHA code requires prompt disclosure; hiding adds a second breach -> sum.191-s2-03, cards.fet-comp-04",
+  "Facilities need a disclosure process; staff report any incident that affects or could affect care, within 24 hours, including no-harm and near-miss events -> DoH Abu Dhabi adverse events standard, https://www.doh.gov.ae/-/media/Feature/Resources/Standards/haad-standard-for-adverse-events-management-and-reporting-in-the-emirate-of-abu-dhabi.ashx",
+  "Open disclosure: factual explanation, apology or regret, next steps, documented -> DHA sentinel events standard 2024, https://dha.gov.ae/uploads/082024/Sentinel Events Notification And Management In Health Facilities2024843230.pdf",
+  "Incidents that may still cause harm must be disclosed; near misses that did not harm are a judgement, ask a senior -> GMC duty of candour, https://www.gmc-uk.org/professional-standards/the-professional-standards/candour---openness-and-honesty-when-things-go-wrong/being-open-and-honest-with-patients-in-your-care-and-those-close-to-them-when-things-go-wrong"
+ ],
+ "note": "The lesson only covers disclosure when harm occurs. For 'he's fine' the script uses a dose that reached him and could still harm (must be disclosed, GMC) and separates it from a near miss (report, telling is a judgement). No claim about legal liability of an apology, which differs by country. Independent review: No change needed.",
+ "reviewed": true
+}

@@ -1,0 +1,19 @@
+{
+ "no": 313,
+ "lesson": 204,
+ "name": "slammeddoor",
+ "title": "A door slams. Why is he on the floor?",
+ "text": "A door slams. Everyone else looks up. He's already on the floor. Why?\nFour months ago, he was in a car crash. His body healed. His alarm didn't.\nDeep in the brain, a small alarm listens for danger. It hears a bang, and fires. Then the front of the brain answers. It's only a door. And the alarm settles.\nIn him, the alarm is too loud, and the answer is too quiet. And that night was never filed away. So the bang doesn't remind him of the crash. For a few seconds, he's back in it.\nHe stops driving. He sleeps badly. People say he's overreacting. He isn't. His brain is guarding him from something that's already over.\nMore than a month, and it's running his life? That can be P.T.S.D. He may not mention it. So ask him, gently.\nA calming pill won't settle it. Therapy that works through that night, safely, step by step, can.\nA door slams. His heart jumps. And this time, he stays in his chair.",
+ "story": "Hook: a cafe, a door bangs shut at 0.2 s, heads turn, and one chair is empty and still rocking; he is crouched beside it, arms over his head, seen from behind. Travel into the brain, side view: a small bell deep in the temporal lobe (amygdala), and a calm control desk at the front (frontal lobe). Normal run: bang, bell, desk answers IT'S A DOOR, bell stops. His run: bell louder, desk's voice faint. An archive with dated boxes; one box lies open with no date, and headlights spill out of it over the cafe (no crash shown). Score: ALARM gauge plus a month calendar, always visible. Card crossed out: HE'S OVERREACTING. A friend asks softly. Therapy room, two chairs, the box is opened a little each visit, then dated and shelved. End: door slams, he grips the chair and stays, loop.",
+ "facts": [
+  "Startle and dropping to the floor months after a crash -> cards.trm-patho-01, cards.trm-presentation-01",
+  "Amygdala overactive, frontal lobe does not calm it, memories locked in -> cards.trm-patho-02",
+  "Flashbacks set off by sounds, person throws himself to the ground -> cards.trm-c21-16",
+  "Avoidance, poor sleep, scanning for danger -> cards.trm-c21-17, 18",
+  "At least 1 month and distress or impairment -> cards.trm-definition-02, cards.trm-c21-24",
+  "Ask directly -> cards.trm-patho-05",
+  "Trauma-focused therapy first; benzodiazepines recommended against -> sum.203-s2-02"
+ ],
+ "note": "'No date' is a picture for memory that feels present. Medicines (an SSRI or venlafaxine) are an option if wanted, left out for length. Independent review: 'That's P.T.S.D.' became 'That can be': the diagnosis needs an assessment.",
+ "reviewed": true
+}

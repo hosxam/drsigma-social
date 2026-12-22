@@ -1,0 +1,16 @@
+{
+ "no": 142,
+ "lesson": 105,
+ "name": "gluedfeet",
+ "title": "He Came About His Memory. Why Is the Doctor Watching His Feet?",
+ "text": "His memory is slipping. So why does the doctor want to see him walk?\nHe's seventy five. He loses names. His family has already whispered the word. Alzheimer's.\nBut watch his feet. They don't lift. They stick, like the floor is a magnet. And he's been wetting his trousers. He was too embarrassed to say.\nNow go inside the brain. There are rooms in there, filled with clear water. It's made every day, and it drains every day. But his drain has gone slow. So the rooms swell. And three things fail. His walk. His bladder. His thinking.\nIt's called normal pressure hydrocephalus. And it matters, because this one can sometimes be treated.\nSo scan his head. Then drain some water, through a needle in the lower back. And watch him walk again.\nBetter? Then a thin tube can keep it draining. The walk often improves. Memory, less so.\nOther illnesses copy these signs. So test, before you write dementia.\nHe came about his memory. His shoes had the answer.",
+ "story": "Hook: an old man's shoe tries to lift and the floor holds it like a magnet at 0.4 s, he sways and grabs a chair. Clinic corridor, door at the far end, doctor watching his feet and not his face. Small steps, jacket held over damp trousers. Travel into the brain: the ventricles as clear rooms of water in the middle, a tap on, a slow drain at the top. Rooms swell, three lamps dim one by one: WALK, BLADDER, THINKING. Score: WATER LEVEL plus a step counter to the door, always visible. Card crossed out: IT'S ALZHEIMER'S. Scan slice: large ventricles. Needle low in the back (side view, clean), water level drops a little, he walks the corridor again with longer steps. Thin tube runs under the skin from head to belly. Small tag: MEMORY, LESS OFTEN. End: he reaches the door, turns, shoe on the floor, loop.",
+ "facts": [
+  "Poor CSF resorption; trio of gait, incontinence, dementia; magnetic gait; CT or MRI -> sum.104-s2-20",
+  "Drain 30 to 50 mL by lumbar puncture as a trial; better gait predicts benefit; shunt if risk acceptable; find it before labelling dementia -> sum.104-s2-21",
+  "Trio is nonspecific -> sum.104-s2-22",
+  "Enlarged ventricles; gait, continence and function usually improve, cognition less often -> https://www.msdmanuals.com/professional/neurologic-disorders/delirium-and-dementia/normal-pressure-hydrocephalus"
+ ],
+ "note": "How swollen ventricles cause the three signs is not settled in the sources I checked, so the script does not claim stretched wires. Please do not draw that. MSD says shunt benefit comes from case series.",
+ "reviewed": true
+}

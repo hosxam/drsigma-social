@@ -1,0 +1,18 @@
+{
+ "no": 243,
+ "lesson": 155,
+ "name": "seedwind",
+ "title": "She's bloated every day. Why isn't it something she ate?",
+ "text": "She's given up bread. Then milk. Then beans. She's sixty two, and she's still bloated every single day.\nSo look lower than the gut. Down beside the womb, something small has started to grow. It doesn't hurt. There's plenty of room.\nThen a few cells drop off. The belly is one open space, and they drift through it, like seeds on the wind. They land on the bowel. On the lining. And there, they grow.\nFluid can gather between them. So her waistband gets tight. She's full after a few bites. She needs the toilet more often.\nIt feels like digestion. So it gets called irritable bowel. But that rarely starts for the first time after fifty.\nMost bloating isn't cancer. But when it's new, and it keeps coming back, it earns a blood test, called C.A. one two five. High for her age? An urgent scan. Normal, but the bloating stays? Go back.\nAnd a lump, or fluid in the belly, means a specialist straight away.\nIt was never the bread.",
+ "story": "Hook: a woman of sixty two in hijab pushes a bread plate away and her waistband button strains and pops open at 0.4 s. Kitchen table: bread, milk, beans crossed off a list, belly unchanged. Travel into the belly, clean cutaway, down past the bowel to the pelvis: womb in the middle, tubes, two ovaries. A small pale growth sits at one ovary and tube end. A few cells lift off like dandelion seeds, drift through the open space, land on the bowel surface and the lining, and sprout. Clear fluid slowly fills between the loops. Score: a DAYS BLOATED calendar filling up, always visible. Card crossed out: IT'S IBS. Then CA-125 tube, arrow to ultrasound screen. Separate fast lane: LUMP OR FLUID, straight to specialist. End: bread back on the table, she shakes her head, loop.",
+ "facts": [
+  "Early disease silent, then bloating, early satiety, urinary frequency, ascites -> cards.ovn-presentation-02, sum.154-s2-08",
+  "Most high-grade serous cancers start in the tube -> cards.ovn-definition-06",
+  "Spread by cells shed into the peritoneal cavity -> https://www.msdmanuals.com/professional/gynecology-and-obstetrics/gynecologic-tumors/ovarian-fallopian-tube-and-peritoneal-cancer",
+  "IBS rarely presents for the first time at 50 or over; normal CA125, return if symptoms persist -> https://www.nice.org.uk/guidance/cg122/chapter/Recommendations",
+  "Persistent symptoms: CA125, then urgent ultrasound if above the age threshold -> cards.ovn-diagnosis-08, cards.ovn-c21-17",
+  "Ascites or mass: straight referral -> cards.ovn-c21-13"
+ ],
+ "note": "Rule corrected: CA-125 first, then a scan if it is above the threshold for her age (NICE 2026, persistent symptoms from age 40), not both at once for everyone. Mass or ascites skips the blood test. Independent review: No change needed.",
+ "reviewed": true
+}

@@ -1,0 +1,18 @@
+{
+ "no": 73,
+ "lesson": 47,
+ "name": "lastmatch",
+ "title": "He's starving and confused. Why can sugar harm him?",
+ "text": "He's hardly eaten for weeks. He's confused, his eyes are jerking, and he can't walk straight. Someone hangs a bag of sugar. What could go wrong?\nLook at a brain cell. It runs on sugar. But sugar is only firewood. It needs a match. And that match is a vitamin. Thiamine. Vitamin B one.\nHe's down to his last few.\nNow pour in the sugar. The cell strikes its last match. And then it sits in the dark, beside a mountain of fuel. Deep in the brain, the cells for memory, balance, and eye movement begin to fail.\nIt's called Wernicke's. It isn't only drinkers. It can follow stomach surgery, or weeks of vomiting in pregnancy.\nSo matches first. Thiamine, into the vein, before the sugar. Don't wait for a blood test.\nOne exception. If his blood sugar is dangerously low, don't hold the sugar back. Give them together.\nLeft alone, it can take his memory for good. So before you bring the wood, ask who has a match.",
+ "story": "Hook: a clear bag swings onto a drip stand at 0.3 s and the thin man under it blinks, eyes flicking side to side. Travel into the brain, to the middle, round the fluid-filled third ventricle, then into one cell drawn as a small dark cabin with a stove. Firewood stacked as sugar cubes, a matchbox on the shelf labelled B1 with three matches. Score: MATCHES LEFT, always visible. Drip opens: cubes pour in to the ceiling, matches go 3, 2, 1, 0, stove dies. Neighbouring cabins go dark: MEMORY, BALANCE, EYES. Cream card crossed out: HANG THE DEXTROSE. Small icons: vomiting in pregnancy, stomach surgery, bottle. Order tiles: 1 THIAMINE, 2 SUGAR. Branch tile: VERY LOW BLOOD SUGAR, BOTH TOGETHER. Thiamine drip refills the matchbox, stoves light one by one, eyes steady. End: bag swings again, empty matchbox, loop.",
+ "facts": [
+  "Confusion, nystagmus, wide-based gait from thiamine deficiency; also starvation, hyperemesis, stomach surgery -> cards.mss-presentation-14",
+  "Thiamine is a helper in glucose metabolism; lesions near third ventricle, mammillary bodies, eye and vestibular nuclei -> cards.mss-patho-10",
+  "Sugar load can trigger it, burns through the last thiamine -> cards.mss-management-04, cards.mss-patho-cl1",
+  "Injection on suspicion, no waiting, normal level does not exclude -> cards.mss-management-02, cards.mss-diagnosis-20",
+  "80% of survivors develop Korsakoff, memory may not return -> cards.mss-complications-07",
+  "Hypoglycaemia: do not delay glucose, thiamine with it or straight after -> https://www.qxmd.com/r/22104258 and https://aci.health.nsw.gov.au/ecat/adult/hypoglycaemia"
+ ],
+ "note": "Rule corrected with a safety exception the lesson lacks: true low blood sugar is treated at once, with thiamine given together, not first.",
+ "reviewed": true
+}

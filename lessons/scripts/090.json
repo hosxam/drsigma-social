@@ -1,0 +1,19 @@
+{
+ "no": 90,
+ "lesson": 61,
+ "name": "datestone",
+ "title": "There's a stone in his shoe. Why hasn't he noticed?",
+ "text": "There's a date stone in his shoe. He's been walking on it since breakfast. Why hasn't he taken it out?\nBecause nobody told him. Years of high sugar have worn out his nerves. The longest went first, the ones that reach his feet.\nSo the stone presses, step after step, on the same spot. You'd stop. He goes to work.\nBy evening, the skin has opened. Still no message. And if his arteries are narrow too, it can't repair itself. The hole gets deeper. Germs move in. That's how a small stone can cost a man his foot.\nHe'll say, my feet are fine, doctor. They never hurt. That isn't proof. It can be the damage.\nSo don't ask the foot. Test it. Press a thin nylon thread on the sole. Can you feel that? Every year, both feet.\nAt home, look at them every day. And a sore? Don't walk on it. Get it seen, now.\nHe tips up his shoe. Something falls out. And it never hurt at all.",
+ "story": "Hook: a sandal-brown work shoe slams down on a date stone, crunch, 0.3 s, and the man (fifties, cap, delivery van behind) walks on whistling. Slice through shoe and sole: stone pressing the same spot, a step counter running. Travel up the leg along a long nerve drawn as a glowing line: the light dies from the toes upward, both legs alike, sock-shaped dark zone. The pain message starts at the sole and fades before the ankle. Score: PAIN bar stuck at zero beside a WOUND DEPTH bar that climbs, always visible. Second pipe: narrowed artery, few red cells reaching the hole; bacteria enter, bone below glows as a warning. Clean, no gore. Card crossed out: NO PAIN, NO PROBLEM. Nylon thread bends on the sole, eyes closed, calendar flips one year, both feet ticked. End: shoe tipped, stone clinks on the floor, bounces back under the shoe, loop.",
+ "facts": [
+  "Diabetic nerve damage: symmetric, feet first, stocking pattern -> sum.60-s2-09, cards.dmc-presentation-02",
+  "Numb foot cannot feel the stone, poor flow slows healing, unnoticed ulcer, infection the final blow before amputation -> cards.dmc-patho-11",
+  "Deep or long-standing ulcers: bone infection -> sum.60-s2-15",
+  "No pain is not reassurance -> cards.dmc-presentation-11, sum.60-s2-11",
+  "Monofilament on the sole every year -> cards.dmc-diagnosis-02",
+  "No weight-bearing on a neuropathic ulcer; podiatrist-led team -> sum.60-s2-14",
+  "Look at feet daily, check inside shoes, do not wait with a sore -> https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html"
+ ],
+ "note": "Hook softened: 'why will he lose it' became 'can cost a man his foot', because most numb feet are not lost. Nail changed to a date stone, closer to the lesson's stone in the shoe. Review: a painless foot can also be a healthy one, so 'can be the damage'.",
+ "reviewed": true
+}

@@ -1,0 +1,18 @@
+{
+ "no": 212,
+ "lesson": 139,
+ "name": "twolegs",
+ "title": "Same sore, same bandage. Why could it cost one of them a foot?",
+ "text": "Two legs, two sores, one tight bandage. It heals the first leg. It could cost the second one its foot. What's the difference?\nThe first leg has trouble with the way up. The valves in its veins have failed. So blood sinks, and pools at the ankle, until the skin gives way. Squeeze this leg, and you push the blood back up. Now the sore can heal.\nThe second leg has trouble with the way down. Its arteries are narrow, and only a trickle reaches the toes. Squeeze this leg, and you shut off the trickle.\nFrom outside, it's easy to be fooled. Some legs have both.\nSo before the bandage, feel the pulses. Then take two blood pressures. One at the ankle, one at the arm. Compare them.\nAbout the same? The way down is open. Wrap it. Less than half? No tight bandage. Call the vascular team, urgently. Somewhere in between, or diabetes? Ask them first.\nA bandage only knows how to squeeze. You have to know what it's squeezing.",
+ "story": "Hook: a bandage roll whips round an ankle and pulls tight at 0.3 s; the toes on the left leg stay pink, the toes on the right leg fade to grey. Two lower legs side by side, each with a clean covered patch above the inner ankle. Travel in. LEFT leg: blue vein, valve flaps hanging open, blood sinking and pooling; squeeze, column rises. RIGHT leg: red artery with a thick crusty wall, thin trickle down; squeeze, trickle stops. Score: FLOW TO THE TOES bar under each leg, always visible. Card crossed out: WRAP IT. Two cuffs inflate, ankle and arm, and a balance compares them: ABOUT THE SAME = WRAP, UNDER HALF = NO, VASCULAR TEAM, IN BETWEEN OR DIABETES = ASK. Left leg wrapped, pool drains, patch closes. Right leg goes to the vascular door, unwrapped. End: the bandage roll waits on the table, loop.",
+ "facts": [
+  "Venous ulcer: valve failure, blood pools -> cards.surg-svb-patho-r15-01",
+  "Compression heals venous ulcers -> cards.svb-man-02",
+  "Weak pulses mean arterial disease may be present as well -> cards.svb-s1-add01",
+  "Check ABPI first; below 0.5 compression is contraindicated -> cards.svb-dia-11",
+  "0.8 to 1.3 suits full compression, below 0.8 goes to vascular -> https://www.rightdecisions.scot.nhs.uk/shared-content/cfsd/vascular-surgery/venous-leg-ulcer/venous-leg-ulcer-clinic-standard-operating-procedure-for-assessment-of-venous-leg-ulcers/",
+  "Below 0.5 urgent vascular referral -> RCN / NWCSP Leg Ulcer Recommendations Summary"
+ ],
+ "note": "Lesson gives only the 0.5 cut-off; the in-between band was added from NHS sources. Very high readings (stiff arteries) can mislead, left out for length. Review: safety: stiff, calcified arteries in diabetes can give a normal or falsely high ankle reading (https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5081670/), so a normal ratio alone must not clear the leg.",
+ "reviewed": true
+}

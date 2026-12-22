@@ -1,0 +1,17 @@
+{
+ "no": 151,
+ "lesson": 113,
+ "name": "vanishdoors",
+ "title": "Why Does a Seizure Clock Start at Five Minutes?",
+ "text": "Most seizures stop by themselves. So why does everything change at five minutes?\nA man falls in a shopping mall. He stiffens, then he jerks. And one stranger looks at her watch. Good.\nGo into his brain. Thousands of cells, all firing at once. But the brain has an off switch. A calming signal lands on tiny doors, the doors open, and the cells go quiet. That's how a seizure can end.\nIf it doesn't end, the cells pull those doors inside. Fewer doors, a weaker switch. So the longer it runs, the harder it is to stop.\nAnd our first medicine, a benzodiazepine, needs those doors. Early, there are plenty. Late, many have gone.\nSo nobody says, it'll stop soon. His first seizure, or five minutes on the clock? Call an ambulance. Cushion his head, and put nothing in his mouth. When help comes, oxygen, and the medicine goes in. And check his sugar, because low sugar can start this too.\nLook at your watch. The doors are closing.",
+ "story": "Hook: a watch face fills the screen, second hand snaps to zero at 0.3 s as a man goes down behind it on a mall floor (seen from the side, dignified, no face close-up). A woman in hijab looks at her watch, another folds a jacket under his head. Travel into the brain: a field of cells flashing in step. On one cell's surface: small blue doors, calm beads land, doors open, the cell dims. Baked steps by the minute: the cell folds doors inward into little bubbles; ten doors, seven, four. Score: big clock plus OFF SWITCH bar, always visible. At 5:00 the frame turns red. Card crossed out: IT WILL STOP SOON; small second card, a spoon to the mouth, crossed out. Split: medicine early, many doors open, storm calms; late, few doors, storm goes on. Help arrives: oxygen, medicine, sugar check. End: calm brain, watch face, loop.",
+ "facts": [
+  "Tonic-clonic over 5 minutes, or two without waking: status, treat at once -> cards.sep-definition-02, sum.112-s2-01",
+  "Earlier treatment controls more easily; old limit 30 minutes was about brain injury -> cards.sep-definition-02b",
+  "Benzodiazepine first, airway, oxygen; glucose beside the drug -> sum.112-s2-02, cards.sep-management-04",
+  "GABA-A receptors move inside the cell as seizures go on, benzodiazepines lose potency (mainly animal work) -> https://pmc.ncbi.nlm.nih.gov/articles/PMC5063678",
+  "Cushion head, nothing in the mouth, ambulance -> https://www.nhs.uk/symptoms/what-to-do-if-someone-has-a-seizure-fit"
+ ],
+ "note": "First-aid lines added because lay viewers may act on it. NHS says call at once for a first seizure (in the script), and also for injury or trouble breathing afterwards: worth a line in the caption. Two seizures without waking also count (left out for length). Review: the benzodiazepine is due at five minutes, so it must not sound as if it waits for the hospital.",
+ "reviewed": true
+}

@@ -1,0 +1,17 @@
+{
+ "no": 150,
+ "lesson": 112,
+ "name": "quietnut",
+ "title": "He choked on a peanut, then stopped coughing. Why isn't it over?",
+ "text": "He choked on a peanut. He coughed, he went red, and then he stopped. He's playing again. But nobody saw the peanut come out.\nHe's two. Go down past his voice box. The nut slides into the branch that feeds one lung. And there, it fits.\nAt first, the airway fights it. That's the coughing. Then it gets used to the nut, and the alarm goes quiet. The nut hasn't moved.\nWhen he breathes in, the branch widens, and a little air squeezes past. When he breathes out, it closes around the nut. So that lung fills, and struggles to empty.\nListen. One side may whistle. One side may be quieter.\nHis X-ray is normal. Everyone relaxes. But in children who really had something stuck, four in ten had a normal film.\nSo believe the story. Somebody saw him choke. That's enough to ask the airway team, today, about looking inside, with a scope.\nAnd if he's fighting for breath, or turning blue? Call an ambulance.\nQuiet isn't the same as clear.",
+ "story": "Hook: a toddler (seen from behind and side, no distressed close-up) coughs hard, a peanut bowl tips over in the first 0.4 s, then he goes back to his blocks. Travel down past the vocal cords, windpipe, to the fork: peanut slides into ONE main bronchus and lodges. Cough alarm lamp flashes, then dims while the nut stays. Breathing in: branch widens, air bubbles pass. Breathing out: walls close round the nut, bubbles trapped, that lung stays puffed while the other empties. Score: AIR LEFT INSIDE, two bars, one per lung, always visible. X-ray scene: normal film; card crossed out: X-RAY NORMAL, GO HOME. Ten small children icons, four with a normal film. Mother in hijab acts out what she saw, doctor listens. Scope light comes down, grasps the nut, both bars level. End: bowl on the table, loop.",
+ "facts": [
+  "Severe coughing episode, then a quiet interval while the airway gets used to the object -> cards.arf-definition-16",
+  "Object in a main bronchus causes one-sided air trapping -> cards.arf-patho-12",
+  "Unilateral wheeze and reduced air entry -> cards.arf-presentation-07",
+  "Film normal in 41% of confirmed cases -> cards.arf-diagnosis-12b",
+  "Witnessed choking predicts a foreign body even with normal exam and film; low threshold for bronchoscopy -> cards.arf-diagnosis-15a, cards.arf-presentation-09"
+ ],
+ "note": "Hook patient made a two-year-old, because the lesson evidence (41% normal films, scope threshold) is for children. 'Needs a scope' softened to a low threshold: ask the airway team. Review: added 'today': a witnessed choking should not wait for a routine appointment.",
+ "reviewed": true
+}

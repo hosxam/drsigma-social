@@ -1,0 +1,18 @@
+{
+ "no": 124,
+ "lesson": 90,
+ "name": "onefilter",
+ "title": "No spleen since 19. Why is a fever at 45 an emergency?",
+ "text": "A car crash took his spleen at nineteen. He's forty five now, and tonight he has a fever. Can't he just sleep it off?\nGo back to what they took out. The spleen is a filter. Blood runs through it, and it catches germs the rest of the body misses.\nSome germs wear a slippery coat. White cells grab them, and slide off. The spleen was the one that could hold them.\nFor twenty six years, that filter has been missing. The wrong germ hadn't come.\nTonight, it's here. One becomes two. Two become four. And nothing is straining them out. At ten, it feels like flu. By morning, it can be septic shock.\nAnd that risk is there for life.\nSo he doesn't go to bed. He takes the antibiotic he keeps at home for this, and goes straight to hospital. No tablets at home? Just go.\nBetween fevers, it's vaccines, and a daily antibiotic if his doctor advises it.\nHis scar healed long ago. The gap behind it didn't.",
+ "story": "Hook: a man of forty five reaches to switch off the bedside lamp; at 0.4 s his hand starts to shiver and the thermometer flashes. An old, thin healed scar on his belly. Travel into the bloodstream to the UPPER LEFT belly: an empty space where a spleen-shaped sieve should be (ghost outline). Flashback: sieve catching coated germs. The germs are pairs, lancet-shaped, with a shiny slippery coat; a white cell grabs and slides off. Now they pass through the empty outline and double: 1, 2, 4, 8, filling the stream. Score: GERMS counter doubling against a bedside clock from 10 PM, always visible. Card crossed out: SLEEP IT OFF. He takes the standby tablets, someone else drives him, hospital door, blood bottles and drip together. Calm end card: VACCINES, DAILY ANTIBIOTIC, ALERT CARD. End: lamp on again, loop.",
+ "facts": [
+  "Spleen filters bacteria; capsule is slippery -> cards.imm-patho-02, cards.imm-patho-04",
+  "Flu-like start, then fulminant sepsis -> cards.imm-presentation-04",
+  "Spleen out at 19, septic shock by morning at 45 -> cards.imm-complications-01",
+  "Risk is lifelong -> cards.imm-patho-08",
+  "Antibiotics straight away; standby antibiotic at home -> cards.imm-management-10b, cards.imm-management-13",
+  "Vaccines and daily prophylaxis -> cards.imm-management-11, cards.imm-management-13"
+ ],
+ "note": "Hook changed from 'dying' to a fever tonight, so the listener can still act. Lesson advises daily prophylaxis; script says 'if his doctor advises it' so nobody self-starts it. REVIEW: story: 'He takes the standby tablets, keys, hospital door' -> 'He takes the standby tablets, someone else drives him, hospital door' (a man who may be going septic should not be shown driving).",
+ "reviewed": true
+}

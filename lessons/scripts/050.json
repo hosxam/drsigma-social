@@ -1,0 +1,18 @@
+{
+ "no": 50,
+ "lesson": 20,
+ "name": "shipyard",
+ "title": "He left that job thirty years ago. Why is his lung failing now?",
+ "text": "He left the shipyard thirty years ago. So why is it taking his breath today?\nBack then, he wrapped hot pipes in asbestos. That dust was made of tiny needles. And some went all the way down, to where the air meets the blood.\nA cleaning cell finds one, and tries to swallow it. It can't. The needle is too long. So it calls for help. And help arrives with scar tissue.\nYears later, the needle can still be there. A little more scar, and a little more.\nHe drives a taxi now. But his lungs never left the shipyard.\nThe thin walls have turned stiff, and oxygen struggles to cross. That's asbestosis. No medicine takes the scar away.\nHe can stop smoking. Smoke and asbestos multiply the risk of cancer. And fluid around one lung? Rule out cancer first.\nSo don't ask, what do you do? Ask for every job he's ever had.\nHe counts them on his fingers. And there it is. The shipyard.",
+ "story": "Hook: a taxi door slams, the driver (late sixties, grey beard) takes one step and stops, hand on the roof, breath cut, 0.4 s; behind him the shadow of a ship's hull rises. Calendar spins back thirty years: young man lagging pipes, silver dust in a light beam. Fly down the airway into one air sac: fibres as long thin needles landing in the wall. A round cleaning cell tries to swallow one, both ends stick out. It flashes, scar-makers lay cream strands, wall thickens in baked steps while the year counter runs. Score: WALL THICKNESS bar plus YEAR counter, always visible; oxygen beads cross slower. Scar sits in the LOWER, outer lungs on both sides. Card crossed out: HE LEFT, SO HE'S SAFE. Cigarette crossed, scan of fluid on one side. End: fingers counting jobs, TAXI, SHOP, SHIPYARD, door slams, loop.",
+ "facts": [
+  "Asbestos jobs: insulators, pipefitters, shipyard workers; 20 to 40 years later -> cards.ild-presentation-13",
+  "Macrophages try to swallow long fibres, release signals, collagen, fibrosis -> cards.ild-patho-12",
+  "Scarring can progress after exposure stops -> cards.ild-patho-12, cards.ild-complications-16",
+  "Fibres are durable and hardly broken down -> https://www.atsdr.cdc.gov/toxfaqs/tfacts61.pdf (environment); asbestos bodies found in tissue -> cards.ild-patho-12",
+  "No specific treatment, stop smoking, risks multiply -> cards.ild-management-17, cards.ild-complications-11",
+  "One-sided effusion: rule out cancer first -> sum.19-s2-29, cards.ild-complications-10"
+ ],
+ "note": "",
+ "reviewed": true
+}

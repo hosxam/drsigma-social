@@ -1,0 +1,19 @@
+{
+ "no": 281,
+ "lesson": 174,
+ "name": "sugarkey",
+ "title": "He can't keep anything down. Why a teaspoon and not a drip?",
+ "text": "He's one, with vomiting and diarrhoea. The doctor picks up a teaspoon. Not a needle.\nLook at the wall of his gut. Water is pouring out, and salt on its own struggles to get back in.\nBut one door usually still works. Salt and sugar must arrive together, like two keys. Turn both, the door swings, and water follows them through.\nThat's what's in the sachet. Two keys, in the right amounts. Mix it exactly as the packet says. Juice and cola won't do. Too much sugar, too little salt.\nA whole cup may come back up. So, one teaspoon. Five millilitres. Wait five minutes. Another one. Slowly, more.\nStill vomiting it all? In hospital, the same drink can go down a thin tube, through the nose.\nSo who needs the drip? A child who's limp, cold, hard to wake, or breathing fast. That may be shock, and it can't wait for a spoon. Green vomit, or blood? Hospital too.\nFor the rest, the drip was on the spoon all along.",
+ "story": "Hook: a drip bag swings into frame and at 0.4 s a teaspoon knocks it aside with a clink. Toddler of about one on his mother's lap (hijab), tired but awake, blanket. Travel into the small bowel: a wall of cells with finger-like folds, water pouring out into the tube. Side doors for salt alone are jammed. One door with two keyholes: a white salt key and a yellow sugar key arrive together, it swings, blue water drops follow through the wall into a vessel. Score: WATER tank of the child, always visible, falls then climbs one notch per spoon. Clock: 5 ML, 5 MINUTES. Cola and juice bounce off. Card crossed out: PUT IN A DRIP. Thin nose tube shown gently. Red branch: limp, cold hands, SHOCK, vein now; GREEN or BLOOD, hospital. End: spoon lifts again, loop.",
+ "facts": [
+  "Sodium and glucose taken up together, water follows -> cards.gas-patho-19, cards.gas-s4-aud04",
+  "Enterotoxins spare coupled sodium-glucose uptake, basis of ORS -> https://pmc.ncbi.nlm.nih.gov/articles/PMC152597",
+  "5 mL every 5 minutes, increase gradually -> cards.gas-management-04",
+  "Juice, sodas and sports drinks fail; too little sodium, too much carbohydrate -> cards.gas-management-07, https://www.msdmanuals.com/professional/pediatrics/dehydration-and-fluid-therapy-in-children/oral-rehydration-therapy",
+  "NG tube if vomiting persists -> cards.gas-management-11",
+  "Shock: IV bolus -> cards.gas-management-19; signs -> cards.gas-presentation-04",
+  "Green vomit or blood is not simple gastroenteritis -> cards.gas-definition-04"
+ ],
+ "note": "'A door diarrhoea can't close' softened to 'usually still works': viral damage reduces uptake, and one rare inherited disease shuts that door. Independent review: Added mixing exactly as the packet says (wrong strength upsets the salts, cards.gas-patho-06, NHS leaflet); 'may be shock' because fast breathing alone is not proof; nose tube placed in hospital; ending no longer suggests a home-made kitchen mix.",
+ "reviewed": true
+}

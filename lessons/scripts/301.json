@@ -1,0 +1,18 @@
+{
+ "no": 301,
+ "lesson": 194,
+ "name": "luckyslice",
+ "title": "Nobody was hurt. So why report it?",
+ "text": "The wrong drug was in the syringe. The nurse noticed, and threw it away. Nobody was hurt. So what is there to report?\nRewind. Between a mistake and a patient, there are layers. The pharmacy. The label. The double check. Think of them as slices of Swiss cheese. Each one stops things. And each one has holes.\nMost days, a mistake slips through one slice, and hits the next.\nTonight, it slipped through three. Two boxes that look the same, side by side on one shelf. A label, read in a hurry. A check that was skipped. And the last slice? One nurse, who looked twice.\nThat isn't a safe system. That's luck.\nSay nothing, and tomorrow those two boxes are still side by side. And somebody else is tired.\nIt's called a near miss. So report it. Not to find out who. To find out how it got that far.\nThen move the box. Close the hole.\nNothing happened tonight. Write it down, while it's still nothing.",
+ "story": "Hook: a syringe rolls to the edge of a steel tray and a gloved hand catches it at 0.4 s, a hair above a sleeping patient's drip line. Nurse in hijab breathes out. Rewind effect. The world: a hospital corridor crossed by four giant upright slices of cheese labelled PHARMACY, LABEL, CHECK, NURSE, holes drifting slowly. A red dot (the mistake) flies: bounces off, bounces off, then the holes line up and it passes three and stops on the fourth, just short of the bed. Score: SLICES LEFT counter, 4 to 1, always visible. Shelf view: two look-alike boxes touching. Card crossed out: NO HARM, NO REPORT. A second small card WHOSE FAULT? turns into HOW? Report form is filled in, a hand moves one box to another shelf, the hole in that slice closes. End: syringe on the tray again, right drug, loop.",
+ "facts": [
+  "Near miss: did not reach the patient, no injury only by chance -> cards.fev-definition-02",
+  "Layers with holes, harm when they line up -> cards.fev-patho-02",
+  "Look-alike packaging is a latent error -> sum.193-s2-12",
+  "Unreported near miss is a lost lesson -> cards.fev-presentation-04",
+  "Ask how, not who; fix the latent error -> sum.193-s2-13, cards.fev-c21-17",
+  "UAE: Dubai asks for near misses to be reported without fear of blame -> cards.fev-c21-16"
+ ],
+ "note": "",
+ "reviewed": true
+}

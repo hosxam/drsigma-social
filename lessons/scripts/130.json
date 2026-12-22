@@ -1,0 +1,18 @@
+{
+ "no": 130,
+ "lesson": 97,
+ "name": "heavykettle",
+ "title": "She Can't Lift the Kettle. Why Is the Doctor Staring at Her Eyelids?",
+ "text": "She can't lift the kettle. So why is the doctor staring at her eyelids?\nShe's forty eight. First it was the stairs. Then her hair, because her arms won't stay up. It's the big muscles, shoulders and hips. On both sides.\nYou're just unfit, they told her.\nBut look at her lids. Purple, and a little puffy. Now her knuckles. Raised, violet bumps, right over the joints. Being unfit doesn't paint your hands.\nGo under the skin. Her own immune system is attacking the small vessels. The ones that feed the skin, and the ones that feed the muscle. So the muscle gets damaged, and it leaks. The leak is called C.K. You can measure it in her blood.\nSkin and muscle, together. That's dermatomyositis.\nBut don't stop at the name. Ask if she chokes when she swallows. Check her lungs. And look for a cancer, because sometimes one is hiding.\nThen steroids, with a second medicine early.\nThe kettle told you she was weak. Her eyelids told you why.",
+ "story": "Hook: a hand lifts a kettle two centimetres, the arm shakes, the kettle thuds back on the stove at 0.4 s, water slops. Woman of 48 in hijab, tired. Quick beats: stairs with a hand on the rail, brush dropping from raised arms; both shoulders and both hips glow on a body outline. Card crossed out: SHE'S UNFIT. Close on her face: upper lids purplish and slightly puffy on BOTH sides; then knuckles, violet raised bumps over the joints, not between them. Travel under the skin: one small vessel branches to skin and to muscle; immune clumps settle in its wall, both branches dim, muscle fibres fray and leak gold C.K. beads into the blood. Score: C.K. gauge climbing, always visible. Checklist icons: SWALLOW, LUNGS, CANCER. Steroid plus second tablet, gauge falls. End: kettle again, it rises a little, loop.",
+ "facts": [
+  "Can't lift the kettle, eyelids look bruised -> cards.myo-presentation-01",
+  "Symmetric proximal weakness, heliotrope lids, Gottron papules over knuckles, raised CK -> sum.96-s2-01, cards.myo-presentation-02",
+  "Immune complexes deposit in vessels, complement-mediated vasculopathy -> cards.myo-patho-04",
+  "Weak throat muscles, aspiration risk; cancer screening part of work-up -> sum.96-s2-03, cards.myo-diagnosis-08",
+  "Myositis can come with lung scarring; imaging if suspected -> sum.96-s2-04, cards.myo-patho-07",
+  "Prednisone with a second drug early -> sum.96-s2-02"
+ ],
+ "note": "Rule kept. In the lesson the lung link is spelled out for antisynthetase syndrome, a sister myositis, so the script only says 'check her lungs'. Independent review: No change needed.",
+ "reviewed": true
+}

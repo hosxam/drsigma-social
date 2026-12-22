@@ -1,0 +1,19 @@
+{
+ "no": 82,
+ "lesson": 54,
+ "name": "foamleak",
+ "title": "Foam in the toilet, one swollen leg. What's the link?",
+ "text": "There's foam in the toilet, like the top of a cappuccino. And this morning, one calf is bigger than the other. What does his kidney have to do with his leg?\nFoam like that can mean protein. The filter in his kidney should hold it back. His is full of gaps.\nFirst, he loses albumin. It keeps water inside the vessels. So water seeps out, and both legs swell.\nBut something else slips through the same gaps. Antithrombin. The body's own blood thinner. And his liver is making extra clotting proteins.\nLess thinner. More glue. And in the deep vein of one calf, the blood sets.\nSo read the legs. Both swollen? That can be water. One bigger, and sore? Don't just give him a stronger water tablet. Scan that vein, today. If it's a clot, he needs a full dose blood thinner.\nSuddenly short of breath? That's an emergency. A piece may have moved.\nFoam in the toilet. A clot in the calf. It's all one leak.",
+ "story": "Hook: water swirls in a toilet bowl and thick white foam climbs at 0.3 s; cut to two bare calves on a bathroom mat, one clearly bigger. Man in his forties, no blood anywhere. Travel into the kidney filter: a clean mesh wall with widened gaps. Big gold albumin balls roll through, then smaller green antithrombin pieces slip after them. Vessel view: water beads seep out into both ankles. Liver icon sends extra clotting threads downstream. Score: a balance, THINNER falling and GLUE rising, always visible. Deep calf vein: flow slows, threads knit, blood sets around a valve. Card crossed out: IT'S JUST WATER. Ultrasound probe on the bigger calf shows a vein that will not flatten; blood thinner drip starts. Small alarm: arrow from the calf to the lung, BREATHLESS = EMERGENCY. End: foam rises in the bowl again, loop.",
+ "facts": [
+  "Foamy urine, heavy protein loss -> sum.53-s2-01",
+  "Albumin lost, fluid leaks, swelling -> cards.nes-patho-cl1",
+  "Antithrombin III lost in urine plus extra clotting factors -> cards.nes-patho-06, cards.nes-complications-02",
+  "Clots include DVT, PE and renal vein thrombosis -> sum.53-s2-03",
+  "One swollen painful leg points to a clot -> cards.nes-complications-01",
+  "Full anticoagulation for a clot, not routine prevention -> cards.nes-management-11",
+  "DVT is scanned with compression ultrasound -> lesson 139, cards.svb-dia-08"
+ ],
+ "note": "Rule softened: one swollen leg is a clot until a scan says otherwise, not proof of one. Independent review: No change needed.",
+ "reviewed": true
+}

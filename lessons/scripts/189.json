@@ -1,0 +1,18 @@
+{
+ "no": 189,
+ "lesson": 130,
+ "name": "fathersclock",
+ "title": "His father had colon cancer. When should he be checked?",
+ "text": "His father's bowel cancer was found at forty eight. He's thirty seven, and he feels fine. Which of those numbers matters?\nHang two clocks on the wall. One is his. The other one is his father's.\nLook inside the bowel. This cancer usually begins as a polyp. A small bump, that doesn't hurt. It takes years to turn. So there's a gap, and in that gap you can find it, and lift it out.\nFor most people in the U.A.E., the checks start at forty. But this can run in a family, and start early.\nSo read his father's clock. Turn it back ten years. Thirty eight.\nThat's his date. Forty, or ten years before his father's age. Whichever comes first. A camera then, and every five years.\nWait until fifty? He'd be twelve years late.\nAnd several relatives, or a very young one? Ask about a gene test. Some families start even earlier. Bleeding? Don't wait for any clock.\nHis own clock says, you're young. This time, go by his father's.",
+ "story": "Hook: two wall clocks side by side; at 0.3 s the hands of the left one spin backwards and stop with a clunk. Under them a son and a framed photo of his father. Dials show AGE, not hours: father 48, son 37. Travel into a clean pink bowel: a flat lining grows one small bump, which swells slowly in baked steps while a year strip runs; a wire loop lifts it off well before the last step. Score: YEARS LEFT TO FIND IT, a bar between polyp and cancer, always visible. Sign MOST PEOPLE IN THE UAE, 40. Father's dial turns back ten: 48 to 38. Tile: 40, OR TEN YEARS BEFORE. WHICHEVER IS FIRST. Then EVERY 5 YEARS. Cream card crossed out: WAIT UNTIL 50. Family tree with several lit faces: GENE TEST. End: son's dial ticks to 38, camera light on, hands spin back, loop.",
+ "facts": [
+  "Starts as an adenoma, then advanced, then cancer -> cards.scr-c21-08",
+  "First-degree relative under 60: colonoscopy every 5 years from 40 -> cards.scr-definition-08",
+  "UAE: average risk from 40; relative under 60, start at 40 or 10 years before the earliest diagnosis, whichever is first, every 5 years -> MOHAP guideline https://mohap.gov.ae/assets/download/fe68c1de/Colorectal%20guideline.pdf.aspx",
+  "10 years before or 40, whichever is earlier (US Multi-Society Task Force) -> https://pmc.ncbi.nlm.nih.gov/articles/PMC7285652",
+  "Slow change, about 1 to 5% of advanced adenomas a year progress -> sum.129-s2-10",
+  "Young onset and family clusters suggest Lynch, genetic testing -> sum.129-s2-11"
+ ],
+ "note": "Rule made exact. Lesson 130 gives only 'from age 40' and a general start at 45 (US). UAE MOHAP guideline: general start 40, and with a relative under 60 it is 40 or ten years before, whichever is first. Lesson 130 needs that update. REVIEW: text: 'Then a camera, every five years.' -> 'A camera then, and every five years.' (makes clear the first colonoscopy is at that age); text: 'Some families start even earlier.' -> 'Some families start even earlier. Bleeding? Don't wait for any clock.' (safety exception: symptoms need testing now, not at the screening age; UAE start ages re-checked in the MOHAP guideline (3rd edition, 2022)).",
+ "reviewed": true
+}

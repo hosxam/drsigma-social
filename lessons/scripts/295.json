@@ -1,0 +1,17 @@
+{
+ "no": 295,
+ "lesson": 188,
+ "name": "mothersgift",
+ "title": "For Six Months He Was Never Ill. Now He Always Is. What Changed?",
+ "text": "For six months, he never had a fever. Now he's hardly ever without one. What changed?\nIt's the nursery, they say. And often, that's all it is.\nBut go back. Before he was born, his mother sent him a present. Her antibodies. Little hooks, made for germs she had already met. They did the fighting. And everybody thought he was strong.\nA present runs out. After about six months, hers are nearly gone. Now he should be making his own.\nSo visit his factory. The cells that make antibodies are called B cells. To grow up, they need one switch. His is broken. No B cells. No antibodies.\nSo the bacteria walk in. Lungs. Sinuses. Skin. Again, and again.\nLook in his mouth. Tonsils are full of B cells. His are tiny.\nThat isn't the nursery. Measure his antibodies, and count his B cells. It's called X.L.A.\nDonor antibodies can keep the present coming. And no live vaccines.\nHe didn't get weaker. His mother's gift ran out.",
+ "story": "Hook: a laughing baby boy on a play mat, a calendar flips from month 6 to month 7 and a thermometer shoots up at 0.4 s. Card IT'S THE NURSERY, crossed out. Flashback before birth: placenta border, gold Y-shaped antibodies cross from the mother's blood to the baby's. They hook every germ that comes near. Score: ANTIBODIES gauge, gold, always visible, sinking month by month; a healthy baby's gauge in green rises in time, his does not. Travel into bone marrow as a workshop: young B cells queue at one switch marked B.T.K., it sparks and stays off, none come out. Empty yard. Capsuled bacteria stroll in: lungs, sinuses, skin light up in turn. Mouth view: tiny tonsils beside a normal pair. Lab: antibody bars all low, B cell counter shows zero. Donor drip refills the gauge with gold. End: baby laughs on the mat, calendar at month 6, loop.",
+ "facts": [
+  "Boy well until maternal antibody fades at 6 to 12 months, then lung, sinus and skin infections, tiny tonsils -> sum.187-s2-01, cards.ato-presentation-02",
+  "BTK needed for B cells to mature; none mature, no antibodies -> cards.ato-patho-02",
+  "IgG, IgA, IgM low and B cells absent -> cards.ato-diagnosis-02",
+  "Immune globulin replacement from donors; live-virus vaccines contraindicated -> cards.ato-management-02",
+  "Maternal antibody covers the first 6 to 9 months -> cards.ato-definition-05"
+ ],
+ "note": "Rule kept. 'Often that's all it is' added so parents of ordinary nursery colds are not alarmed.",
+ "reviewed": true
+}

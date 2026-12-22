@@ -1,0 +1,20 @@
+{
+ "no": 314,
+ "lesson": 205,
+ "name": "tenthwash",
+ "title": "She knows her hands are clean. So why wash again?",
+ "text": "Her hands are clean. She knows they're clean. So why is she back at the sink?\nIt starts with a thought she never asked for. What if I make my son ill?\nIt frightens her. The fear climbs. She washes. It drops. What a relief.\nAnd that relief is the trap. Her brain takes a note. Washing worked. So next time, it sends her back to the sink. For an hour a day. Often, much more. This is O.C.D.\nPeople say, she just likes things clean. She doesn't.\nHer husband says, they're clean, I promise. He means well. But that's one more wash, made of words.\nSo how does she get out? With a therapist, in small steps. She touches the door handle. And she doesn't wash. The fear climbs. She stays. And it comes down on its own. Her brain takes a new note.\nIt's called exposure and response prevention. A medicine can help too.\nHer hands are clean. The tap is running. And she turns it off.",
+ "story": "Hook: a tap handle snaps open, water hits already spotless hands, 0.3 s; the counter on the mirror flips from 9 to 10. Woman in hijab, thirties, sleeves rolled, small shoes of a child by the door. Travel into the brain: a round track with four stations, THOUGHT, FEAR, WASH, RELIEF, a small light running round; each lap wears the groove deeper. A clerk's notebook (brain) stamps WASHING WORKED. Score: FEAR gauge, always visible, spiking then dropping with each wash. Card crossed out: SHE LIKES THINGS CLEAN. Husband's speech bubble turns into a drop of water and feeds the track. Therapy room: door handle touched, sink stays dry, gauge climbs, holds, then comes down by itself; the light leaves the track, the groove fills. New note stamped. No raw or bleeding skin. End: hand closes the tap, one drip, loop.",
+ "facts": [
+  "Obsessions are unwanted intrusive thoughts, compulsions reduce the distress -> cards.ocd-definition-02",
+  "Most know the fear is not realistic -> cards.ocd-definition-05",
+  "Loop: obsession, anxiety, ritual, relief; relief teaches the ritual -> cards.ocd-patho-02",
+  "An hour a day and often much more -> cards.ocd-diagnosis-02",
+  "Not pleasurable -> cards.ocd-presentation-05",
+  "Reassurance feeds OCD -> lesson 205 header, Traps line",
+  "ERP: face the trigger without the ritual, anxiety diminishes through habituation -> cards.ocd-s1-add02",
+  "SSRI as an option or added when severe -> cards.ocd-management-02"
+ ],
+ "note": "Suicidal thoughts are common in OCD (cards.ocd-complications-02). Left out of the narration as a second idea; worth one line in the caption: ask, and get help.",
+ "reviewed": true
+}

@@ -1,0 +1,18 @@
+{
+ "no": 121,
+ "lesson": 87,
+ "name": "retiredarmy",
+ "title": "He Grew Up With Malaria. Why Did It Nearly Kill Him?",
+ "text": "As a boy, he had malaria so often, his mother called it the usual. So why, at forty, is he in intensive care with it?\nBack then, he had an army. Every mosquito bite kept it in training. It didn't stop the parasite completely. It kept it small.\nThen he moved to Dubai. Ten years, no malaria. And an army with nothing to fight goes home.\nLast month he visited his mother. One bite.\nThe parasite went to the liver, then into his red cells, and burst them. Fever. And nobody was at the gate. Infected cells turn sticky, and block small vessels in the brain.\nHe told everyone, I'm immune. He wasn't. The worst kind can kill in a day.\nSo fever after a malaria country? Test today. And if the first smear is negative? Repeat it, every twelve to twenty four hours, until three are clear.\nNext time, he packs the tablets and the net. Like any tourist.\nHis mother still calls it the usual. It isn't.",
+ "story": "Hook: a suitcase with an airport tag drops onto a bed; at 0.4 s the man beside it folds forward, shivering, thermometer shooting up. Flash back: a boy, one mosquito, and inside his blood a drilled army of guard cells surrounding a few parasites. Calendar runs ten years over a Gulf skyline: guards yawn, hang up helmets, walk out one by one. Score: an ARMY counter falling beside a PARASITES counter, both always visible. The visit home: mosquito bite at dusk, parasites to the LIVER (upper right belly), then into red cells, which swell and burst; empty guard post. Infected cells grow knobs, stick to the wall of a small brain vessel, flow stops. Card crossed out: HE'S IMMUNE. Slides under a microscope: 1 clear, 2 clear, 3 shows a ring inside a red cell; clock 12 TO 24 H. Next trip: net and tablets packed. End: suitcase drops, loop.",
+ "facts": [
+  "Partial immunity only, fades within months to years of leaving -> cards.trv-patho-05, cards.trv-patho-01",
+  "Liver stage then red cells burst, each burst brings fever -> cards.trv-patho-02b, cards.trv-patho-03",
+  "Infected cells stick and block small vessels, brain -> cards.trv-patho-06",
+  "Falciparum can kill within 24 hours -> cards.trv-definition-04",
+  "Test today; repeat every 12 to 24 hours until 3 negative; treat anyway if strongly suspected -> sum.86-s2-01, cards.trv-diagnosis-04",
+  "Nets and preventive tablets -> cards.trv-management-13"
+ ],
+ "note": "Rule kept. The lesson adds that strong suspicion of falciparum is treated even with negative tests; left out for length, worth putting in the caption.",
+ "reviewed": true
+}

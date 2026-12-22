@@ -1,0 +1,19 @@
+{
+ "no": 198,
+ "lesson": 133,
+ "name": "tightstretch",
+ "title": "Two days old and no stool. What did one finger unlock?",
+ "text": "Two days old, and not one dirty nappy. Then the doctor examines him with a finger, and everything comes at once. What did that finger unlock?\nFood doesn't fall through a bowel. It's carried. One piece squeezes, and the next piece lets go. And to let go, a bowel needs nerves.\nBefore he was born, those nerve cells travelled down his gut. But they stopped early. So the last stretch has none. Nobody ever told it to relax. It stays shut.\nAbove it, everything piles up. His belly is tight as a drum. He vomits.\nThe finger held it open, just for a moment.\nSo why not a laxative? Because the stool isn't the problem. The door is.\nTake a tiny piece of the rectum. No nerve cells? It's Hirschsprung disease. A surgeon brings the healthy bowel down.\nGreen vomit? Or fever, with explosive or bloody stools? That's an emergency. Hospital, now.\nMost babies fill a nappy on day one. If day two ends clean, a doctor should ask why.",
+ "story": "Hook: a clean white nappy drops on a changing table, clock spins to DAY 2, and at 0.4 s the belly under the vest swells tight like a drum. Baby calm, wrapped. Travel into the colon: rings of muscle passing a dark ball along, squeeze, let go, squeeze, each ring lit by a small nerve light. Flashback before birth: lights walking down the gut from top to bottom, stopping short of the end. Last stretch dark, narrow, clamped; the bowel ABOVE it wide (the wide part is the healthy one). Score: PRESSURE gauge above the narrow stretch, always visible. Finger seen only as a soft shape opening the narrow part, a gush of air and dark green, off-frame, gauge drops, then it clamps. Card crossed out: GIVE A LAXATIVE. Microscope: wall with no nerve cells. Pull-through in two clean steps. Red card: GREEN VOMIT OR FEVER, HOSPITAL. End: clean nappy, clock, loop.",
+ "facts": [
+  "No meconium by 48 hours, distension, vomiting, empty rectum then explosive gush -> cards.sps-pres-07",
+  "Normal newborns pass meconium within 24 hours -> cards.sps-def-03",
+  "Neural crest cells fail to migrate down the gut; no relaxation; healthy bowel above dilates -> cards.sps-patho-09",
+  "Rectal biopsy proves it -> sum.132-s2-05, cards.sps-dx-13",
+  "Surgery brings normally innervated bowel down -> sum.132-s2-06",
+  "Enterocolitis: fever, swollen belly, explosive or bloody diarrhoea, life-threatening -> sum.132-s2-07",
+  "Laxative does not address a segment that cannot relax: follows from cards.sps-def-03 (basic physiology)"
+ ],
+ "note": "Review: green vomit added to the emergency line (bile, blocked bowel, cards.sps-s2-aud01), and a swollen belly is no longer needed for it to count; 'somebody' made 'a doctor'. Red card in story matched.",
+ "reviewed": true
+}

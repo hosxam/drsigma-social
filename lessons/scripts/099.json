@@ -1,0 +1,20 @@
+{
+ "no": 99,
+ "lesson": 70,
+ "name": "stickyrope",
+ "title": "Her platelets are almost gone. Why can more platelets harm her?",
+ "text": "She's forty, she's confused, and her platelets are almost gone. Someone reaches for a bag of new ones. The doctor says, put it back.\nWhy? Because hers aren't lost. They're stuck.\nHer blood makes a long, sticky rope. Normally, an enzyme cuts it into short pieces, like a pair of scissors. But her own immune system has blocked the scissors.\nSo the rope stays long. Platelets catch on it, and pile up into tiny clots. In the brain, that's the confusion. And red cells get sliced, as they squeeze past.\nThat's where her platelets went. Pour in more, and you may be feeding the rope.\nIt's called T.T.P. Low platelets, and broken red cells under the microscope. That's enough to act. Don't wait for the enzyme result.\nTonight, she needs plasma exchange. Her plasma comes out, with whatever is blocking the scissors. Healthy plasma goes in, with scissors that work.\nUnless she's bleeding, the bag stays on the shelf.\nHer body never stopped making platelets. It was short of scissors.",
+ "story": "Hook: a hand swings a yellow platelet bag onto a drip stand and at 0.4 s another hand lifts it off again. Woman of forty in hijab on the bed, dazed. Travel into a very small vessel: a long glistening rope anchored to the wall waves in the stream. Flashback: a scissor-shaped enzyme snips it short. Now Y-shaped antibodies sit on the blades. Platelets (small pale discs) snag along the rope and pile into a clot; red discs squeeze past and split into helmet-shaped fragments, clean, no gore. Brain map: small lights dim. Score: PLATELETS counter falling while CLOTS climbs, always visible. Card crossed out: TOP HER UP. Microscope circle: fragments. Exchange machine: cloudy plasma out, clear plasma with free scissors in; rope is cut, platelets float free, counter climbs. End: bag on the shelf, hand reaches, loop.",
+ "facts": [
+  "ADAMTS13 cuts VWF; without it, long sticky strings -> cards.plt-patho-09",
+  "Under 10%: platelets caught in micro-clots, red cells sliced -> cards.plt-patho-10",
+  "Most adult cases immune -> cards.plt-definition-10",
+  "Confusion; full set rarely present, low platelets plus fragments enough -> cards.plt-presentation-10, cards.plt-presentation-13",
+  "Do not wait for ADAMTS13 -> cards.plt-diagnosis-13",
+  "Urgent plasma exchange, then steroids and rituximab -> sum.69-s2-10, cards.plt-management-21",
+  "Exchange removes harmful proteins and supplies the enzyme -> https://medlineplus.gov/ency/article/000552.htm",
+  "No prophylactic platelets if not bleeding, effect unclear with risk -> cards.plt-management-24"
+ ],
+ "note": "Harm from platelets is unproven: the lesson says effect unclear and carries risk, so the script says 'you may be feeding the rope' and keeps the bleeding exception. 'Short of platelets' in the last line means production, not the count. Review: last line contradicted 'her platelets are almost gone'; now says production is not the problem.",
+ "reviewed": true
+}

@@ -1,0 +1,20 @@
+{
+ "no": 223,
+ "lesson": 147,
+ "name": "healedshut",
+ "title": "Her pain went away. Why can't she get pregnant?",
+ "text": "Two years ago, her belly hurt for a week, and then it stopped. Now she's trying for a baby, and nothing happens. What did that pain leave behind?\nIt started at the neck of the womb. An infection, so quiet she hardly noticed. Then the germs climbed. Through the womb, and into the tubes.\nInside, a tube is narrow, and soft as velvet. That's the egg's road. Now the walls are raw. And they heal with scar. Sometimes, they stick together.\nThe pain fades. She thinks it's over. But the road is closed. Or half closed, so a pregnancy can get stuck in the tube.\nAntibiotics kill germs. They can't undo a scar.\nLow belly pain, tender when she's examined, and nothing else explains it? Treat it now. Even if the swab is negative. Three antibiotics, and finish them all. Her partner needs treatment too.\nPregnant, vomiting, or a high fever? That's a hospital bed.\nThe pain went away by itself. The scar won't. So don't wait for it to pass.",
+ "story": "Hook: a calendar page tears off, pain line on it goes flat, tick, and at 0.4 s a small door inside a tunnel swings shut. Woman in hijab at a table, pregnancy test, one line, dignified. Clean cutaway: cervix at the bottom, womb, two tubes curving out to the ovaries. Mixed germs climb from the cervix, through the womb, into both tubes. Inside the tube: velvet folds with tiny hairs sweeping an egg toward the womb. Germs arrive, folds redden, hairs drop off, opposite walls touch and stick in baked steps. Score: TUBE OPEN gauge, always visible, falling while a PAIN line also falls. Egg rolls up to a wall; second tube half open, dot stuck (label: TOO NARROW). Card crossed out: THE PAIN WENT, ALL DONE. Rewind: three medicines arrive early, walls stay apart; second glass of water for the partner. End: calendar page tears, loop.",
+ "facts": [
+  "PID: infection climbing from the cervix to the upper tract -> cards.sti-definition-06, cards.sti-patho-02",
+  "Chlamydia is often silent -> cards.sti-presentation-06",
+  "Scarring of the tubes causes infertility or ectopic pregnancy; treat on suspicion -> cards.sti-c21-13",
+  "Symptoms can fade before the infection is cured; treatment cannot undo damage; finish the course -> https://cdc.gov/pid/about/",
+  "Pain plus one tenderness sign, nothing else fits: treat; negative swab does not rule it out -> sum.146-s2-17",
+  "Ceftriaxone, doxycycline, metronidazole -> cards.sti-management-23",
+  "Partners treated -> https://www.cdc.gov/std/treatment-guidelines/pid.htm",
+  "Admit: pregnancy, severe illness, vomiting, fever above 38.5 -> cards.sti-s4-add04, https://www.cdc.gov/std/treatment-guidelines/pid.htm"
+ ],
+ "note": "Hook changed from 'her infection cleared' to 'the pain stopped': symptoms can fade while the infection goes on. Scarring is a risk, not certain, so 'sometimes' and 'can' stay in. Independent review: No change needed.",
+ "reviewed": true
+}

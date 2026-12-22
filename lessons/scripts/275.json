@@ -1,0 +1,19 @@
+{
+ "no": 275,
+ "lesson": 171,
+ "name": "drumskin",
+ "title": "His Ear Hurts. Why Did the Doctor Say No Antibiotic Tonight?",
+ "text": "Midnight. He's five, he's crying, and he's holding his ear. So why does the doctor leave the antibiotic in the drawer?\nBehind the eardrum there's a little room, full of air. One narrow tube drains it, into the back of the nose.\nThen he caught a cold. The tube swelled shut. Fluid filled the room, and germs moved in. Now the drum is stretched tight. That's the pain.\nBut his defences are already inside. They clear the germs. The tube opens. The room drains. For most children, that takes about three days, with no antibiotic.\nThe pain can't wait that long. So treat it first. Paracetamol or ibuprofen, at the right dose for his weight.\nAnd some children do need the antibiotic now. Under two. A running ear. Very unwell. Or a high fever that won't go.\nNot better in three days, or getting worse? Then he starts it.\nBut a swelling behind the ear? Straight to hospital.\nBy Friday, he's asleep by nine. The antibiotic is still in the drawer.",
+ "story": "Hook: a bedroom clock hits 12:00, a small boy sits bolt upright and clamps a hand over his ear at 0.3 s; a drawer with a medicine bottle slides shut. Travel down the ear canal, through the drum, into a small air-filled room with three tiny bones and a narrow tube at the bottom running to the back of the nose. A cold: the tube lining swells shut, fluid rises, germs multiply, the drum bulges OUTWARD towards the canal. Score: DRUM PRESSURE gauge, always visible. White cells pour in, germs fade, tube reopens, level falls; calendar ticks DAY 1, 2, 3. Card crossed out: ANTIBIOTICS NOW. Weight-marked syringe: PAIN RELIEF FIRST. Four icon doors: UNDER 2, RUNNING EAR, VERY UNWELL, FEVER THAT STAYS, each opening the drawer. Red panel: swelling BEHIND the ear, hospital. End: boy asleep, drawer closed, clock rolls to midnight, loop.",
+ "facts": [
+  "Middle ear is the air space behind the drum; AOM after a cold, bulging drum with fluid -> cards.ent-s0-add01, sum.170-s2-05",
+  "A virus usually starts it, bacteria follow -> cards.ent-patho-02",
+  "Swollen tube to the back of the nose traps fluid -> basic physiology (Eustachian tube)",
+  "Self-limiting, about 3 days, most better within 3 days without antibiotics; paracetamol or ibuprofen dosed by age or weight -> https://www.nice.org.uk/guidance/ng91/chapter/recommendations",
+  "UAE 2024: 6 months to 2 years antibiotics for all; from 2, discharge or severe disease antibiotics, mild may be observed -> cards.ent-management-27",
+  "Severe: toxic, 39 or more for 48 hours, pain over 48 hours; back-up prescription if not better within 3 days or worse -> cards.ent-management-30",
+  "Swelling behind the ear means mastoiditis, IV antibiotic -> sum.170-s2-07, sum.170-s2-22"
+ ],
+ "note": "Rule kept but the child is set at five, because UAE 2024 guidance gives every child from 6 months to 2 years an antibiotic. From age 2, observing a mild case is an option beside antibiotics, not the only right answer.",
+ "reviewed": true
+}

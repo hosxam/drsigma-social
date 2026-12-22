@@ -1,0 +1,18 @@
+{
+ "no": 76,
+ "lesson": 48,
+ "name": "shyneedle",
+ "title": "High at the clinic, normal at home. Which reading is lying?",
+ "text": "At the clinic, his blood pressure is high. At home on the sofa, it's normal. Which one is lying?\nA white coat walks in. His brain takes it as a small threat, and lets out some adrenaline. The heart beats harder. The small vessels tighten. And the needle climbs.\nAt home, the needle comes down.\nSo the reading was true. It was just two minutes of his life.\nWhy give him a label, and a daily tablet, for that?\nIt can also happen the other way round. Calm at the clinic, high everywhere else. Easy to miss, and just as real.\nSo send a cuff home with him. One that measures all day, and through the night. Or his own, over several days.\nHigh out there too? It's real. Treat it. Normal? Healthy habits, and keep checking. On tablets already? Don't stop them yourself.\nBut don't wait on one eighty or more with chest pain, confusion, or bad eyesight. That's hospital, now.\nNeither one lied. Only one was the whole day.",
+ "story": "Hook: a clinic door swings open, a white coat steps in and at 0.4 s the needle of a big round gauge jumps. Man of fifty on the couch, sleeve up. Split view: clinic room and his living room, same man, same arm, same gauge. Travel into his chest: adrenaline sparks from above the kidneys, heart beats harder, small arteries tighten; coat leaves, all relax. Score: the round gauge, always visible, needle up in the clinic and down on the sofa. Card crossed out: LABEL HIM FOR LIFE. Mirror case: a woman in hijab, calm needle at the clinic, high needle at her desk, traffic and kitchen. A small cuff goes home; a day and night curve draws itself with dots every 15 to 30 minutes by day. Red card: 180 PLUS SYMPTOMS, HOSPITAL. End: the clinic door opens again, loop.",
+ "facts": [
+  "White-coat: high in clinic, normal outside -> cards.hpe-def-cl1",
+  "Masked: normal in clinic, high outside, risk like sustained -> cards.hpe-def-cl2, sum.47-s2-10",
+  "Confirm with ABPM or home BP -> cards.hpe-dx-04, cards.hpe-dx-09, cards.hpe-dx-cl1",
+  "White-coat: lifestyle, follow-up, repeat checks, drugs not routine -> sum.47-s2-06",
+  "180/120 plus organ signs: same-day specialist assessment -> cards.hpe-pres-cl3",
+  "Adrenaline raises heart output and vessel tone -> basic physiology"
+ ],
+ "note": "Office 160/100 or more is treated promptly while confirming (cards.hpe-dx-04); left out for length, worth a line in the caption. Retinal damage is spoken as 'bad eyesight'. Independent review: Added: people already on tablets must not stop them because home readings are normal (white-coat hypertension applies to untreated people, cards.hpe-def-cl1). Trimmed two lines for room.",
+ "reviewed": true
+}

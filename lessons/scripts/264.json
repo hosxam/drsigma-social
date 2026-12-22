@@ -1,0 +1,16 @@
+{
+ "no": 264,
+ "lesson": 165,
+ "name": "lowtide",
+ "title": "Her epidural worked. Why did the baby's heart slow down?",
+ "text": "Her pain is finally gone. She smiles. And ten minutes later, her baby's heart slows down. What happened?\nAn epidural numbs the nerves that carry pain. But other nerves run beside them. Those keep her blood vessels tight. They've gone quiet too.\nSo the vessels in her legs relax, and blood settles there, like a tide going out. Less comes back to her heart. Her pressure falls.\nAnd if she's flat on her back, the heavy womb leans on the big vein.\nThe placenta has no pump of its own. It lives on her pressure. When that drops, the baby feels it.\nIs the cord trapped? It could be. But she's pale, she feels sick, and she's just had a dose. Check her pressure.\nIt's low? Turn her onto her left side. Run in fluids. And call the anaesthetist, who can give a medicine that tightens those vessels.\nNo recovery? Get the obstetrician, now.\nThe tide comes back in. The little heart picks up. And she still has no pain.",
+ "story": "Hook: a woman in hijab on a labour bed breathes out and smiles, and at 0.4 s the baby's heart line beside her dips. Travel down the spine to the lower back: a thin catheter outside the spinal sac, clear drops bathing two kinds of nerve threads, pain threads (gold) and vessel threads (blue). Both go dim. Cutaway of leg vessels: walls relax, blood pools like a tide. She lies flat: the womb presses the big vein, which lies on the RIGHT of the spine, so turning LEFT lifts the womb off it. Placenta pool level sinks. Score: her PRESSURE bar and the baby's heart trace, always linked. Card crossed out: IT MUST BE THE CORD. She turns left, drip runs, anaesthetist's syringe, vessels tighten, pool refills, trace rises. End: she breathes out and smiles, loop.",
+ "facts": [
+  "Pale, nauseated, trace dip ten minutes after a top-up -> cards.lab-complications-01, sum.164-s2-24",
+  "Block and lying flat lower pressure and cut placental flow -> sum.164-s2-24, cards.lab-patho-08",
+  "Vasodilation after epidural, womb compresses great vessels when supine, vasopressor (ephedrine) treats it -> https://www.aafp.org/pubs/afp/issues/1998/1115/p1785.html",
+  "Left lateral, IV fluids, anaesthetist -> sum.164-s2-25, cards.lab-complications-02"
+ ],
+ "note": "Rule in the lesson is left side, fluids, call the anaesthetist. The vasopressor is therefore given as the anaesthetist's step. The cord is not dismissed, only checked against timing and pressure.",
+ "reviewed": true
+}

@@ -1,0 +1,18 @@
+{
+ "no": 252,
+ "lesson": 158,
+ "name": "brokenbridge",
+ "title": "She Feels Fine. Why Is Her Baby's Heart So Slow?",
+ "text": "Sixty beats a minute. Fine for her. But this is her baby's heart. Who is slowing it down?\nIn the womb, it should beat at least a hundred and ten. The midwife checks the mother's pulse. He kicks. Still sixty.\nIs he asleep? Sleep doesn't slow a heart this much.\nLook inside it. Every beat starts as a spark, at the top. It crosses one small bridge, to the big pumping rooms below.\nNow the placenta. A mother's antibodies cross it, to protect him. But one of hers has the wrong target. It's called anti Ro. It can inflame that bridge, and scar it. So the spark stops there. And the rooms below beat alone, slowly.\nShe feels well. Many of these mothers do.\nSo call the obstetric team at once. If it stays slow and steady, a specialist scan, the same day. And test her blood for anti Ro.\nAlready carry it? Most babies are fine. They're checked early, from week sixteen.\nSixty. He was never asleep. It was the bridge.",
+ "story": "Hook: a hand-held doppler touches a pregnant belly and a big number slams in at 0.3 s: 60, with one slow thud. Woman in hijab, relaxed. Travel to the fetal heart, four chambers in correct position: spark at the top of the right atrium, one narrow bridge (the A.V. node) in the middle, wide pumping ventricles below. Normal run: spark crosses, quick beats, 140. Then the placenta: Y shaped antibodies cross, most of them green and kind, one kind orange, settling on the bridge. Baked steps: bridge glows, swells, turns to pale scar. Sparks pile up on top, ventricles beat on their own slow drum. Score: BEATS A MINUTE, always visible, stuck at 60 even while he kicks. Cream card crossed out: THE BABY IS ASLEEP. Specialist ultrasound the SAME DAY, blood tube labelled ANTI RO. End: doppler touches the belly, loop.",
+ "facts": [
+  "Anti-Ro is IgG, crosses the placenta, reaches conduction tissue, heart block -> cards.med-patho-09",
+  "Whether or not the mother has SLE -> sum.157-s2-28",
+  "Slow fixed fetal heart in a well mother -> cards.med-complications-09",
+  "Rates about 40 to 90, inflammation and scarring, only about a third of mothers have a known autoimmune disease, 2 to 5% of antibody-positive pregnancies affected -> https://pmc.ncbi.nlm.nih.gov/articles/PMC6474813",
+  "Lower limit of normal fetal heart rate 110 -> standard obstetric physiology",
+  "Serial fetal echo weeks 16 to 26 in at-risk pregnancy -> sum.157-s2-29"
+ ],
+ "note": "Rule kept, with a same day specialist scan added, since a slow fetal heart has other urgent causes, and reassurance for women who already know they carry the antibody. Treatment left out: dexamethasone is only for first or second degree block. Review: safety: a fetal rate of 60 needs immediate obstetric review, and the mother's pulse must be excluded first (https://rightdecisions.scot.nhs.uk/media/lskn45zq/acute-fetal-bradycardia.pdf); waiting was wrong. Same-day scan is for the steady slow rate.",
+ "reviewed": true
+}

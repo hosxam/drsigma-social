@@ -1,0 +1,18 @@
+{
+ "no": 87,
+ "lesson": 57,
+ "name": "rooftank",
+ "title": "Why Won't His Thyroid Tablet Work Today?",
+ "text": "He took his first thyroid tablet at breakfast. It's dinner time, and his hands still shake. Did it fail?\nThink of the water tank on a roof. Close the pipe that fills it, and the taps downstairs keep running. The tank is full.\nHis thyroid is that tank. It keeps weeks of hormone in store. The tablet, carbimazole, closes the pipe. But the old stock still trickles out. So his heart still races.\nWould a double dose help tonight? No. It can't empty the tank.\nWhat he needs today is a beta blocker as well. It doesn't touch the thyroid. It stands at the heart, and blocks the signal to race. If he has asthma, he must say so first.\nThe first tablet needs time. One to three weeks to feel it. Up to two months for all of it.\nOne warning about carbimazole. A fever, or sore throat? Stop it, and get a blood count that day.\nBy bedtime, his hands are still. The tank isn't empty. It's just quieter downstairs.",
+ "story": "Hook: a man at a dinner table lifts a glass of tea and it rattles on its saucer at 0.3 s; an empty tablet blister sits beside it. Pull up to the roof of his building: a big water tank, inlet pipe, outlet down to the taps. Cut to the thyroid, butterfly shape low in the front of the neck, follicles filled with golden stored hormone. Steps: tablets shut the inlet, no new gold is made, yet the stored gold keeps dripping into a vessel and on to the heart. Score: STORE gauge falling very slowly over a flipping calendar, and a HEART RATE number. Cream card crossed out: DOUBLE THE DOSE. Beta blocker shields slot onto the heart's receptors, rate drops while the STORE gauge does not move. Thermometer and throat icon, tablet stopped, blood tube TODAY. End: still hands lift the glass, morning tablet again, loop.",
+ "facts": [
+  "Carbimazole blocks thyroid peroxidase, so no new hormone is made; it takes weeks -> cards.hyt-management-07, cards.hyt-management-01",
+  "Hormone is stored in the gland's follicles -> https://www.msdmanuals.com/professional/endocrine-and-metabolic-disorders/thyroid-disorders/overview-of-thyroid-function, https://www.endotext.org/wp-content/uploads/pdfs/thyroid-hormone-synthesis-and-secretion.pdf (stored pool turns over about 1% a day)",
+  "Feel better in 1 to 3 weeks, full effect 1 to 2 months -> https://www.nhs.uk/medicines/carbimazole/common-questions-about-carbimazole/",
+  "Beta-blocker now, fast, does not touch the gland or the hormone level -> cards.hyt-management-04, cards.hyt-patho-cl3",
+  "Asthma: avoid in general, cardioselective preferred -> cards.hyt-management-06",
+  "Fever or sore throat: stop the drug, full blood count now -> cards.hyt-complications-04"
+ ],
+ "note": "Rule wording fixed: the antithyroid drug starts today too, only its effect comes later. Added the asthma and sore throat warnings. Assumes Graves type overproduction, not thyroiditis, where carbimazole is not used.",
+ "reviewed": true
+}

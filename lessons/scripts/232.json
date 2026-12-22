@@ -1,0 +1,17 @@
+{
+ "no": 232,
+ "lesson": 150,
+ "name": "paperwolf",
+ "title": "He's eleven, and he has no cervix. Why this vaccine?",
+ "text": "He's eleven, and he's getting the vaccine against cervical cancer. He doesn't have a cervix. Is it a mix up?\nNo. The vaccine doesn't fight a cancer. It fights a virus, called H.P.V. Usually, the body clears it in a year or two. But if it stays, over many years, it can turn a healthy cell into a cancer. In the cervix. And in the throat, in men too.\nNow look inside the syringe. Those little balls wear the same coat as the virus. But they're empty. Nothing in there can infect him.\nHis immune system doesn't care. It studies the coat, and builds antibodies to fit.\nYears later, the real one turns up. And the antibodies grab it, before it gets into a cell.\nBut they can't throw out a virus that has already moved in. So you go early. In Dubai, from the age of nine. Girls, and boys.\nThe vaccine doesn't cover every type. So women still need their screening later.\nIt's no mix up. He's right on time.",
+ "story": "Hook: a school nurse in hijab ticks a list, a boy of eleven rolls up his sleeve, and at 0.4 s a plaster slaps on; his eyebrow goes up. Travel into the syringe: a crowd of round studded shells. One opens like a lantern: empty, no strand inside. In the arm tissue an immune cell turns a shell in its hands, copies the studs, and Y-shaped antibodies roll out that fit them exactly. Calendar pages fly. The real virus arrives, same coat but with a coiled strand inside; antibodies cover every stud and it bumps harmlessly off the cell row. Contrast panel: a virus already inside a cell, antibodies stuck outside. Score: ANTIBODY bar filling before a marker REAL VIRUS ARRIVES. Card crossed out: IT'S FOR WOMEN ONLY. Icons: girl and boy, FROM NINE; later, SCREENING STILL NEEDED. End: nurse calls the next name, loop.",
+ "facts": [
+  "Persistent HPV causes cervical cancer; most infections clear in a year or two; also throat -> cards.cvx-patho-02, 06, sum.149-s2-07",
+  "Cancer takes 15 to 20 years -> cards.cvx-c21-05",
+  "Empty virus-like particles without DNA, not infectious; antibodies bind the virus; not every type covered, screening still needed -> https://www.cancer.gov/about-cancer/causes-prevention/risk/infectious-agents/hpv-vaccine-fact-sheet",
+  "Works best before exposure, does not treat existing infection -> https://www.cdc.gov/hpv/hcp/vaccination-considerations/index.html, sum.149-s2-06",
+  "Dubai 2024: males and females from age 9 -> lesson 212, sum.211-s2-09"
+ ],
+ "note": "Lesson 150 names girls only; the boys part rests on the Dubai 2024 line in lesson 212 and CDC. REVIEW: text: 'Women still need their screening later. It doesn't cover every type.' -> 'The vaccine doesn't cover every type. So women still need their screening later.' ('It' sounded like the screening).",
+ "reviewed": true
+}

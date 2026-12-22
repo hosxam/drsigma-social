@@ -1,0 +1,18 @@
+{
+ "no": 34,
+ "lesson": 7,
+ "name": "thumbhose",
+ "title": "His Heart Murmur Got Quieter. Why Is That Worse?",
+ "text": "For years, every doctor heard the same loud whoosh in his chest. Today it's a whisper. So why is nobody smiling?\nHe's seventy eight. The door out of his heart has gone stiff and chalky. With every beat, blood is forced through a slit. Fast, rough blood makes noise. That's the whoosh. Doctors call it a murmur.\nBut the noise needs two things. A narrow door, and a strong push.\nFor years, the muscle pushed harder. Now it's worn out, and each beat sends less blood through. Less blood, less noise.\nThe door didn't heal. The push got weak.\nSo your ears can't grade this. An ultrasound can. It measures how fast the blood shoots through, and how small the gap is.\nAnd ask about the stairs. Out of breath? Chest pain? Nearly fainted? Then don't put him on a treadmill to make sure. A very tight valve, with symptoms, needs replacing.\nThe loud heart was still fighting. This one is whispering. Lean in.",
+ "story": "Hook: a stethoscope lands on an old man's chest and a big sound wave bursts out, then in 0.4 s shrinks to a thin ripple. Travel into the left ventricle, cut-away: aortic valve at its exit, three leaflets crusted with chalk, opening only to a slit; the aorta goes up beyond it. Red cells squeeze through as a bright jet, spinning into eddies that throw off sound rings. Steps: wall thickens over years (calendar flips), jet loud; then the wall tires and squeezes weakly, fewer cells pass, eddies fade, while the slit stays exactly the same size. Score: two gauges always visible, PUSH falling and GAP not changing. Cream card crossed out: QUIET MEANS MILD. Ultrasound probe on the chest, jet lights up with a speed needle. Stairs scene, he stops, hand on the rail. New valve opens wide. End: stethoscope lands again, loud wave, loop.",
+ "facts": [
+  "Stiff calcified valve, harsh ejection murmur, older patient -> sum.6-s2-01",
+  "Murmur gets softer as the ventricle fails; loudness does not grade severity -> sum.6-s2-02, cards.vhd-definition-10",
+  "Turbulent flow makes the sound, less flow makes less; ventricle thickens under pressure load -> basic physiology",
+  "Echo with Doppler measures jet speed, gradient and valve area -> cards.vhd-diagnosis-05",
+  "Syncope, angina, breathlessness; never a treadmill in symptomatic AS -> cards.vhd-presentation-02, sum.6-s2-02",
+  "Severe plus symptoms = new valve, chosen by the Heart Team -> lesson summary line 5"
+ ],
+ "note": "The planned picture had the valve closing until the jet falls silent. Wrong cause: the murmur fades because the ventricle fails and flow drops, the valve is no tighter. Script and storyboard show the push fading. A soft murmur is often just mild disease, so the script says ears cannot grade it, not that quiet means severe.",
+ "reviewed": true
+}

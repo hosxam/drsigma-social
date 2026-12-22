@@ -1,0 +1,17 @@
+{
+ "no": 195,
+ "lesson": 132,
+ "name": "lowpuddle",
+ "title": "His scar is perfect. So where is the infection?",
+ "text": "The surgeon is proud of this scar. It's clean, dry, and closed. So why is he burning up again, ten days later?\nHis appendix had burst. They took it out. But a few germs stayed behind.\nNow, where does spilled water go? To the lowest place it can find. In his belly, that's the pelvis. A little dirty fluid settled there, in a pocket against the bowel. So his body built a wall around it. And inside that wall, pus.\nNothing shows on the skin. But the pocket presses on his rectum. So he keeps running to the toilet.\nHis family thinks it's something he ate. The ward stares at the wound. And the wound is innocent.\nLook underneath. A C.T. scan, belly and pelvis. Antibiotics alone rarely clear it. Pus needs a way out. Often, a thin drain.\nHome after surgery, and the fever comes back? Don't wait for the scar to turn red. Go back in, today.\nThe surgeon can still be proud. The trouble was one floor down.",
+ "story": "Hook: a plaster is whipped off a neat pale line on the lower right belly, green tick, and at 0.4 s the thermometer beside it shoots up red. Man, thirties, hospital gown, modest framing. Calendar: DAY 10. Travel through the skin: layers clean, scar healed. Below, side view of the belly (head left, pelvis low): a few drops with germs run down between bowel loops and settle in the deep pocket between bladder and rectum. Wall grows round it in baked steps, cream pus inside, pocket presses back on the rectum, rectum twitches. Score: FEVER gauge, always visible. Toilet door swings twice. Cards crossed out: IT'S THE WOUND, SOMETHING HE ATE. CT ring slides over, pocket lights up. Thin drain enters under scan guidance, pus empties, wall collapses, gauge falls. End: the same perfect scar, plaster goes back on, loop.",
+ "facts": [
+  "Day 10 after perforated appendicitis: fever, pelvic ache, loose stools, perfect wound -> cards.sab-complications-01",
+  "Pus collects in the pelvis; pouch of Douglas abscess presses on rectum and sigmoid, diarrhoea -> cards.sab-complications-02",
+  "Abscess forms when infection walls itself off -> cards.sab-c21-03",
+  "Clean wound does not rule it out; CT abdomen and pelvis -> sum.131-s2-21, cards.sab-complications-12",
+  "Image-guided drainage plus antibiotics; antibiotics alone not curative -> cards.sab-management-24, cards.sab-complications-06"
+ ],
+ "note": "In a man the pocket is between bladder and rectum (rectovesical); 'pouch of Douglas' is the female name, so the script only says 'pocket'. CT is with contrast; show it on screen. Lesson also says abscesses may take 2 to 3 weeks to show. Independent review: 'Go in' was unclear; now 'Go back in, today'.",
+ "reviewed": true
+}

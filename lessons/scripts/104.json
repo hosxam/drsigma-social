@@ -1,0 +1,19 @@
+{
+ "no": 104,
+ "lesson": 75,
+ "name": "risingface",
+ "title": "His Face Is Swollen. Why Is the Doctor Looking at His Chest?",
+ "text": "His collar feels tight, and his face is puffy when he wakes. No itch. No rash. So why does the doctor want to see his chest?\nEverything from the face, the neck, and the arms drains through one big vein, behind the breastbone. Its wall is soft.\nRight beside it, in the lung, a tumour has been growing. It leans on the vein, and flattens it.\nThe arteries keep sending blood up. It just can't get back down. So his neck veins stand up. His face fills. And lying flat makes it worse. That's why mornings are bad.\nAn allergy tablet won't touch it. Allergy doesn't fill the neck veins.\nSo sit him up, and scan the chest. If he's stable, take a sample before treating, because each tumour is treated differently. It isn't always cancer. A clot around an old line or a pacemaker wire can do it.\nNoisy breathing, confusion, or fainting? Emergency. A stent can open the vein.\nThe flood was upstairs. The blocked pipe was one floor down.",
+ "story": "Hook: a man of sixty in a bathroom mirror pulls at his shirt collar and the button pings off at 0.4 s; his face is puffy, neck veins stand up. Travel down through the neck: veins from head and both arms join into one large vein on the RIGHT side of the upper chest, running down to the right atrium. Beside it a grey lump in the right lung grows and leans; the soft vein flattens to a slit. Bright arterial blood keeps going up, dark blood queues. Score: HEAD PRESSURE bar, always visible, rising when he lies down, falling when he sits. Thin detour veins appear over the chest skin. Card crossed out: IT'S AN ALLERGY. Contrast scan slice, then a small sample needle. Red branch: noisy breathing, stent opens like a spring, queue drains. End: mirror, collar, loop.",
+ "facts": [
+  "SVC drains head, neck, arms; tumour squeezes it, pressure upstream climbs -> cards.lca-definition-11, cards.lca-patho-05",
+  "Swollen face, distended neck veins, worse lying flat -> cards.lca-presentation-09, cards.lca-presentation-10",
+  "Venous drainage problem -> cards.lca-patho-09",
+  "Contrast CT; tissue first if not life-threatening -> cards.lca-diagnosis-20, sum.74-s2-10",
+  "Sit him up -> cards.lca-management-20b",
+  "Lines, pacemaker leads and clots also cause it -> cards.lca-definition-11b",
+  "Stridor, confusion, fainting: emergency, urgent stent -> cards.lca-presentation-10, cards.lca-management-21a"
+ ],
+ "note": "",
+ "reviewed": true
+}

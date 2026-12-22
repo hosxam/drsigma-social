@@ -1,0 +1,18 @@
+{
+ "no": 174,
+ "lesson": 123,
+ "name": "cutstalk",
+ "title": "Broken bones heal. So why is the surgeon replacing this one?",
+ "text": "Broken bones knit back together. So why is the surgeon about to throw this one away?\nShe's eighty one. She missed the last step. Now one leg is shorter, and the foot points out. It's her hip.\nThe thigh bone has a round head, sitting on a neck. Like a cherry on its stalk. And almost everything that cherry drinks, comes up along the stalk.\nThe break went through the neck. The two halves slid apart. And the little arteries on it tore.\nYou could screw it back. On the X-ray, it would look lovely. But bone needs blood. The head can die, and cave in.\nSo at her age, don't gamble. Give her a new one. Today, or tomorrow.\nAt thirty, it's different. You fix it early, to save her own.\nAnd if the break is below the neck? The head keeps its blood. That one, you can fix.\nClean X-ray, but she still can't stand? Ask for an M.R.I.\nBroken bones do knit. But somebody has to feed them.",
+ "story": "Hook: a cane skids off the last stair, clack, and at 0.4 s a dark crack snaps across an X-ray of the hip. Woman, eighties, hijab, on a chair at the foot of the stairs, calm, leg shorter and foot turned OUT. Travel into the hip: ball in its socket, neck, two bony bumps below. Red arteries start at the base of the neck and climb along its surface into the ball. Crack runs through the neck, halves slide, small arteries snap shut (no spray), the ball fades from pink to grey. Score: BLOOD TO THE HEAD gauge, always visible, dropping. Screws go in, X-ray looks perfect, calendar flips, grey ball dents and caves. Card crossed out: A BONE ALWAYS HEALS. Metal head and cement slide in, clock ONE DAY. Split: age 30 fixed early; lower break, arteries intact, screw holds. End: cane on the last stair, loop.",
+ "facts": [
+  "Elderly, cannot walk, leg short and externally rotated -> sum.122-s2-05",
+  "Retinacular arteries on the neck are the main supply; lost far more often in displaced breaks -> https://link.springer.com/article/10.1007/s11999-017-5318-5/fulltext.html",
+  "Displaced neck fracture cuts supply, head can die and collapse -> cards.so1-patho-02, cards.so1-complications-04",
+  "Older adult: cemented replacement, day of or day after admission; young adult: fix early -> cards.so1-management-05, cards.so1-management-07, cards.so1-s4-aud01",
+  "Intertrochanteric: extracapsular, supply kept, sliding hip screw -> cards.so1-s3-aud03, cards.so1-s4-add04",
+  "Films negative but suspicious: MRI -> cards.so1-diagnosis-02"
+ ],
+ "note": "'The only vessels' was too strong: a little blood also comes through the round ligament, so the script says 'almost everything'. Replacement applies to DISPLACED neck fractures; the script shows the halves slid apart. REVIEW: story: 'a white crack snaps across an X-ray' -> 'a dark crack snaps across an X-ray' (a displaced break shows dark on X-ray).",
+ "reviewed": true
+}

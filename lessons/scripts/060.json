@@ -1,0 +1,17 @@
+{
+ "no": 60,
+ "lesson": 34,
+ "name": "greenflood",
+ "title": "Yellow, hot and in pain. Why can't this wait until morning?",
+ "text": "Her eyes are yellow. She's shaking with fever. And it hurts, under the right ribs. Why can't that wait until morning?\nFollow the bile. The liver makes it, and one pipe carries it down to the gut. A stone has dropped into that pipe, like a cork.\nNothing flows. The bile backs up. That's the yellow. And germs climb up from the gut, into the still water. That's the fever.\nBehind the cork, the pressure rises. The wall stretches, until the seals between its cells open. And the germs leak through, into her blood.\nThat's how one stone can crash her blood pressure.\nSo, antibiotics tonight, and leave it there? That's half the job. They go in now, with fluids. But no antibiotic can pull a cork.\nSomebody has to open the pipe. A scope, down through the mouth. Within two days. And if she's confused, or her pressure falls, as soon as she's steady enough.\nIt's called acute cholangitis. The gallbladder can come out later.\nTonight, think about the cork.",
+ "story": "Hook: a woman of seventy in hijab opens her eyes, the whites are yellow, and a shiver shakes the blanket at 0.4 s. Three icons snap together: YELLOW, FEVER, PAIN. Travel to the liver (her RIGHT side), down the green bile duct. A stone drops and corks the lower end, just before the gut. Green level rises behind it. Rod-shaped germs climb UP from the gut into the still bile. Close-up of the duct wall: cells stretch, seals between them open, germs slip into a blood vessel. Score: DUCT PRESSURE gauge up while BLOOD PRESSURE bar goes down, both always visible. Card crossed out: ANTIBIOTICS AND RESCAN TOMORROW. Drip and fluids go in first; then a scope from the gut side opens the exit, cloudy bile rushes out, stone rolls free, gauges swap back. Gallbladder shown with a LATER tag. End: eyes open, loop.",
+ "facts": [
+  "Charcot triad, specific but not sensitive -> cards.bil-presentation-02, cards.bil-presentation-04",
+  "Blocked duct, usually a stone; gut bacteria climb up -> cards.bil-definition-07",
+  "Stagnation, pressure, seals widen, bacteria leak into blood -> cards.bil-patho-09",
+  "Fluids and antibiotics at once, ERCP within 48 hours, severe as soon as stable -> sum.33-s2-02",
+  "Drain the duct first, gallbladder later -> cards.bil-management-08"
+ ],
+ "note": "Lesson deadline for drainage is within 48 hours (severe: as soon as stable), so the script says treatment starts tonight, not that every drain happens tonight.",
+ "reviewed": true
+}

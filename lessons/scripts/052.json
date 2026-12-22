@@ -1,0 +1,17 @@
+{
+ "no": 52,
+ "lesson": 24,
+ "name": "barkordrool",
+ "title": "One Toddler Barks. One Sits Silent and Drools. Who Can't Wait?",
+ "text": "Two toddlers, two in the morning. One is making a terrible noise. One is silent. Who can't wait?\nThe first one barks, like a seal. He had a cold, and now each breath in is harsh. Go down his throat. Just below the vocal cords, the lining has swollen into a tight ring. That's croup, and it's a virus. One dose of dexamethasone brings it down.\nNow the other one. She's hot. She leans forward, and she won't move. She's drooling, because she can't swallow. No bark.\nThere's a small lid above the windpipe. Hers is as fat as a thumb. And one good cry could close it.\nSo it isn't all croup. And you don't open her mouth to look. She stays on her mother's lap, and the airway team comes to her. Airway first. Then antibiotics. At home? Call an ambulance.\nThe boy turns quiet and exhausted? Now he can't wait either.\nAt two in the morning, everyone runs to the noise. Look at the still one first.",
+ "story": "Hook: split screen, clock 2:00. Left, a toddler barks and a seal-shaped sound wave hits the frame at 0.3 s. Right, a toddler girl on her mother's lap (mother in hijab), perfectly still, leaning forward, a drop falls from her chin, no sound wave. Travel down both throats side by side, same scale. Left: a swollen ring just BELOW the vocal cords, air whistles through. Right: the epiglottis ABOVE the cords, swollen like a thumb, gap shrinking to a slit. Score: AIR GAP gauge on each side, always visible. Card crossed out: IT'S ALL CROUP. Left: one small oral syringe, ring shrinks slowly. Right: tongue stick and needle get crossed out, lamp stays low, airway team walks in calmly, tube first, antibiotic second. Left again for a moment: bark fades, chest sucks in, gauge turns red, WATCH HIM TOO. End: both back at 2:00, bark, loop.",
+ "facts": [
+  "Croup: cold, barky cough, inspiratory stridor, viral, swelling below the cords -> sum.23-s2-01, cards.uaw-definition-02",
+  "One oral dose of dexamethasone for every child with croup -> sum.23-s2-02",
+  "Epiglottitis: sudden fever, drooling, no bark, sitting forward, thumb sign; do not examine the throat -> sum.23-s2-21",
+  "Examining or upsetting the child can block the airway; airway first, then IV antibiotics -> cards.uaw-complications-13, sum.23-s2-22",
+  "Quiet stridor in a tiring child means impending failure -> sum.23-s2-03"
+ ],
+ "note": "Video 274 (cherrylid) already tells epiglottitis alone; this one stays on the comparison, opens on two children and ends differently. Croup safety exception added (quiet and exhausted is worse). REVIEW: text: 'Just below the voice box, the lining' -> 'Just below the vocal cords, the lining' (croup narrows below the cords, still inside the voice box (cards.uaw-definition-02)).",
+ "reviewed": true
+}

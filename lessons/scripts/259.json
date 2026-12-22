@@ -1,0 +1,18 @@
+{
+ "no": 259,
+ "lesson": 162,
+ "name": "loosetile",
+ "title": "No Blood on the Bed. So Why Is She in Shock?",
+ "text": "There isn't a drop of blood on the sheet. So why is her blood pressure falling?\nShe's thirty four weeks pregnant. An hour ago, her belly began to hurt. It hasn't let go since.\nGo to the wall of the womb. The placenta is fixed to it, like a tile. Now one part has come loose. A vessel tears, and blood pushes in behind the tile. That lifts it a little more. So it bleeds a little more.\nBut the edges still hold. The blood has no way out.\nPut a hand on her belly. The womb should feel soft. This one feels like wood.\nAnd the baby gets his oxygen through that tile. Every piece that lifts is a piece he loses.\nThe scan looks normal? It can miss this. It's called an abruption.\nSo treat her first. Drips, blood, the whole team. If she or the baby is unstable, a caesarean, now.\nA hard, painful belly in pregnancy means hospital, straight away. Even when the sheet is clean.",
+ "story": "Hook: a hand pulls back a blanket at 0.3 s: spotless white sheet, while the pressure number beside it drops. Woman in hijab, about eight months pregnant, both hands on her belly, midwife running in. Travel through the belly to a clean cutaway: womb wall, placenta attached high on the side wall well away from the cervix, baby head down, cord. Drawn like a tile on a wall. Steps: middle of the placenta lifts, a dark pocket grows behind it, pocket pushes the tile further off, edges stay sealed, cervix stays dry. Score: her PRESSURE gauge falling as the HIDDEN pocket fills, plus a small baby oxygen light dimming piece by piece. Wall of the womb turns to wood grain under a hand. Cream cards crossed out: NO BLEEDING, NO PROBLEM and SCAN NORMAL, ALL CLEAR. End: baby's cry as light, blanket falls back on the clean sheet, loop.",
+ "facts": [
+  "Placenta separates early, blood collects behind it -> cards.bld-c21-01, cards.bld-patho-09",
+  "Concealed bleed: visible blood far less than blood lost, pain out of proportion -> cards.bld-presentation-04, cards.bld-patho-09",
+  "Tense, woody uterus -> sum.161-s2-09",
+  "Placenta carries the baby's oxygen, separated area is lost -> basic physiology",
+  "Normal scan does not exclude it; clinical diagnosis -> cards.bld-diagnosis-15",
+  "Haemorrhagic shock; resuscitate mother first; prompt caesarean if mother or baby unstable (or at term) -> sum.161-s2-10, sum.161-s2-11"
+ ],
+ "note": "Rule kept. 'Even when the sheet is clean' tells listeners to come in without visible bleeding. Independent review: No change needed.",
+ "reviewed": true
+}

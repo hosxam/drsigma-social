@@ -1,0 +1,19 @@
+{
+ "no": 84,
+ "lesson": 56,
+ "name": "familywall",
+ "title": "His kidneys are full of cysts. Why does a headache scare his doctor?",
+ "text": "Three people in his family have the same kidneys. Big, and full of bubbles. So why does his doctor keep asking about headaches?\nLook at one bubble. It began as a tiny tube. A faulty gene made it swell, year after year.\nBut that gene isn't only used in the kidney. Arteries use it too. So go up, to the base of the brain, where the pipes divide. Here, blood hits the wall with every beat. And in a few people with this disease, the wall gives a little. A small balloon. An aneurysm.\nHe can't feel it. And most of them never burst.\nSo he needn't live in fear. He needs one sentence. A headache that hits like thunder. Full force, in under a minute. Don't sleep it off. That's an ambulance.\nAnd if a relative had a brain bleed, or died suddenly? Then scan his arteries too.\nKeep the pressure down. Don't smoke.\nThe bubbles are in his kidneys. The warning may come from his head.",
+ "story": "Hook: an ultrasound screen shows a kidney packed with dark round bubbles; at 0.3 s a jagged white flash cracks across the man's head behind it. Travel into the kidney: one tiny tube with a thin patch swells into a cyst in baked steps, many follow, both kidneys enlarge. A small gene tag glows in the tube wall, then the same tag glows in an artery wall. Fly up the neck to the ring of arteries at the base of the brain, to a fork: each beat knocks, a small round balloon lifts. Hold, it stays quiet, label MOST NEVER BURST. Score: a heartbeat line and a PRESSURE gauge, always visible. Cream card crossed out: KIDNEY DISEASE STAYS IN THE KIDNEY. Clock: FULL FORCE IN UNDER A MINUTE, ambulance. Family tree with one lit face: MR SCAN OF THE ARTERIES. End: calm man, screen of bubbles again, loop.",
+ "facts": [
+  "Inherited, cysts enlarge both kidneys -> cards.pkd-definition-cl1",
+  "Brain aneurysms in about 4% of young adults, up to 10% of older -> cards.pkd-presentation-07",
+  "Vast majority found by screening do not rupture -> sum.55-s2-11",
+  "Thunderclap: maximal within seconds to a minute, immediate attention -> cards.pkd-complications-02",
+  "Screen if family history of aneurysm, bleed or unexplained sudden death -> cards.pkd-complications-cl1",
+  "Treat blood pressure, stop smoking -> sum.55-s2-10",
+  "The gene's proteins are found in artery wall muscle, thought to help keep brain artery walls strong -> https://pmc.ncbi.nlm.nih.gov/articles/PMC4047565"
+ ],
+ "note": "Hook corrected: not every patient gets a brain scan, only those with a personal or family history. The script teaches the headache, and keeps the scan for the family-history group.",
+ "reviewed": true
+}

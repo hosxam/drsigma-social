@@ -1,0 +1,19 @@
+{
+ "no": 239,
+ "lesson": 153,
+ "name": "nightbuilder",
+ "title": "No period for four months. What is her womb doing?",
+ "text": "No period for four months. But inside her womb, somebody is still working.\nTwo hormones share the job. The first one, oestrogen, is the builder. It lays down a soft new lining.\nThen she ovulates, and the second one arrives. Progesterone. It says, stop building. And when it leaves, the old lining comes away. That's a period.\nBut lately, she hasn't ovulated. So nobody said stop.\nLayer on layer, the lining grows. It outgrows its blood supply, and breaks off in pieces. That's the bleeding that comes from nowhere.\nAnd if that goes on for years, the crowded cells can change. That's one road to cancer of the womb.\nSo, a pregnancy test first. Find out why she isn't ovulating. And give her the missing hormone. Unless she wants a baby now, that's a hormone coil, or the pill.\nBleeding that keeps returning, or she's forty five or more? Take a sample. A scan only shows how thick it is.\nA quiet calendar isn't rest. Send in the one who says stop.",
+ "story": "Hook: a calendar page with no red dot rips away, another, another, four in 0.5 s; behind them a wall inside the womb gets one brick layer higher each time. Woman in her thirties, hijab, relaxed on a sofa. Travel into the womb, clean cutaway: a soft pink lining. Oestrogen is a small builder with a trowel, working by night light. Normal month first: ovary releases an egg, progesterone walks in, raises a hand, building stops, lining comes away neatly. Then her months: ovary quiet, doorway empty, layers climb. Score: LINING thickness ruler, always visible (no numbers). Top layers go pale and flake: irregular bleeding shown as falling petals. After YEARS, a few cells look crowded and odd. Card crossed out: SHE'S JUST IRREGULAR. Pregnancy test, hormone coil arrives carrying progesterone, ruler falls. Sample tube beside scan screen. End: calendar page, loop.",
+ "facts": [
+  "Ovulation makes progesterone, its withdrawal triggers the period -> cards.aub-patho-02",
+  "No ovulation: unopposed oestrogen, lining outgrows blood supply and sheds raggedly -> cards.aub-patho-05",
+  "Unopposed oestrogen, hyperplasia, then cancer -> cards.aub-c21-16, cards.aub-patho-14",
+  "Exclude pregnancy; look for the cause -> sum.152-s2-01",
+  "Coil or combined pill, progestin protects the lining -> sum.152-s2-02, cards.aub-management-15, cards.aub-s4-aud02",
+  "Tissue: persistent or recurrent bleeding, 45 or over, obesity, tamoxifen -> cards.aub-diagnosis-04",
+  "Scan measures thickness only -> cards.aub-c21-26"
+ ],
+ "note": "'Can change over years' used so that a missed period does not sound like cancer. Obesity and PCOS also lower the threshold for a sample (cards.aub-diagnosis-04), good for a caption. Review: 'hormone coil', because a copper coil gives no progestin; sampling starts at 45, not after it.",
+ "reviewed": true
+}

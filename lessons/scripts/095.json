@@ -1,0 +1,19 @@
+{
+ "no": 95,
+ "lesson": 66,
+ "name": "barewires",
+ "title": "The vitamin fixed his blood. Why are his legs failing?",
+ "text": "His blood count is the best it's been all year. So why does he keep missing the bottom stair?\nIn spring, he was pale and tired. His red cells were few, and far too big. He got folic acid. And the count went up.\nBut he wasn't missing folic acid. He was missing B twelve.\nHere's the trap. The marrow needs both, to copy its D.N.A. Pour in one, and it can hide the lack of the other.\nNow go to the spinal cord. Every long nerve wears a coat of insulation. B twelve helps to build it, and repair it. Folic acid can't.\nSo the coat peels. His feet stop feeling a tuning fork. Then he can't tell where they are. After months, the feeling may never come back.\nSo check B twelve, before folic acid alone. Nerves already involved? Take the blood, and start B twelve today.\nPregnant, or trying? Don't stop your folic acid. Just ask about B twelve too.\nHis blood looks perfect. Ask his feet.",
+ "story": "Hook: a man in his sixties comes down the stairs, his foot reaches for a step that is not there and he grabs the rail at 0.4 s; a lab sheet with a green tick flutters down. Travel to the bone marrow: a few huge clumsy cells; orange folic acid beads arrive, normal round red cells pour out. Then the spinal cord, cross-section and long view: the bundles at the BACK of the cord (vibration and position sense) as cables in pale wrapping. No B twelve bead at the repair bench, wrapping flakes off, signals from the feet arrive broken. Score: two bars always visible, BLOOD rising and NERVES falling. Card crossed out: FOLIC ACID ALONE. Tuning fork on the big toe: silence. Red B twelve injection arrives, wrapping is patched slowly, not completely. End: foot over the bottom stair, loop.",
+ "facts": [
+  "B12 and folate both build DNA; big red cells -> cards.meg-definition-02, cards.meg-patho-16",
+  "Folic acid improves the count while nerve damage goes on -> cards.meg-management-10, cards.anemia-s2-add01",
+  "Only B12 builds and repairs myelin -> cards.meg-patho-08",
+  "Early loss of vibration and position sense -> cards.meg-presentation-04",
+  "Damage over months can be irreversible -> sum.65-s2-03",
+  "Exclude B12 deficiency before folate; nerve signs, take blood and start B12 now -> sum.65-s2-10, sum.65-s2-02",
+  "Folic acid in pregnancy and planning -> cards.meg-management-12b"
+ ],
+ "note": "Rule sharpened: B12 first applies to B12 deficiency. Pregnancy line added so nobody stops folic acid.",
+ "reviewed": true
+}

@@ -1,0 +1,18 @@
+{
+ "no": 225,
+ "lesson": 147,
+ "name": "slowriver",
+ "title": "She's pregnant and feels great. Why treat her urine?",
+ "text": "She's fourteen weeks pregnant, and she feels great. So why is her doctor treating an infection she can't feel?\nThe lab grew bacteria from her urine. No burning. No fever. If she weren't pregnant, they'd usually leave them alone.\nBut follow the pipes. From each kidney, one thin tube carries urine down to the bladder. It squeezes, wave after wave, and the current runs one way. Down.\nPregnancy relaxes those tubes. They go wide, and slow. Then the growing womb leans on them. The river turns into a pond. And germs can climb a pond.\nIf they reach the kidney, she gets a fever, and a pain in her side. They can spill into her blood. The baby can come too early.\nSo don't wait for a symptom. Early in pregnancy, send a urine culture. A dipstick isn't enough. Bacteria? A short antibiotic, one that suits pregnancy.\nFever, or pain in her side? Hospital, the same day.\nShe still feels great. That was the whole idea.",
+ "story": "Hook: a smiling pregnant woman in hijab holds a urine cup; at 0.3 s the cup lights up from inside with tiny drifting rods, her smile stays. Travel into the urinary tract, front view: two kidneys, two thin ureters, one bladder low in front of the womb. Steps: squeeze waves push urine down and sweep rods back; the tubes relax and widen; the womb grows and presses on both at the pelvic brim, a little more on her right; the current stops, rods climb. Score: CURRENT gauge falling, with a height marker for the climbing germs, always visible. Kidney glows warm as they arrive, a few slip into a vessel. Card crossed out: NO SYMPTOMS, NO TREATMENT. A dipstick is set aside, a culture plate grows dots, tablets go in, rods fade before the kidney. Side branch: FEVER = HOSPITAL. End: same smile, clear cup, loop.",
+ "facts": [
+  "Asymptomatic bacteria are not treated in non-pregnant women but are in pregnancy -> cards.sti-definition-08, 09",
+  "Ureters dilate and slow, womb presses, urine stagnates, bacteria climb -> cards.sti-patho-05",
+  "Risk of pyelonephritis, blood infection, preterm delivery -> sum.146-s2-05, sum.146-s2-07",
+  "Early culture, not a dipstick -> cards.sti-diagnosis-18",
+  "Treating ASB cuts pyelonephritis, 5 to 7 days, no fluoroquinolones -> sum.146-s2-06",
+  "Fever or loin pain means pyelonephritis; admitted for IV antibiotics -> cards.sti-c21-05, sum.146-s2-07"
+ ],
+ "note": "",
+ "reviewed": true
+}

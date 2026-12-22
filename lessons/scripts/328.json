@@ -1,0 +1,16 @@
+{
+ "no": 328,
+ "lesson": 215,
+ "name": "teaandtoast",
+ "title": "Purple Tongue, Cracked Lips. What's Missing From Her Plate?",
+ "text": "Her tongue has turned magenta. The corners of her mouth have cracked. What did she leave off her plate?\nShe's seventy one, and she lives alone. Breakfast is tea and toast. So, most days, is dinner.\nFollow the toast into one of her cells. It has to be turned into energy, step by step. And many of those steps need a tiny helper. It's called riboflavin. Vitamin B two.\nNo helper, and the line slows down.\nThe lining of your mouth wears away, and rebuilds, all the time. So the shortage shows there. The corners go pale and soggy. Then they crack. And the tongue gets sore.\nSomeone says, she's just dry. But water doesn't contain this vitamin. Milk does. Eggs, cheese, and meat.\nSo look at her plate, and ask about long diarrhoea, or alcohol. Give riboflavin, and the other B vitamins too, because they usually go missing together.\nCracked corners alone can be many things. With that tongue, and that plate, think riboflavin.\nThen ask who she eats with.",
+ "story": "Hook: an older woman in hijab lifts a cup, sticks out her tongue at a small mirror at 0.4 s and it glows magenta against a grey kitchen. Her plate: one slice of toast. Travel into a cell: a small conveyor line inside a mitochondrion, toast crumbs come in, sparks come out; little yellow helpers (riboflavin is truly yellow) stand at several steps. They vanish one by one, the belt slows. Score: ENERGY gauge plus a row of helper lamps. Mouth close-up in clean steps: lining rebuilt brick by brick, bricks arrive late, corners pale and soft, then fine cracks, no blood. Cream card crossed out: SHE'S DEHYDRATED, a glass of water pours past and the lamps stay dark. Milk, eggs, cheese, meat, cereal land on the plate, lamps relight, tablet beside them. End: a second chair is pulled up, the cup lifts, loop.",
+ "facts": [
+  "Poorly nourished patient: pale soggy mouth corners, cheilosis, sore magenta tongue -> sum.214-s2-13, cards.lif-presentation-03",
+  "Coenzyme in carbohydrate and protein metabolism; milk, cheese, liver, meat, eggs, enriched cereal; chronic diarrhoea and alcohol use as causes; lesions are nonspecific -> https://www.msdmanuals.com/professional/nutritional-disorders/vitamin-deficiency-dependency-and-toxicity/riboflavin-deficiency",
+  "Mouth lining renews constantly -> basic physiology",
+  "Riboflavin until recovery, with other water-soluble vitamins -> sum.214-s2-14"
+ ],
+ "note": "Hook sharpened from red to magenta tongue, the lesson's word. Added that cracked corners alone are not specific. REVIEW: text: 'But water doesn't carry this vitamin.' -> 'But water doesn't contain this vitamin.' (riboflavin is water-soluble, so 'carry' could be called wrong).",
+ "reviewed": true
+}

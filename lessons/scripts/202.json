@@ -1,0 +1,17 @@
+{
+ "no": 202,
+ "lesson": 135,
+ "name": "samekey",
+ "title": "This tablet fights her breast cancer. So why is she bleeding?",
+ "text": "Her periods stopped six years ago. This morning, there's blood. Is it the cancer tablet she takes every day?\nIt's called tamoxifen. And it can pass for oestrogen.\nFollow it to the breast. Her cancer had locks on its surface, and oestrogen was the key that made it grow. Tamoxifen slides into the lock, and doesn't turn. And the real key can't get in.\nNow follow the same tablet to the womb. Same lock. But here, the key turns.\nSo the lining gets the message, grow. It thickens. Sometimes it makes a polyp. And now and then, a cancer.\nHer periods aren't back. After the menopause, blood needs a reason. Even one spot. Even a pink stain.\nSo don't blame the tablet, and wait. Check the lining. A scan, and a tiny sample.\nAnd she shouldn't stop the tablet on her own. It's still guarding her breast. She calls her team, and they decide together.\nOne key, two doors. Somebody has to watch the second.",
+ "story": "Hook: a small white tablet drops into a palm at 0.2 s, and one red drop lands on a calendar page marked SIX YEARS. Woman in hijab, about fifty eight, looking surprised. Travel with the tablet: it becomes a key drifting in the blood. Door one, breast tissue: a cell with locks, the key slides in and stays still, the real oestrogen key bounces off, growth light goes out. Door two, womb (front section, tubes and ovaries in the right places): same lock, key TURNS, light on, lining thickens in baked steps, a small polyp lifts. Score: LINING thickness gauge beside a BREAST SAFE light, both always visible. Cream card crossed out: HER PERIODS ARE BACK. Scan picture, then a small sample in a pot. A hand stops the tablet box going into the bin, phone rings: HER TEAM. End: tablet drops again, loop.",
+ "facts": [
+  "Blocks oestrogen in the breast, mimics it in the uterus -> cards.sbr-mgmt-38",
+  "Lining proliferation, hyperplasia, polyps, cancer after menopause -> cards.sbr-comp-07",
+  "Any abnormal bleeding or spotting must be evaluated, do not blame the drug and wait -> cards.sbr-comp-09",
+  "Ultrasound and tissue sample for bleeding after menopause -> https://www.aafp.org/afp/2016/0315/p468",
+  "Do not stop it alone, speak to the team -> https://breastcancernow.org/about-breast-cancer/treatment/hormone-endocrine-therapy/tamoxifen"
+ ],
+ "note": "Rule kept. Added that she should not stop tamoxifen by herself. Review: tamoxifen is not a steroid and does not look much like oestrogen; it fits the same receptor.",
+ "reviewed": true
+}

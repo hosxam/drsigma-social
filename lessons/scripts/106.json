@@ -1,0 +1,18 @@
+{
+ "no": 106,
+ "lesson": 77,
+ "name": "nobarking",
+ "title": "A small fever after chemo. Why does she have one hour?",
+ "text": "Thirty eight point four. Most people would take a tablet and go back to bed. So why does she have one hour?\nNine days ago, she had chemotherapy. It hits the cancer. But also her bone marrow, where white cells are made. And the lining of her gut.\nPicture a farm at night. The fence is full of holes. And the guard dogs are gone.\nSo the bacteria that live in her own gut don't have to break in. They walk through the gaps, and into her blood.\nAnd nothing barks. Hardly any redness. Hardly any pus. White cells make those, and she has almost none. The fever may be her only warning.\nHer husband says, let's see how you are in the morning. The ward says, let's wait for the count. No, and no.\nShe goes to hospital tonight. Blood is taken, and the antibiotic goes in. Within the hour. The count can come later.\nIt's a small fever. But on that farm, it's the only dog left.",
+ "story": "Hook: a thermometer beeps 38.4 in a dark bedroom at 0.3 s and an hourglass slams down beside it. A woman in a soft headscarf sits up, husband half asleep. Travel into the bone marrow: a busy hall of dividing cells goes quiet and empties. Then the gut wall: a neat row of lining cells with gaps opening, resident bacteria drifting on the inner side. Cross-fade to a night farm: broken fence, empty kennels, small shapes strolling through. Back inside, rods slip between cells into a vessel with no white cell in sight. Score: hourglass of ONE HOUR plus a WHITE CELLS bar at the bottom. Card crossed out: WAIT FOR THE COUNT. Hospital doors, two culture bottles first, drip straight after, lab machine still spinning. Bacteria thin out. End: one dog barks at the fence, the bark becomes the thermometer beep, loop.",
+ "facts": [
+  "Fever over 38 after chemo with very low neutrophils is an emergency -> sum.76-s2-01, cards.onc-def-04b",
+  "Chemo empties the marrow and strips the gut lining -> cards.onc-pat-02",
+  "Mostly the patient's own bacteria cross -> cards.onc-pat-04",
+  "Little redness, little pus, fever may be the only sign -> cards.onc-pat-05",
+  "Hospital tonight, not in the morning -> cards.onc-pre-01, cards.onc-pre-04",
+  "Cultures, antibiotic within 1 hour of triage, not waiting for the count -> cards.onc-dx-02, cards.onc-dx-04"
+ ],
+ "note": "One hour is counted from arrival (triage); the script puts going to hospital first. Review: 'Most people', because newborns and other patients with weak immunity also cannot wait with a fever.",
+ "reviewed": true
+}

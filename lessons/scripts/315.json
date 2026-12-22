@@ -1,0 +1,18 @@
+{
+ "no": 315,
+ "lesson": 206,
+ "name": "stoppedwind",
+ "title": "She stopped her tablets and got the flu. Why isn't it flu?",
+ "text": "On Tuesday, she threw her strong painkillers away. By Thursday, she had the flu. Except it isn't flu.\nFor a year, she took an opioid, every day. It pushes on the body like a steady wind. The pupils go small. The gut slows down.\nSo her body learned to lean into it. Soon, leaning feels like standing.\nThen the wind stops. And she falls forward.\nEverything that was held down, springs up. Her nose runs. Her gut cramps. Her pupils go wide. Goosebumps, and yawn after yawn.\nA virus doesn't give you that whole set. This is opioid withdrawal. It's miserable.\nThe danger comes next. Her body has lost its tolerance. Her old dose could now stop her breathing.\nSo don't send her home to sweat it out. Offer treatment. Methadone, or buprenorphine, and somebody beside her. On these tablets every day? Don't stop suddenly. Come down slowly, with your doctor.\nFever, confusion, or a seizure? Look for another cause.\nThe wind has dropped. Give her something to hold on to.",
+ "story": "Hook: a blister pack drops into a bin at 0.3 s, and the woman beside it (hijab, blanket round her shoulders) sneezes, then yawns; her pupils open wide. No drug use shown. The world: her body as a figure walking on a long bridge in a strong steady wind. Small panels show what the wind holds down: pupil small, gut slow. Over calendar months she leans further until the lean looks normal. The wind cuts out, she pitches forward onto her hands, and each panel springs up: pupil wide, gut squeezing, nose and eyes running, goosebumps on a forearm. Score: LEAN gauge, always visible, falling slowly later as TOLERANCE. Card crossed out: IT'S A VIRUS. Warning panel: OLD DOSE, breathing line goes flat. A clinician offers a steady handrail, supervised medicine; she straightens up slowly. End: the pack over the bin, loop.",
+ "facts": [
+  "Dependence is adaptation; removal brings withdrawal -> cards.sub-definition-02, cards.sub-c21-03",
+  "Four specific signs: big pupils, goosebumps, tears and runny nose, yawning; cramps -> sum.205-s2-01",
+  "Opioids give small pupils and slow the gut -> https://www.msdmanuals.com/professional/special-subjects/illicit-drugs-and-intoxicants/opioid-toxicity-and-withdrawal",
+  "Very uncomfortable, not life threatening; fever, seizures or confusion mean another cause -> sum.205-s2-03",
+  "Tolerance falls, relapse can be fatal -> cards.sub-complications-08",
+  "Methadone or buprenorphine plus supports -> cards.sub-management-05"
+ ],
+ "note": "Added the overdose risk after stopping, the real danger in the lesson. Review: added 'don't stop suddenly, come down slowly with your doctor' for listeners on daily opioids (FDA 2019 safety communication on sudden discontinuation); three trims for length.",
+ "reviewed": true
+}

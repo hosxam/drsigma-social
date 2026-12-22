@@ -1,0 +1,17 @@
+{
+ "no": 155,
+ "lesson": 21,
+ "name": "loudcough",
+ "title": "He Breathed In Chlorine and Feels Fine. Why Won't They Let Him Go Home?",
+ "text": "The coughing has stopped. The wheeze has gone. So why won't they let him go home?\nHe cleans swimming pools. This morning, two chemicals met in a closed room. A yellow green cloud. He stumbled out, eyes streaming.\nThey did it right. Fresh air first. Then oxygen, and water for his eyes. Two hours later, he's joking.\nBut follow that gas down. When chlorine touches something wet, it makes acid. His throat is wet, so it burned, and he coughed. That was the loud part.\nSome of it went deeper. Down to the air sacs. A burned wall down there doesn't sting. It leaks. A drop. Then another. And now, oxygen has to cross water.\nThat can take hours. Up to a day. And an early X-ray can still look clean.\nThere's no antidote. What protects him is someone watching. His breathing and his oxygen, through the first night. He goes home when he's stayed well.\nThe cough was the noisy part. They're waiting for the quiet one.",
+ "story": "Hook: a pool plant room, a yellow-green cloud bursts from a bucket at 0.3 s, a man in work clothes stumbles out of the door, door slams. Outside: fresh air, oxygen mask, water over the eyes. Cut to a ward: he laughs, zips up his bag. Travel down the throat with a few green wisps: at the wet throat they fizz into acid sparks, loud cough waves. Deeper: air sacs like tiny glass rooms, one thin wall between air and blood; the wall gets small pale burns, no alarm rings, then one drop, two, a shallow pool; oxygen beads slow as they cross water. Score: OXYGEN number plus a clock from 0 to 24 H, both always visible. Cards crossed out: HE'S FINE, SEND HIM HOME and CLEAN X-RAY. A nurse checks him at night. Morning, clock passes 24, he leaves. End: cough wave, loop to the cloud.",
+ "facts": [
+  "Remove to fresh air first, oxygen, wash eyes, no antidote -> sum.20-s2-18, cards.phy-management-05",
+  "Fine at 2 hours, back at 3 a.m. -> cards.phy-complications-01",
+  "Lung fluid can be delayed up to 24 hours; early X-ray insensitive; watch the patient -> cards.phy-management-09, cards.phy-complications-04",
+  "Yellow-green gas, forms acid on moist tissue -> https://chemm.hhs.gov/chlorine_hospital_mmg.htm",
+  "Watch overnight -> cards.phy-complications-14"
+ ],
+ "note": "Rule made concrete: 'watch for hours' became 'through the first night', because the lesson gives up to 24 hours. CHEMM allows observing symptom-free patients for 48 hours, so the script gives no fixed discharge time.",
+ "reviewed": true
+}

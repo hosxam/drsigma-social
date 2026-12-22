@@ -1,0 +1,20 @@
+{
+ "no": 235,
+ "lesson": 151,
+ "name": "pearlstring",
+ "title": "Her ovaries are full of eggs. Why has none come out?",
+ "text": "More than twenty tiny bubbles on each ovary, and an egg in every one. In eighteen months, not one has come out. What's holding them?\nGo inside. In a usual month, a few of those bubbles start to grow. One pulls ahead. It swells, it opens, and it lets its egg go.\nIn her ovary, the race starts, and nobody wins. There's too much male type hormone. High insulin pushes the ovary to make even more. So the bubbles stop, halfway.\nNext month, a few more start, and stop. They line up under the surface, like pearls on a string.\nNo eggs? She has plenty. They're stuck at the door.\nIt's called polycystic ovary syndrome. So first, rule out a pregnancy, and a thyroid problem. And test her partner too.\nThen food, movement, and support. And if nothing else is in the way, a tablet called letrozole, to help one bubble win. Under a doctor's eye, and never once she's pregnant.\nShe doesn't need twenty. She needs one.",
+ "story": "Hook: an ultrasound screen lights up and a ring of dark round bubbles pops on one by one within 0.4 s, like pearls. Travel into the ovary, clean cutaway, bubbles just under the surface, each with one small glowing egg. Normal month first: several bubbles swell, one outgrows the others, opens at the surface, egg drifts to the tube. Her ovary: same start, amber hormone beads crowd in, insulin beads push the ovary to make more, every bubble stops halfway. Calendar flips, the row grows longer. Score: EGGS RELEASED counter stuck at 0, always visible. Card crossed out: SHE HAS NO EGGS. Checks: pregnancy test, thyroid tube, partner's test. Then plate, walking shoes, small tablet. One bubble grows, opens, counter turns to 1. Woman in hijab with her husband at a clinic desk. End: camera back to the ring of pearls, loop.",
+ "facts": [
+  "20 or more follicles per ovary on ultrasound -> cards.inf-diagnosis-05",
+  "Too much androgen, follicles stall instead of releasing an egg -> cards.inf-patho-02",
+  "High insulin pushes the ovary to make more androgen -> cards.inf-c21-09",
+  "Follicles are underdeveloped sacs in which eggs develop -> https://111.wales.nhs.uk/polycysticovarysyndrome",
+  "Pregnancy test, TSH and mimics first -> cards.inf-c21-21, cards.inf-c21-22",
+  "Test the partner -> sum.150-s2-10",
+  "Lifestyle for all, letrozole first line if no other factor -> cards.inf-management-02, cards.inf-management-06",
+  "Monitoring plan; not in pregnancy -> cards.inf-complications-11, cards.inf-complications-09"
+ ],
+ "note": "Lifestyle runs alongside fertility treatment, not as a hurdle before it (lesson). The scan is only the picture here: it is not required when cycles are irregular and androgens are high.",
+ "reviewed": true
+}

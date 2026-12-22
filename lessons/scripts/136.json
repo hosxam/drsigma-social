@@ -1,0 +1,19 @@
+{
+ "no": 136,
+ "lesson": 101,
+ "name": "holepunch",
+ "title": "His Eczema Got Worse Overnight. Why Not More Steroid Cream?",
+ "text": "Every spot on his face is the same size. The same shape. Why does that worry the doctor?\nHe's four, and he's always had eczema. But yesterday it changed. Now it hurts, and he's hot.\nGo down to his skin. Healthy skin is a wall. His has gaps. And this week, a virus found one. The cold sore virus.\nIt slips into a cell, copies itself, and bursts out. Then the cell next door. And the next. It leaves small blisters. Then neat round holes, like a hole punch.\nEczema is messy. This is a stamp.\nSo more steroid cream? That treats the eczema. It can't stop the virus. He needs aciclovir. Not the cream. By mouth, or into a vein. Today, without waiting for a swab.\nSpots near his eye? An eye doctor, today as well.\nIt's called eczema herpeticum. Rarely, it spreads inside the body, and that can kill. So if eczema suddenly turns painful, with matching spots, go now.\nSame size. Same shape. Don't wait for morning.",
+ "story": "Hook: a hole punch slams down on skin-coloured paper at 0.3 s, three identical round holes, match cut to a small boy's cheek with identical round spots. Keep it gentle: spots small and clean, no bleeding, mother in hijab beside him with a cream tube. Travel into the skin in section: healthy wall of tight bricks beside his wall with gaps and few guards. A virus with a round coat slips through a gap into one cell, copies fill it, the cell pops, neighbours follow in a circle, leaving a neat round pit. Score: COPIES counter climbing, plus a thermometer. Split view: ECZEMA, uneven patches with blurred edges, against THIS, a stamped pattern. Cream card crossed out: MORE STEROID. Aciclovir by syrup or drip, counter stops, clock reads TODAY, swab tube left behind waiting. Eye icon with a same day arrow. End: skin calm, punch lifts, falls again, loop.",
+ "facts": [
+  "Child with atopic eczema, fever, monomorphic punched-out blisters, itchy or painful -> cards.ecz-presentation-10, sum.100-s2-12",
+  "Herpes simplex spreading through eczema skin; fewer antimicrobial peptides -> cards.ecz-definition-02, cards.ecz-patho-09",
+  "HSV is the cold sore virus -> https://www.skinhealthinfo.org.uk/wp-content/uploads/2018/11/Eczema-herpeticum-PIL-Jun-2023-.pdf",
+  "Virus copies in a cell and spreads to neighbours -> basic virology",
+  "A steroid treats the eczema, not the virus -> cards.ecz-s4-aud01",
+  "Systemic aciclovir at once, not a cream, no waiting for the swab, dermatology same day -> sum.100-s2-13, cards.ecz-diagnosis-07",
+  "Around the eyes: same-day ophthalmology; systemic spread uncommon but can be fatal -> sum.100-s2-14"
+ ],
+ "note": "Hook changed to the matching spots, which is the clue. Script does not tell parents to stop their usual cream, because the British Association of Dermatologists leaflet says usual eczema treatment is often continued alongside the antiviral.",
+ "reviewed": true
+}

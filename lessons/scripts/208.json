@@ -1,0 +1,17 @@
+{
+ "no": 208,
+ "lesson": 137,
+ "name": "halfsmile",
+ "title": "A lump by his ear. Why is the doctor asking him to smile?",
+ "text": "He has a lump in front of his ear. The doctor feels it, and says, smile for me. What does his smile know about the lump?\nGo under the skin. This is the parotid, a gland that makes your spit. And straight through the middle of it runs a nerve. It spreads like the fingers of a hand. Eye. Cheek. Mouth. It moves half your face.\nMost lumps in here are slow and polite. They don't hurt. They push the nerve aside, and the face works perfectly.\nA cancer has no manners. It grows into the nerve. And the wires begin to fail. The eye won't shut. One corner of the mouth stays behind.\nSo a lump, and a weak face? Cancer, until you've proved it isn't.\nDon't cut into it to have a look. You could hit that nerve, and spread the cells. A thin needle first. And a surgeon, soon.\nFace still fine? The needle comes anyway.\nSo he smiles. And only one corner goes up.",
+ "story": "Hook: a man's face from the front, he smiles at 0.3 s and only one corner of the mouth climbs. A small lump sits in front of and just below the ear on the SAME side as the weak half. Travel under the skin, side view: parotid gland in front of the ear, facial nerve entering behind it and fanning through to eye, cheek and mouth as five golden wires. Scene one, polite lump: smooth ball nudges the wires aside, all still lit, face moves. Scene two: ragged lump grows into the wires, they dim one by one, eye stays open, mouth drops. Score: three small lights, EYE, CHEEK, MOUTH, always visible. Cream card crossed out: IT'S BENIGN. Scalpel tile crossed out, thin needle ticked, SURGEON SOON. Forehead on that side is weak too. End: mirror, he tries the smile again, one corner, loop.",
+ "facts": [
+  "Facial nerve runs through the parotid; malignant tumour invades it -> cards.sth2-c21-pat08",
+  "Most are painless, slow, movable; commonest is pleomorphic adenoma -> cards.sth2-presentation-05, sum.136-s2-24",
+  "Facial weakness means cancer until proven otherwise -> cards.sth2-complications-09",
+  "Fine needle first, not open biopsy: nerve injury and seeding -> cards.sth2-s3-aud01",
+  "Nerve branches to eye, cheek, mouth; parotid makes saliva -> basic anatomy"
+ ],
+ "note": "Rule strengthened to match the lesson: facial weakness is cancer until proven otherwise, not just a suggestion. Review: 'the gland' made 'a gland': there are other salivary glands.",
+ "reviewed": true
+}

@@ -1,0 +1,19 @@
+{
+ "no": 192,
+ "lesson": 131,
+ "name": "papercut",
+ "title": "A tear this small should heal in days. Why won't it?",
+ "text": "A paper cut heals in days. Hers is hardly bigger, and it's been weeks. What's keeping it open?\nIt's in a place nobody likes to mention. The edge of the back passage. One hard stool tore the skin.\nLook underneath. There's a ring of muscle. The pain makes it clench. And when it clenches, it squeezes its own vessels. Less blood gets to the tear. And a wound can't mend without blood.\nThen comes the next stool. It tears again. The ring clenches again. It can hurt for hours.\nSo another numbing cream isn't the answer. You have to break the circle. Soften the stool, with fibre and water. Sit in warm water. Not enough? An ointment can relax the ring, so the blood comes back. If that fails, a small operation.\nAnd check where it is. Most sit in the middle, at the back. Off to one side? Look for a cause, like Crohn's.\nStill bleeding? Get it checked.\nA paper cut heals, because nothing is squeezing it.",
+ "story": "Hook: a sheet of paper slides across a fingertip, a thin line appears at 0.3 s and closes again as days tick by; a second line beside it stays open. Clean diagram world, no nudity: the end of the bowel as a cut-away tube, a pale ring of inner muscle round it, small vessels threading through the ring to a short tear at the back. Steps: hard stool passes, tear opens, pain spark, ring tightens, vessels flatten, tear turns pale. The four steps sit on a turning wheel. Score: BLOOD TO THE TEAR bar, always visible. Card crossed out: MORE CREAM. Fibre and water soften the stool, warm bath steam rises, an ointment lets the ring loosen, vessels refill, tear knits. Clock-face view: tear at the back middle ticked, tear at the side flagged FIND THE CAUSE. End: fingertip and paper again, loop.",
+ "facts": [
+  "Tear from a hard stool, usually posterior midline -> cards.sco-patho-06",
+  "Pain keeps the sphincter in spasm, which keeps the tear open -> cards.sco-s1-add01",
+  "Spasm lowers blood supply; sitz baths; ointment relaxes the ring -> https://www.msdmanuals.com/professional/gastrointestinal-disorders/anorectal-disorders/anal-fissure",
+  "Pain with stool, lasts hours -> cards.sco-presentation-06",
+  "Fibre, fluids, softening; relaxing topical agents; sphincterotomy if it fails -> cards.sco-management-10",
+  "Off the midline: hunt a cause, especially Crohn -> cards.sco-patho-08",
+  "Persistent bleeding needs evaluation -> sum.130-s2-07"
+ ],
+ "note": "MORE CREAM is qualified to numbing cream, because sphincter-relaxing ointments are real treatment.",
+ "reviewed": true
+}

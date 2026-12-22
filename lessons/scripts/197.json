@@ -1,0 +1,18 @@
+{
+ "no": 197,
+ "lesson": 133,
+ "name": "sleepybreath",
+ "title": "The surgeon is scrubbed and ready. Why must this baby wait?",
+ "text": "The surgeon has washed her hands. The baby is here. So why does somebody say, not today?\nHe's five weeks old. The muscle at the way out of his stomach has grown too thick, and his milk keeps flying back. She can fix that.\nBut look at what he's losing. Every vomit is full of acid. And when acid leaves, the blood swings the other way. It turns alkaline.\nNow go up to his brain. A sensor there tells him when to breathe. And it listens for acid. Less acid, breathe less.\nSo that order is already a whisper. Then the anaesthetic turns it down again. The operation goes perfectly. And afterwards, he could just stop breathing.\nThat's why the drip goes first. Fluid, salt, and potassium. When his bicarbonate is back to normal, it's time.\nIf the vomit is green, that's a different blockage. That one is an emergency.\nThe blood comes back right. The surgeon washes her hands again. And this time, nobody says wait.",
+ "story": "Hook: water splashes over a surgeon's scrubbed hands (hijab-style theatre hood) and at 0.4 s a red WAIT light snaps on above the theatre door. Baby asleep in a blanket. Cutaway stomach: thick pyloric ring, milk and gold acid beads shoot back up; bile (green) stays below the ring. Travel in the blood to the brainstem: a listening sensor counts acid beads and sends a pulse to the diaphragm. Beads get fewer, the pulse gets smaller, chest rises less. Anaesthetic mist dims it again, one flat pause, clean and calm. Score: BLOOD gauge, ACID to ALKALINE, always visible, with a small breath line. Card crossed out: OPERATE NOW. Drip bag first, salt and potassium beads, gauge slides to NORMAL, breath line grows. Side card: GREEN VOMIT = EMERGENCY. End: light turns green, water splashes on the hands again, loop.",
+ "facts": [
+  "Projectile non-bilious vomiting at 3 to 6 weeks, thick pyloric muscle -> sum.132-s2-01, cards.sps-def-01",
+  "Vomited acid makes the blood alkaline, low chloride and potassium -> cards.sps-patho-01, cards.sps-c21-13",
+  "Alkalosis lowers the drive to breathe through CO2, CSF pH and central chemoreceptors: proposed mechanism -> https://pmc.ncbi.nlm.nih.gov/articles/PMC7496757",
+  "Alkalotic baby can hypoventilate or become apnoeic after anaesthesia -> sum.132-s2-03, cards.sps-mgmt-04",
+  "Fluids and electrolytes first; operate when bicarbonate normalises -> sum.132-s2-02, cards.sps-mgmt-02",
+  "Green vomit is a different, emergency problem -> cards.sps-s2-aud01, cards.rc26-sps-01b"
+ ],
+ "note": "Sister video 196 (stuckgate) covers the diagnosis; this one stays on blood and breathing. The review in PMC7496757 says the apnoea mechanism is accepted physiology but not directly proven in these babies, so the script says 'could'.",
+ "reviewed": true
+}

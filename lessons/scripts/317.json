@@ -1,0 +1,16 @@
+{
+ "no": 317,
+ "lesson": 208,
+ "name": "halfopen",
+ "title": "Does Asking About Suicide Put the Idea There?",
+ "text": "There's one question you're afraid to ask your brother. What if it puts the idea in his head?\nLast night, he said you'd all be better off without him. And you changed the subject. Because you love him, and you were scared.\nNow stand on his side of the door. If that thought is there, it was there before you came. And he may be holding it alone.\nAsking doesn't plant the thought. That's been studied. It tells him that he doesn't have to hide it.\nSo sit down next to him. Use the real words. Are you thinking about suicide?\nThen stop talking. Let him answer. You don't need perfect words. Just stay.\nIf he says yes, help him reach a doctor, or a crisis line, today. And if he's in danger now, don't leave him alone. Call emergency services.\nWith a professional, he makes a safety plan. What the warning signs are. What helps. Who to call at night.\nOne question. It didn't put anything in. It opened a door.",
+ "story": "Hook: a hand rises to knock on a half closed bedroom door and stops a centimetre away at 0.4 s; warm light in the hall, blue light under the door. Sister in hijab outside, brother inside (no method or object that suggests one) on the edge of his bed, back to us. On his side, the thought is drawn as a heavy grey stone in his lap, already there before she came. Score: a small light in the room, always visible, dim at first, a little warmer with each step. Cream card crossed out: DON'T MENTION IT. She sits beside him, the words appear plainly. He speaks, the stone now rests across both their hands. Phone, doctor's door, emergency number icon with STAY WITH HIM. A handwritten plan: WARNING SIGNS, WHAT HELPS, WHO TO CALL. End: door open, warm light on both sides, a hand rises to knock, loop.",
+ "facts": [
+  "Ask directly; the fear that asking implants the idea is baseless -> cards.sui-diagnosis-02, sum.207-s2-01",
+  "Studies show asking does not increase suicidal thoughts; ask in plain words, be there, listen, help connect -> https://www.nimh.nih.gov/health/publications/5-action-steps-to-help-someone-having-thoughts-of-suicide",
+  "Imminent risk: do not leave the person alone, urgent emergency assessment -> cards.sui-management-02",
+  "Safety plan: warning signs, coping steps, contacts, out-of-hours numbers; supplements assessment -> cards.sui-management-06"
+ ],
+ "note": "Rule kept. No method, no number of deaths, ends on what helps. Suggest putting a local crisis or emergency number in the caption for the UAE. Independent review: No change needed.",
+ "reviewed": true
+}

@@ -1,0 +1,18 @@
+{
+ "no": 169,
+ "lesson": 121,
+ "name": "fourrooms",
+ "title": "Three Rooms in Her Brain Are Flooded. Where Is the Blockage?",
+ "text": "Three rooms inside her brain are flooded. The fourth is perfectly normal. Where would you send the plumber?\nShe's twenty six. She wakes with a headache, and vomits before breakfast.\nDeep in every brain there's clear water, made fresh all day. It starts in two big rooms, left and right. It drains into a third, in the middle. Then through one thin pipe, into the fourth, at the back. And from there, out.\nNow close that thin pipe. The tap doesn't stop. The third room swells. Then the two big ones. And they push on the brain from the inside.\nSomeone sees big rooms and says, her brain is shrinking. But shrinking doesn't raise the pressure. Hers is climbing.\nSo look at the last room. It's normal, so the block is just above it. In the pipe.\nThis is hydrocephalus. She needs a hospital today, a scan to find the cause, and often a small tube to drain the water.\nFour rooms. The quiet one tells you where to look.",
+ "story": "Hook: seen from the side, a head opens like a dolls' house and water bursts up through three rooms at 0.4 s; the fourth stays calm. Young woman in hijab sits on the edge of her bed at dawn, hand on her forehead. Travel in: correct anatomy, two lateral ventricles (C shaped, left and right), narrow third in the midline, thin aqueduct through the midbrain, fourth ventricle behind the pons and in front of the cerebellum, then out over the surface. Steps: aqueduct pinches shut, third swells, then both laterals, brain tissue pressed outward against the skull. Score: PRESSURE gauge and four room lights, three blue, one unchanged. Cream card crossed out: IT'S BRAIN SHRINKAGE. A plumber's torch goes to the normal room, then points to the pipe right above it. Scanner ring, then a thin tube from a big room, levels fall. End: doors close, water rises again, loop.",
+ "facts": [
+  "CSF route: lateral, third, aqueduct, fourth ventricle -> cards.sn2-definition-02",
+  "Aqueduct block: lateral and third big, fourth normal -> cards.sn2-patho-02",
+  "CSF is made continuously and reabsorbed into the blood -> basic physiology, cards.sn2-definition-05",
+  "Morning headache and vomiting are raised pressure flags needing urgent imaging -> lesson summary line 2, cards.sn2-presentation-33",
+  "Tissue loss enlarges ventricles without raised pressure -> basic physiology",
+  "Progressive hydrocephalus usually needs a shunt -> sum.120-s2-02"
+ ],
+ "note": "Three rooms flood, not four as in the planned picture: the whole clue is that the fourth stays normal. A small mass can close the aqueduct too, so the script asks for a scan to find the cause. Independent review: No change needed.",
+ "reviewed": true
+}

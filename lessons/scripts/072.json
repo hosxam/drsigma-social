@@ -1,0 +1,20 @@
+{
+ "no": 72,
+ "lesson": 46,
+ "name": "chickenwire",
+ "title": "A Bad Chicken Dinner Two Weeks Ago. Why Can't He Climb the Stairs?",
+ "text": "Two weeks ago, a bad chicken dinner. Today, he can't climb the stairs. What does his stomach have to do with his legs?\nThe germ in that chicken wore a coat. And that coat looks a lot like his own nerves.\nHis body made antibodies against it. They cleared the germ. Then they found his nerves.\nA nerve is a wire, wrapped in insulation, with tiny gaps. The signal jumps from gap to gap. Now antibodies sit in the gaps. And the signal falls short.\nFirst, tingling toes. Then his legs. Then his arms. It's climbing.\nJust anxious? Tap his knee. Nothing. An anxious knee still kicks.\nClimbing weakness, and lost reflexes. That's Guillain Barré syndrome. Hospital, today.\nBecause the next stop is the muscles that breathe. And his oxygen can look perfect while they fail. So measure how much air he can blow out, again and again.\nWith treatment, most people get much better, over months.\nIt was never the stairs. It was the dinner.",
+ "story": "Hook: a foot lifts towards a stair, stops halfway and drops back at 0.3 s; the man grabs the rail. Flash to a plate of undercooked chicken, calendar flips back two weeks. Travel into the gut: a spiral germ in a patterned coat; Y-shaped antibodies learn the pattern. Match cut: the same pattern sits on a nerve in the leg. Nerve world: long wire, sausage-like insulation, bare gaps, a gold spark hopping gap to gap. Antibodies settle in the gaps, sparks fall short. Score: a body outline with a weakness line rising from toes to thighs to arms, stopping under the ribs, always visible. Knee hammer: no kick, beside an anxious man whose knee kicks. Card crossed out: HE'S JUST ANXIOUS. Then he blows into a tube: AIR OUT gauge sinks while OXYGEN stays 98. Drip runs, antibodies wash off, sparks hop again. End: foot lifts to the stair, loop.",
+ "facts": [
+  "Diarrhoea (Campylobacter), antibodies cross-react with gangliosides on nerve -> cards.gbs-patho-cl1, cards.gbs-patho-05",
+  "Antibodies bind at the nodes of Ranvier (gaps in the insulation), conduction fails -> cards.gbs-patho-05",
+  "Weakness 5 days to 3 weeks after infection -> cards.gbs-patho-02",
+  "Tingling toes, then climbing symmetric weakness, called anxiety -> cards.gbs-presentation-01, cards.gbs-presentation-02",
+  "Absent or reduced reflexes are required -> cards.gbs-presentation-04",
+  "Emergency; FVC 3 to 6 times a day; oxygen 98% can mislead -> cards.gbs-management-01, cards.gbs-management-02",
+  "IVIG or plasma exchange -> cards.gbs-management-09, cards.gbs-management-10",
+  "Most improve considerably over months -> cards.gbs-complications-cl2"
+ ],
+ "note": "Picture corrected: after Campylobacter the lesson places the antibodies at the gaps in the insulation (nodes), not stripping the insulation itself. Script and storyboard use the gaps.",
+ "reviewed": true
+}

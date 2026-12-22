@@ -1,0 +1,19 @@
+{
+ "no": 270,
+ "lesson": 169,
+ "name": "hisanswers",
+ "title": "He answers every question for her. What do you do?",
+ "text": "You ask her how she fell. He answers. You ask her again. He answers again. So who do you ask next?\nHe's polite. He holds her bag. And he never leaves that chair.\nNow look at her. She's watching the floor. Some of her bruises are new. Some are old. One fall doesn't do that.\nDon't ask him to explain. And don't ask her, while he's listening. She may be the one who pays for the answer.\nFind a kind reason. I see every patient alone, for a few minutes. And the door closes.\nNow ask her, gently. Is anyone hurting you? Do you feel safe at home?\nShe may say no. Fear and shame are heavy. But now she knows where to come.\nShe may say yes. Then listen. Is it safe to go home today? Write it down. Make a plan with her, and report what the law requires. If she chooses to go home, respect it.\nYou ask her how she fell. And this time, she answers.",
+ "story": "Hook: a doctor's question bubble floats toward a woman in hijab and at 0.4 s a man's hand comes into frame and catches it. Clinic room, warm lamp. Woman seated, eyes down, hand on her sleeve; a tall shadow stands behind her chair and covers half the wall. Her speech bubbles appear, tiny, and fade before they leave her. Bruises only hinted at the wrist, two shades. Score: HER VOICE meter, always visible, at zero. Cards crossed out: ASK HIM TO EXPLAIN, ASK HER IN FRONT OF HIM. Nurse opens the door, he is walked to the waiting area politely, door clicks, shadow slides off the wall, light widens, her shoulders drop. Doctor sits at her level. Three icons: SAFE TODAY?, WRITE IT DOWN, SAFETY PLAN. No violence is shown. Meter rises. End: her bubble leaves her lips and crosses the room, back to the first question, loop.",
+ "facts": [
+  "Partner answers for her and will not leave; bruises of different ages -> cards.soc-pre-04, sum.168-s2-01",
+  "Do not question him or ask in front of him -> cards.soc-man-09, sum.168-s2-02",
+  "Ask privately, one-to-one, kindly -> cards.soc-man-02",
+  "Shame and fear may keep her silent -> cards.soc-pre-02",
+  "Assess immediate safety, offer referral -> cards.soc-man-09",
+  "Not safe but chooses to go home: respect it, refer for a safety plan -> cards.soc-man-15",
+  "Document, plan safety, report as the law requires (UAE) -> cards.rc26-soc-01a"
+ ],
+ "note": "Signs raise suspicion, they do not prove abuse; the script only acts on them by asking her alone. Caption could carry the local emergency number (not checked here).",
+ "reviewed": true
+}

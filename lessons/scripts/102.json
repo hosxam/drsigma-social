@@ -1,0 +1,17 @@
+{
+ "no": 102,
+ "lesson": 73,
+ "name": "stolenthread",
+ "title": "Far too many platelets. So why is he bleeding?",
+ "text": "Platelets are the cells that stop you bleeding. He has more than twice as many as he should. So why won't his nose stop?\nGo to the leak. A platelet can't easily hold on to a torn vessel by itself. It needs a thread. A long, sticky protein, called von Willebrand factor. One end grips the wall. The other end grips the platelet.\nNow look upstream. His marrow won't stop making platelets. Every one of them grabs a bit of thread. And with a crowd like that, the thread gets used up.\nSo the vessel tears. The platelets rush in. And they slide straight past.\nTempted to give aspirin? Often, that's right. A low dose helps prevent clots. But at a million or more, check the thread first. Aspirin on top can make him bleed more.\nHe's bleeding, so the count has to come down.\nAlready on aspirin? Don't stop it alone. Call your doctor today.\nHe has all the platelets he could want. He's run out of thread.",
+ "story": "Hook: a man in his fifties at a mirror, tissue at his nose; at 0.3 s a lab counter beside him spins up past ONE MILLION platelets. Only a small spot on the tissue. Travel into the small vessel at the leak: fast stream, a neat gap in the wall. Demo of normal: long silver threads anchored to the wall, platelets catch them and form a plug. Then upstream, the marrow gate pours out platelets, each winding a piece of thread around itself until none floats free. Back at the gap: bare wall, platelets skid past like cars on ice. Score: two bars always visible, PLATELETS overflowing and THREAD empty. Card crossed out: MORE ASPIRIN, with a small note CHECK FIRST. Marrow gate is turned down, crowd thins, threads float free, plug holds. End: mirror, counter spins again, loop.",
+ "facts": [
+  "Counts near 1000 x 10^9/L soak up von Willebrand factor and cause bleeding -> cards.mpn-complications-08a, sum.72-s2-11",
+  "High is 450 or more -> sum.72-s2-13",
+  "Do not add aspirin blindly; check first -> cards.mpn-complications-08",
+  "Low-dose aspirin is right for most ET patients -> cards.mpn-management-13",
+  "Nosebleeds, and lowering the count when there is significant bleeding -> https://www.msdmanuals.com/professional/hematology-and-oncology/myeloproliferative-disorders/essential-thrombocythemia"
+ ],
+ "note": "Applies to ET or PV with extreme counts, not to a reactive high count. Aspirin is not wrong in general, so the card is qualified. Independent review: No change needed.",
+ "reviewed": true
+}

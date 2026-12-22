@@ -1,0 +1,19 @@
+{
+ "no": 107,
+ "lesson": 78,
+ "name": "flashphoto",
+ "title": "One Eye Glows White in the Photo. Why?",
+ "text": "It's her first birthday. The flash goes off. In the photo, one of her eyes is red, and one is white. Which one should worry you?\nFollow the light. It goes in, hits the back of the eye, and bounces out. There's a lot of blood back there. So the light comes home red. That's a healthy sign.\nIn the other eye, the light hits something pale. It comes back white.\nSometimes it's only the angle. Sometimes it's a cloudy lens. But it can be a cancer, growing on the retina. Retinoblastoma. She may have no pain at all. The photo can be the first sign.\nSo don't blame the camera, and don't wait for a better picture. She needs an urgent visit to an eye doctor, who looks deep into both eyes.\nA new squint in a baby? Get that checked too.\nWhy hurry? Treated while it's still inside the eye, more than nineteen in twenty children are cured.\nHappy birthday. Don't delete that photo. Take it with you.",
+ "story": "Hook: a camera flash whites out the screen at 0.2 s, then the birthday photo drops onto the table: a baby girl with cake, one pupil red, one white. Travel with a beam of light, side view of the eye: cornea, pupil, lens, clear jelly, retina with its red blood-rich layer behind; the beam bounces and returns red to the camera. Second eye: beam meets a smooth pale mound on the retina, returns white. Score: two small colour dots, LEFT EYE and RIGHT EYE, always visible, one red, one white, same side all the way through. Three quick icons for the white one: ANGLE, CLOUDY LENS, TUMOUR. Cream card crossed out: IT'S THE CAMERA. Eye doctor with a head lamp looks into both eyes, stamp URGENT. Twenty small child figures, nineteen light up and a little more. End: photo slides into a bag, camera lifts, flash, loop.",
+ "facts": [
+  "White pupil often first seen in a flash photo; normal reflex is red -> cards.cst-presentation-02, cards.cst-presentation-02b",
+  "Red comes from the blood-rich layer behind the retina -> basic physiology",
+  "Can also be a normal photo effect, cataract and others; urgent referral anyway -> https://www.aap.org/en/news-room/news-releases/pediatrics2/2025/white-instead-of-red-reflexes-on-family-smartphone-photographs-can-be-worrisome-but-also-normal, https://eyewiki.aao.org/Leukocoria",
+  "Mostly under 2; inflamed eye or poor vision is less common -> cards.cst-definition-02, cards.cst-presentation-04b",
+  "Suspected-cancer eye referral; both eyes examined -> cards.cst-management-02, cards.cst-diagnosis-08",
+  "New squint: check the red reflex -> cards.cst-presentation-04",
+  "Over 95% cured when treated inside the eye -> cards.cst-management-06c"
+ ],
+ "note": "Rule kept. Added that a white pupil can be harmless, so parents are not told it is cancer, but still need the urgent check. The hook asks which eye, because most people fear the red one. Independent review: No change needed.",
+ "reviewed": true
+}

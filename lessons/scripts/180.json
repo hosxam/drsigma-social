@@ -1,0 +1,17 @@
+{
+ "no": 180,
+ "lesson": 125,
+ "name": "frayedrope",
+ "title": "The Scan Shows a Tear. But Her Good Shoulder Has One Too. How?",
+ "text": "Her right shoulder hurts, and the scan shows a tear. But her good shoulder has one too. How?\nShe's fifty five, and she plays tennis. It hurts halfway up.\nGo under the roof of the shoulder. There's a tendon here, like a rope in a narrow gap. Every reach pinches it a little. After years, a few threads fray.\nThat's mostly age. Researchers scanned six hundred people over forty. Nearly all of them had something wrong with these tendons. And most of those shoulders didn't hurt.\nSo the scan shows a frayed rope. It can't tell you that's why she's sore.\nTest the arm instead. Does it move freely when you lift it for her? Is it still strong? Then she doesn't need a scan first, or a knife. She needs exercise, a little heavier each time.\nBut a bad fall, sudden weakness, or a fever? See a doctor today. And if exercise doesn't work, then you scan.\nOne sore shoulder, one happy one. Same rope in both.",
+ "story": "Hook: a tennis serve freezes halfway, a red arc flashes at the right shoulder at 0.3 s, then a scan slams down with TEAR circled, and a second scan of the LEFT shoulder lands beside it, also circled. Woman of 55, sports hijab. Travel under the bony roof: the supraspinatus tendon as a rope between the roof and the ball of the arm bone; each lift pinches it, threads fray over a flipping calendar. Score: PAIN gauge for right (red) and left (zero) beside identical ropes, always visible. A crowd of people over forty walks through a scanner, nearly every shoulder gets an amber dot, few show red pain. Card crossed out: MRI FIRST, then a scalpel crossed out. Bedside: examiner lifts the arm, full movement; she holds against a hand, strong. Bands, weights, pain falls. Side sign: FALL, WEAK, FEVER = SEE A DOCTOR TODAY. End: serve completes, loop.",
+ "facts": [
+  "Painful arc 60 to 120 degrees, passive motion full, strength preserved -> sum.124-s2-23",
+  "Supraspinatus pinched under the arch -> cards.so3-path-05",
+  "Exercise first; injection not first line, decompression surgery not recommended; MRI only if conservative care fails -> sum.124-s2-24, cards.so3-mana-14",
+  "Weakness, trauma or red flags: no longer simple tendinopathy -> sum.124-s2-25",
+  "602 adults aged 41 to 76, 98.7% had a cuff abnormality; 96% of painless shoulders; 62% partial tears -> https://pmc.ncbi.nlm.nih.gov/articles/PMC12910452"
+ ],
+ "note": "Hook changed: a click is not in the lesson and is not the sign of cuff tendinopathy. Replaced by pain on lifting and the same finding in the painless shoulder. Review: fever with a painful joint can be a joint infection and sudden weakness an acute tear, so 'today', not 'soon'.",
+ "reviewed": true
+}

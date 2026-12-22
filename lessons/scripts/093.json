@@ -1,0 +1,17 @@
+{
+ "no": 93,
+ "lesson": 64,
+ "name": "coldkitchen",
+ "title": "She Stopped Her Steroid Tablets. Why Did She Collapse?",
+ "text": "She felt so well that she stopped her tablets. Four days later, she can't get off the floor. Why?\nThey were steroids, for her joints. She'd taken them for a year.\nAbove each kidney sits a small gland, the adrenal. Like a kitchen, it makes cortisol, the hormone that holds up your blood pressure. Every day, the brain sends down the order.\nThen the tablets came. Meals, delivered. The brain saw plenty, so it stopped ordering. And the kitchen went cold.\nNow the deliveries have stopped. And the stove is out.\nThen she caught a fever. Her body called for more cortisol, and there was none. She's vomiting. Her pressure is dropping.\nA stomach bug? Ask what she stopped. This is an emergency.\nDon't wait for a blood test. Hydrocortisone first, a hundred milligrams, into a muscle or a vein. Then fluids, fast.\nBeen on steroids for weeks? Don't just stop. Come down slowly, with your doctor, so the kitchen can warm up.\nShe felt well. That was the delivery talking.",
+ "story": "Hook: a hand drops a tablet box into a bin at 0.3 s, and the woman's legs fold, caught by the bathroom doorframe. Woman in her fifties in hijab. Travel to the adrenal glands, one cap on top of each kidney, and inside: a warm little kitchen, stove lit, golden cortisol going out; order slips slide down a tube from the pituitary under the brain. Steps: delivery boxes (tablets) pile up at the door, order slips stop, stove goes out, kitchen shrinks and frosts over. Boxes stop, stove still dark. A fever alarm rings, empty shelf. Score: CORTISOL gauge, tied to a PRESSURE gauge, always visible. Cream card crossed out: IT'S A STOMACH BUG. Numbered cards 1 HYDROCORTISONE, 2 FLUIDS; blood tube waits behind. Then a staircase of shrinking tablets while the stove slowly glows. End: she stands, box in her hand above the bin, loop.",
+ "facts": [
+  "Stopping long-term steroids, then vomiting, drowsy, low pressure -> sum.adr-summary-01, cards.adr-definition-01",
+  "Stopping glucocorticoids after more than 4 weeks is a red flag -> sum.63-s2-03",
+  "Steroid tablets tell the brain to stop the signal to the adrenals; abrupt stopping leaves too little; taper over weeks to months -> https://www.msdmanuals.com/home/multimedia/table/suppression-of-adrenal-function-by-steroid-medications",
+  "Low cortisol: weakness, vomiting, abdominal pain, shock, low glucose; infection is a common trigger -> cards.adr-presentation-02, cards.adr-definition-cl4, cards.adr-complications-06",
+  "Hydrocortisone 100 mg IM or IV first, then saline, no test first -> cards.adr-management-cl1"
+ ],
+ "note": "Rule kept. 'Weeks' is on the safe side: MSD advises against abrupt stopping after 2 to 3 weeks, the lesson flags more than 4 weeks. Independent review: Added 'This is an emergency' for lay listeners; small trims for room.",
+ "reviewed": true
+}

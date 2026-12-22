@@ -1,0 +1,17 @@
+{
+ "no": 207,
+ "lesson": 137,
+ "name": "tightcollar",
+ "title": "Her neck surgery went perfectly. Why is the nurse cutting the stitches open?",
+ "text": "Her thyroid surgery went well. Three hours later, she says her collar is too tight. She isn't wearing one.\nGo in, under the stitches. One small vessel has started to bleed. On your arm, that's a bruise. But here, the layers have been sewn shut. So the blood has nowhere to go.\nIt pushes on the windpipe. And it pushes on the veins that drain her throat. Now fluid gets stuck, and the lining inside swells. The pipe is squeezed from the outside and from the inside.\nSo now, every breath in makes a noise.\nSomebody wants a C.T., to be sure. But a growing neck, and a noisy breath? That is sure. And a scanner is a bad place to lose an airway.\nCall the surgeon, and the anaesthetist. Give oxygen. And open the wound right here. Skin first. Then the muscle layer below. Let the clot out.\nThe bleeding vessel can wait for theatre. Her next breath can't.\nShe takes one. A quiet one. The collar is off.",
+ "story": "Hook: woman in hijab in a ward bed, neat dressing on her neck; at 0.3 s her hand flies to her throat and a ghostly red collar snaps tight round it. Travel through the skin into a clean cross-section of the neck: skin, thin muscle layer, thyroid bed, windpipe in front of the food pipe, veins at the sides. A small vessel drips; blood fills the sealed space in baked steps, windpipe flattens a little, veins pinch, the inner lining puffs up. Score: AIRWAY bar, always visible, sinking. A wavy line for the noisy breath. Cream card GET A CT, scanner behind it, crossed out. Phone icons SURGEON, ANAESTHETIST; oxygen mask. Bedside: gloved hands, stitches lift, two layers part, dark clot rolls out (clean, no spurting), bar jumps up. Theatre doors wait behind. End: collar falls, she breathes, hand returns to the throat, loop.",
+ "facts": [
+  "Tight, growing swelling plus noisy breathing = airway threatened; recognition is clinical -> sum.136-s2-09, cards.sth2-c21-dia01",
+  "Can compress the airway within hours -> sum.136-s2-11",
+  "Immediate bedside opening and evacuation, no delay for scan or theatre -> sum.136-s2-10, cards.sth2-c21-man02",
+  "Direct compression plus venous and lymphatic congestion causing airway oedema; open skin and strap muscle layers -> https://psnet.ahrq.gov/sites/default/files/2023-01/spotlight_respiratory_distress_after_neck_surgery_two_cases_of_postoperative_cervical_hematoma.pdf",
+  "Oxygen, senior surgeon and anaesthetist at once; skin then muscles -> https://pmc.ncbi.nlm.nih.gov/articles/PMC9291554"
+ ],
+ "note": "Rule kept. Mechanism completed: swelling of the lining from blocked veins matters as much as the direct squeeze. REVIEW: text: 'That's the noise, every time she breathes in.' -> 'So now, every breath in makes a noise.' (the noise had not been mentioned before, unclear on first hearing).",
+ "reviewed": true
+}

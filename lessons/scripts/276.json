@@ -1,0 +1,17 @@
+{
+ "no": 276,
+ "lesson": 171,
+ "name": "pushedear",
+ "title": "One ear is sticking out. What's pushing it?",
+ "text": "Look at her from behind. One ear sticks out further than the other. Yesterday, it didn't. So what's pushing it?\nLast week, she had an ordinary ear infection. Pus, trapped behind the eardrum. Most of those clear.\nBut that little room has a back door. It opens into the bone behind the ear. And that bone isn't solid. It's full of tiny air pockets, like a honeycomb.\nThe pus moves in. One pocket fills, then the next. Then it breaks through the bone, collects under the skin, and shoves the whole ear down, and out. It's called mastoiditis.\nAnd on the other side of that bone, is the brain.\nSo this isn't just an earache any more. Hospital, today. An antibiotic into the vein, and an ear surgeon. Often, a C.T. scan. If pus has collected, they may have to open the bone, and clear it.\nAfter any ear infection, look behind both ears. Swollen, or sore to touch? Go now.\nTwo ears. They should match.",
+ "story": "Hook: back of a small girl's head, her father ties her hair; at 0.4 s he lifts it and one ear pops out, lower and further forward than the other. Travel in from the ear canal: eardrum, the small middle-ear room full of cloudy fluid, then a narrow passage at the back into the mastoid, built as a honeycomb of air cells. Baked steps: pockets fill one by one, the thin outer wall gives way, a pocket collects under the skin behind the ear, the ear is pushed DOWN and OUT. A thin plate of bone on the inner side with the brain beyond, glowing calm but close. Score: POCKETS FILLED counter, always visible. Card crossed out: IT'S JUST AN EARACHE. Drip goes in, C.T. slice lights up the filled side against the clear side, surgeon clears the pockets. End: two ears level from behind, hair falls, loop.",
+ "facts": [
+  "Most ear infections clear; some go back into the mastoid, towards the brain -> cards.ent-complications-01",
+  "Infection of air cells after AOM; pus breaks through bone, abscess behind the ear -> cards.ent-complications-02",
+  "Swelling, tenderness, pinna pushed down and out -> sum.170-s2-21",
+  "CT is the usual test -> cards.ent-complications-04",
+  "IV antibiotic; surgery if it fails or an abscess forms -> cards.ent-complications-07"
+ ],
+ "note": "",
+ "reviewed": true
+}

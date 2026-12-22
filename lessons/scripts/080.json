@@ -1,0 +1,19 @@
+{
+ "no": 80,
+ "lesson": 52,
+ "name": "dryriver",
+ "title": "His kidneys aren't broken. So why did they stop?",
+ "text": "Two days of vomiting, in August. Now there's a spoonful of dark urine, and a kidney test that has doubled. Are his kidneys ruined?\nWalk upstream. A kidney is a filter, and a filter needs a river. He's lost litres. What reaches it now is a trickle.\nSo the kidney does what a good kidney should. It holds on to the salt, and the water. It lets out almost nothing. And the waste that can't leave piles up in his blood.\nOn paper, it looks like kidney disease. But nothing is damaged. Not yet.\nAsk three questions. Is it starved? Is it burned? Is it blocked?\nBlocked means a stone, or a big prostate. Scan, and open the way out. Burned means the pipes inside are injured.\nAnd he's starved. So give his fluid back, and stop painkillers like ibuprofen. Do it early. Starve a kidney for too long, and it burns.\nBy morning, the jug is full, and pale. The filter was fine. It was waiting for the river.",
+ "story": "Hook: a clear jug, one dark drop falls in at 0.3 s and the stream stops dead. Man in work clothes on a bed, dry lips, sun glare outside. Travel upstream along the renal artery drawn as a river that shrinks to a thread over cracked mud, up to the filter: a round tuft of tiny vessels, intact. The kidney pulls salt and water back, waste dots pile up behind it. Score: RIVER level and WASTE level, both always visible, moving in opposite directions. Cream card crossed out: IT'S KIDNEY DISEASE. Signpost with three arms: STARVED (dry river), BURNED (dying cells in a tubule, muddy brown casts), BLOCKED (stone in a ureter below, full bladder under a big prostate). A painkiller box squeezes the inflow pipe, a hand takes it away. Drip runs, river rises, tuft glows. Clock warning: TOO LONG. End: jug fills pale, empties, one dark drop, loop.",
+ "facts": [
+  "Three buckets, starved, damaged, blocked -> cards.aki-def-07",
+  "Healthy kidney with too little blood hoards sodium and water, scant concentrated urine -> cards.aki-patho-02",
+  "Creatinine 1.5 times baseline or more = AKI -> sum.51-s2-01",
+  "Fluid makes it fade -> cards.aki-patho-04",
+  "NSAIDs squeeze the inflow vessel -> cards.aki-patho-10",
+  "Too little flow for too long injures the tubules -> cards.aki-patho-14",
+  "Blocked: prostate, stones; scan and relieve -> cards.aki-patho-cl5, sum.51-s2-17"
+ ],
+ "note": "Rule kept. Fluid is tied to this dehydrated man only: a kidney starved by heart failure is not simply given fluid. 'Burned' also covers toxins; show a drug icon on that arm of the signpost.",
+ "reviewed": true
+}

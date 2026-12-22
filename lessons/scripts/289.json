@@ -1,0 +1,16 @@
+{
+ "no": 289,
+ "lesson": 182,
+ "name": "saltrush",
+ "title": "He's Starving. Why Could a Big Meal Kill Him?",
+ "text": "He's three, and he's been starving for weeks. Somebody brings him a full plate. Why does the nurse take it away?\nBecause his body changed its fuel. It burned its own fat and muscle. And his cells ran low on salts. Phosphate, potassium, magnesium.\nHis blood test may look normal. The shelves are empty, but the shop window is still full.\nNow comes the big plate. Sugar floods in, and insulin rushes out. The cells open, and grab everything. The sugar, and with it, those last few salts, straight out of the blood.\nAnd the heart needs them to keep its rhythm. Now it skips. Water builds up, and it can fail.\nThat's refeeding syndrome. The danger isn't the food. It's the speed.\nSo he does get fed, today, but in hospital. Small amounts of a special milk, day and night. Vitamins. The missing salts. And blood tests. Then, over days, a little more.\nThe nurse comes back, with a small cup. That's how he gets to the plate.",
+ "story": "Hook: a heaped plate slides in front of a thin small boy (dressed, calm, seen from the side, dignified); at 0.4 s a nurse in a hijab gently slides it away and his eyes follow. Travel into the blood beside a cell wall. Storeroom inside the cell: shelves for PHOSPHATE, POTASSIUM, MAGNESIUM, almost bare, while the shop window (blood) still shows a few jars. Big meal: sugar cubes flood the stream, insulin keys open every cell door, sugar and the last jars are sucked IN, the window empties. Heart beside it: its rhythm line wobbles and skips, water rises round it. Score: SALTS IN THE BLOOD gauge, always visible. Card crossed out: FEED HIM UP FAST. Replay slowly: small cup, one key, jars refilled by drip at the same time, gauge steady; steps climb over days. End: small cup, then the full plate, loop.",
+ "facts": [
+  "Refeeding syndrome in a starved child: fluid overload, low electrolytes, high sugar, rhythm problems -> cards.nut-mana-05, sum.181-s2-07",
+  "Insulin surge drives phosphate, potassium, magnesium into cells; blood levels can look normal beforehand; arrhythmia and heart failure; vitamins, slow start; electrolytes corrected alongside feeding -> https://pmc.ncbi.nlm.nih.gov/articles/PMC2440847",
+  "Severely malnourished child in hospital starts on F-75 milk, moved up gradually over 2 to 3 days -> https://www.who.int/tools/elena/interventions/transition-feeding-sam",
+  "Medical complications: admit -> sum.181-s2-06"
+ ],
+ "note": "The lesson has the danger but not the mechanism or 'start low, go slow', so those were sourced (BMJ review, WHO). Added that feeding must not be withheld: he is fed the same day, slowly, in hospital. REVIEW: text: 'The danger isn't the hunger. It's the speed.' -> 'The danger isn't the food. It's the speed.' (starvation is itself dangerous).",
+ "reviewed": true
+}

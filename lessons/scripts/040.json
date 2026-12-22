@@ -1,0 +1,19 @@
+{
+ "no": 40,
+ "lesson": 13,
+ "name": "needlerain",
+ "title": "Blue toes, but a strong pulse. What's blocked?",
+ "text": "Two of his toes have turned blue. But put a finger on his foot, and the pulse is strong. So what's blocked?\nGo back four days. A doctor slid a thin tube up his main artery, to look at his heart. And at sixty eight, that artery isn't smooth. It's lined with crusty plaque.\nThe tube brushed past. The crust cracked. Out came cholesterol. Crystals, thin as needles.\nThey washed downstream. Past the place where you feel the pulse. Then the pipes got tiny. The crystals stuck.\nSome landed in his skin, and drew a purple net on his legs. Some landed in his kidneys. Week by week, they're failing.\nOne big clot would usually have taken the pulse away. No pulse, and a cold foot? That's an emergency. But here, starting a blood thinner can make things worse.\nNo drug melts the crystals. So protect the kidneys, give a statin, and avoid another tube if you can.\nBlue toes, strong pulse? See a doctor today. And say what happened last week.",
+ "story": "Hook: a sock comes off and two toes are blue at 0.3 s; a fingertip lands on the top of the foot and a strong pulse wave beats on screen. Man of sixty eight, hospital bed. Rewind four days: a thin catheter slides up from the groin into the aorta, whose wall is crusted yellow. It brushes a plaque, the cap cracks, a shower of clear flat needle crystals spills into the stream. Ride down with them: aorta, a side branch to the kidney where some turn off, thigh, top of the foot (pulse still beating), then vessels as thin as threads where they jam. Purple lace pattern spreads on the shin. Score: PULSE strong and KIDNEY falling, both always visible. Card crossed out: IT'S A BIG CLOT, with a split view: big clot, no pulse, cold foot = EMERGENCY. Kidney care, statin, catheter put away. End: sock comes off again, loop.",
+ "facts": [
+  "Blue toes with pulses, purple net, rising creatinine after a catheter -> sum.12-s2-01",
+  "Catheter cracks aortic plaque; crystals block small vessels -> cards.ces-patho-02, cards.ces-def-02",
+  "Needle-shaped clefts on biopsy -> sum.12-s2-03",
+  "Big embolus takes the pulse away -> cards.ces-def-08",
+  "Kidney function falls for 3 to 8 weeks -> cards.ces-patho-07",
+  "Anticoagulation has no proven benefit and may worsen it -> cards.ces-mx-06",
+  "No drug clears crystals; supportive care, statin, avoid procedures -> cards.ces-mx-02, cards.ces-mx-11"
+ ],
+ "note": "Independent review: 'starting a blood thinner' so nobody stops one they need; 'usually' for the lost pulse; the pulse is on the foot, not above the ankle; ends by sending blue toes to a doctor today.",
+ "reviewed": true
+}

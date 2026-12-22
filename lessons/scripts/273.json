@@ -1,0 +1,19 @@
+{
+ "no": 273,
+ "lesson": 170,
+ "name": "fullminute",
+ "title": "A toddler with a cough and a fever. Why is the doctor counting?",
+ "text": "She's two, she's coughing, and she's hot. The doctor hasn't touched her yet. Just watching her tummy, and counting. Counting what?\nGo down, to the very end of the lung. Tiny balloons. Air comes in, and oxygen slips across into the blood.\nBut in one corner, germs have moved in, and the balloons are filling with fluid. So every breath brings home a little less. To make up for it, she takes more.\nThat's what you count. One whole minute, while she's calm. At her age, forty or more is fast. From two months to a year, it's fifty. Fast means a doctor, today.\nThen a clip on her finger, for the oxygen.\nThe X-ray? Not for every cough. It can't tell you if it's a virus or bacteria. It's for the very sick ones.\nPneumonia, but she's drinking, and alert? Usually, that's an antibiotic by mouth, at home.\nCan't drink? Very sleepy? Blue lips, or low oxygen? Hospital. Now.\nForty six, says the doctor. That little tummy had already told her.",
+ "story": "Hook: a toddler on her mother's lap (mother in hijab), a small cough puff at 0.2 s, and big soft numbers start popping over her tummy with every rise: 1, 2, 3. Travel down the windpipe, branches narrowing, to a cluster of air sacs: thin walls, a blood vessel wrapped round, oxygen dots crossing. One corner clouds over with fluid and germs in pairs; fewer dots cross there. Chest silhouette speeds up in response. Score: BREATHS counter and a one-minute ring, both always visible. Age strip: 2 TO 11 MONTHS, 50. ONE TO FIVE YEARS, 40. Clip on the finger. Cream card crossed out: X-RAY EVERY COUGH. Two doors: DRINKING, ALERT = home with a syrup bottle. CAN'T DRINK, VERY SLEEPY, BLUE LIPS, LOW OXYGEN = hospital, oxygen first. End: ring closes at 46, restarts at 1, loop.",
+ "facts": [
+  "Fast breathing: 50 or more at 2 to 11 months, 40 or more at 1 to 5 years; clinical diagnosis -> sum.169-s2-05",
+  "Pneumonia is infection of the air sacs -> cards.lrt-definition-04",
+  "X-ray only with signs of severe pneumonia; cannot tell bacteria from virus -> cards.lrt-diagnosis-06",
+  "Oximeter first -> cards.lrt-diagnosis-18",
+  "No danger sign: oral amoxicillin at home -> cards.lrt-management-18",
+  "Danger signs -> cards.lrt-s4-add01, cards.lrt-management-04",
+  "Count for one minute in a calm child -> https://knowledgehub.health.gov.za/system/files/elibdownloads/2020-10/2019%20IMCI%20CHART%20BOOKLET.pdf"
+ ],
+ "note": "Rule kept. Danger signs added for parents. Independent review: 'She's watching her tummy' was ambiguous; added that fast breathing needs a doctor today, so a parent who counts knows what to do. Under two months the limit is sixty and the baby goes to hospital: put it in the caption.",
+ "reviewed": true
+}

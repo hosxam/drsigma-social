@@ -1,0 +1,18 @@
+{
+ "no": 163,
+ "lesson": 118,
+ "name": "wrongtunnel",
+ "title": "He's Bleeding Inside. Why Is the Scanner the Wrong Place?",
+ "text": "A motorbike, a wet road, and a swollen belly. The best scanner in the hospital is thirty steps away. Why does the surgeon say no?\nStart with what's happening inside. His spleen has split. It's soft, full of blood, tucked under the left ribs. And the belly can hide litres. He may barely complain.\nNow look at his pressure. It's falling, and the fluids aren't holding it.\nSend him to the scanner, and he's alone in a tunnel. Nobody's hands are on him. The picture will be beautiful. And it will come too late.\nSo bring a small ultrasound to the bed instead. Seconds. It can't tell you which organ. But it answers one question. Is there free fluid in there? Yes.\nLow pressure, and a belly full of fluid. That's not a scan. That's surgery, now, with blood running in.\nAnd if his pressure is steady? Then the scanner is exactly right.\nFor him, those thirty steps go the wrong way.",
+ "story": "Hook: a trolley races down a corridor to a junction with two glowing signs, SCANNER and THEATRE; at 0.4 s the surgeon's palm slaps the rail and stops it. Rider in a gown, helmet beside him, no wounds. Travel into the belly: the spleen under the LEFT ribs, behind the stomach, a split in its capsule, blood spreading into the space around the bowel, level rising (clean, flat shapes). Score: BLOOD PRESSURE gauge, always visible, with a fluid bag that lifts it briefly before it sinks. Imagined version in blue tint: he slides into the tunnel alone, the gauge drops outside the glass. Card crossed out: SCAN TO BE SURE. Back at the bed: small probe on the belly, black stripe of fluid appears, stamp FREE FLUID: YES. Doors swing to THEATRE, blood bags run. Split panel: STEADY PRESSURE goes to the scanner. End: trolley back at the junction, loop.",
+ "facts": [
+  "Spleen injured most often in blunt trauma, bleeds into the belly; left ribs -> sum.117-s2-01, cards.st2-definition-04",
+  "2 to 3 L can be lost, pain often mild -> sum.117-s2-24, cards.st2-presentation-06",
+  "Unstable with positive FAST: straight to laparotomy, not CT -> cards.st2-management-02, cards.st2-management-15",
+  "FAST finds free fluid, not the organ -> cards.st2-s3-add01",
+  "Stable: contrast CT is the gold standard -> cards.st2-diagnosis-09",
+  "Blood products, not saline -> sum.117-s2-25, sum.117-s2-22"
+ ],
+ "note": "Rule kept, with its other half added: a stable patient does go to CT. 'Thirty steps' is a story detail, not a clinical figure. Review: 'surgery' instead of 'theatre', which lay listeners may not understand.",
+ "reviewed": true
+}

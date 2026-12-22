@@ -1,0 +1,17 @@
+{
+ "no": 41,
+ "lesson": 14,
+ "name": "namelessgerm",
+ "title": "The antibiotic is ready. Why does the doctor put it down?",
+ "text": "She's had a fever for three weeks. The antibiotic is ready. And the doctor puts it back down.\nFirst, listen to her heart. There's a new whoosh. A valve is leaking.\nOn the edge of that valve sits a small, rough clump. Germs, wrapped in clot and slime. And with every beat, the blood washes a few of them away.\nCatch those in a bottle, let them grow, and the lab can give you their name. The name picks the drug. And she'll need that drug for weeks.\nNow try antibiotic first. The loose ones die, so the bottle can stay empty. But deep in the slime, the clump lives on. You've lost the name, and kept the germ.\nSo, bottles first. At least three sets, half an hour apart. Then an ultrasound of the heart.\nBut if she's crashing? Bottles fast, then the antibiotic straight away. Nobody waits for a name.\nIt's called infective endocarditis.\nNow the doctor picks the antibiotic up again. This time, it knows who it's looking for.",
+ "story": "Hook: a syringe tray is set down with a clack at 0.4 s, inches from the drip, and the doctor's hand stays flat on it. Woman of forty in hijab, flushed, tired. Stethoscope: a clean heartbeat line grows a fuzzy whoosh. Travel into the LEFT side of the heart, to the mitral valve: two pale leaflets, a rough crumb on the edge, germs glowing under a slime coat. Every beat a few float off down the stream. Score: NAME card with letters filling in or fading, always visible. Path A: antibiotic first, floating germs vanish, culture bottle stays clear, NAME fades to question marks, clump still glows. Card crossed out: ANTIBIOTICS FIRST. Path B rewinds: three bottle sets, clock 30 MIN apart, colonies grow, NAME appears. Red branch: pressure crashing, bottles then drug back to back. End: hand lifts the syringe, loop.",
+ "facts": [
+  "Vegetation: germs in a clump on a valve; clot of fibrin and platelets -> cards.ie-definition-02, cards.ie-patho-02",
+  "New regurgitant murmur, subacute over weeks -> sum.13-s2-01",
+  "Biofilm shields bacteria, treatment runs for weeks -> cards.ie-patho-10",
+  "At least 3 sets, 30 minutes apart, before antibiotics, then echo -> sum.13-s2-02, cards.ie-management-02",
+  "Stable patients can wait for the result; seriously ill get empirical antibiotics right after cultures -> sum.13-s2-04, cards.ie-management-04"
+ ],
+ "note": "Rule kept, with the exception stated aloud: a very sick patient gets antibiotics straight after quick cultures.",
+ "reviewed": true
+}

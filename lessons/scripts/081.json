@@ -1,0 +1,17 @@
+{
+ "no": 81,
+ "lesson": 53,
+ "name": "emptybins",
+ "title": "His Kidney Test Is Perfect. So Why Are His Medicines Piling Up?",
+ "text": "His kidney test came back perfect. So why are his medicines piling up in his blood?\nHe's sixty four. He's spent weeks in intensive care. Look at his arms. The muscle has melted away.\nHow do we test a kidney? We look for rubbish. Muscle makes a waste called creatinine, all day long, and the kidneys carry it out. A lot left in the blood? The cleaner isn't working.\nBut what if the house hardly makes any rubbish?\nHe has almost no muscle. So there's almost no waste. His kidneys are failing, and the blood still looks clean. The computer does the sum, and says, a hundred and ten. Great kidneys.\nIt never saw his arms.\nSo he gets the full dose. The kidneys can't clear it. And the next dose lands on top.\nSo add another marker, cystatin C. It hardly depends on muscle. Test both. Then choose the dose.\nEmpty bins, a spotless report. Before you praise the cleaner, ask who's been making the rubbish.",
+ "story": "Hook: a lab sheet stamps down, EGFR 110 with a green tick, and at 0.4 s pill beads start stacking up in the glass vessel beside it. Man of 64 in an intensive care bed, thin arms, blanket. Travel into the blood, then the kidney filter as a cleaner with a cart at the back door of a house. Failing kidney, normal muscle: bags pile up, alarm. Then his house: tiny muscles drop one bag, the cleaner is half asleep, the yard still looks clean. Score: two gauges, REPORT (110, green) and REAL KIDNEY (low, red), always visible. Card crossed out: EGFR 110, GREAT KIDNEYS. Doses stack: 1, 2, 3. Cystatin C beads arrive from every cell, not from muscle, and heap up at the filter: the report gauge drops to meet the real one, dose tablet is cut smaller. End: empty bins, sheet stamps again, loop.",
+ "facts": [
+  "64, weeks in ICU, wasted, creatinine 0.6, eGFR 110 -> cards.ckd-diag-01",
+  "Creatinine is a waste product of muscle -> cards.ckd-def-08",
+  "Low muscle, little creatinine, eGFR falsely high, risk of overdosing -> cards.ckd-diag-04",
+  "Cystatin C does not depend on muscle; combined creatinine-cystatin eGFR recommended -> cards.ckd-diag-06",
+  "Dose kidney-cleared drugs by eGFR -> sum.52-s2-03"
+ ],
+ "note": "Rule refined: KDIGO in the lesson prefers the combined creatinine and cystatin C estimate, so the script says test both. Review: 'hardly depends', because muscle has a minimal, not zero, effect on cystatin C (https://www.ccjm.org/content/92/9/546).",
+ "reviewed": true
+}

@@ -1,0 +1,17 @@
+{
+ "no": 268,
+ "lesson": 167,
+ "name": "headlast",
+ "title": "His Body Is Out. Why Is His Head the Hardest Part?",
+ "text": "His feet are out. His body is out. And the midwife has stopped smiling. What's left?\nThe biggest part. His head.\nMost babies come head first. The head is wide and firm. It pushes on the door of the womb, until the door is open wide enough. Then the rest usually follows.\nThis baby sat the other way up. Breech. His bottom came first, and that's narrower. So the door opened enough for that. Now here comes the head, and it may not fit.\nAnd beside it runs the cord. That's his oxygen. A stuck head squeezes it.\nSo the time to act is weeks before. A trained doctor can try to turn him, with two hands on her belly. It works about half the time.\nIf it doesn't, they plan. One foot hanging low, or the head tipped back? A caesarean. Otherwise, a caesarean or a breech birth, with a skilled team.\nHead first, the head opens the door. Head last, somebody has to plan for it.",
+ "story": "Hook: a wooden stacking toy shaped like a baby drops bottom first through a round hole and jams at the head at 0.4 s. No nudity: everything else is a clean side cutaway of the womb. Version one, head down: firm round head presses the cervix, DOOR gauge opens to wide, the rest glides out. Version two, breech, hips first, spine and head up: narrow bottom passes, DOOR gauge stops short, head meets the rim, cord beside the head flattens and its oxygen light dims. Score: DOOR WIDTH gauge against a HEAD WIDTH mark, always visible. Cream card crossed out: THE HARD PART IS OVER. Rewind calendar to the last weeks: ultrasound, two hands on the belly roll the baby round (somersault forward), coin showing about half. Two plan cards: CAESAREAN, SKILLED TEAM. End: toy lifted, turned head first, drops through, loop.",
+ "facts": [
+  "Breech lies head up, bottom or feet leading -> cards.bre-def-02",
+  "Bottom is a poor dilating wedge, narrower than the head; cervix opens less; head trapped, cord squeezed -> cards.bre-pat-02",
+  "ECV from 37+0 weeks, 36+0 in first pregnancies; success about 50% -> cards.bre-man-02, cards.bre-def-08",
+  "Footling or hyperextended neck: caesarean -> cards.bre-pre-04",
+  "Declined or failed ECV: counsel planned vaginal breech with skilled attendant versus caesarean -> cards.bre-man-12"
+ ],
+ "note": "Hook idea was wrong: the head is the largest part, not the smallest. The narrow bottom goes first and the biggest part comes last. Rule widened to what to do: find breech early, offer turning. Also red flags but not narrated: estimated weight over 3.8 kg or under the tenth centile.",
+ "reviewed": true
+}

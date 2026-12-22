@@ -1,0 +1,18 @@
+{
+ "no": 132,
+ "lesson": 99,
+ "name": "tightsleeve",
+ "title": "Her baby is six weeks old. How did he hurt her wrist?",
+ "text": "Her baby is six weeks old. He can't even hold up his own head. So how did he hurt her wrist?\nShe didn't fall. But every time she scoops him up, thumbs out wide, it burns, right at the base of the thumb.\nLook under the skin. Two cords pull the thumb outwards. They slide through one short sleeve, strapped to the bone.\nLift him, and they slide. Put him down, and they slide back.\nThe cords get sore. The sleeve grows thick. And something that used to glide, now has to drag.\nWant to check? Hold her thumb, and tip the wrist towards the little finger. If it bites on the thumb side, that's De Quervain's.\nIt usually doesn't need an X-ray. It needs rest. Change the way she lifts, and splint the thumb, above all at night.\nStill sore? A steroid injection. Surgery, only if that fails.\nBut if she fell on it? Think of a break.\nHe'll only get heavier. Give her thumb a night off.",
+ "story": "Hook: two hands with thumbs spread scoop a wrapped baby from a cot; at 0.4 s the thumb side of one wrist flashes orange and she winces. Mother in hijab, night lamp, six-week calendar. Travel under the skin on the thumb side: two pale tendons side by side running over the end of the radius into the thumb, held by one short tight sleeve. Steps baked: smooth glide, repeated lifts, sleeve wall thickens, tendons catch and drag. Score: GLIDE bar shrinking with a lift counter, always visible. Test scene: thumb held, wrist tipped towards the little finger, flash at the thumb-side bone. Card crossed out: SHE BROKE IT. Splint wraps wrist and thumb, moon rises, sleeve calms, glide returns. Small later icons: injection, then surgery. Side branch: FELL ON IT = X-RAY. End: hands scoop the baby again, no flash, loop.",
+ "facts": [
+  "Two thumb tendons in a tight tunnel, worse with grip and lifting -> cards.stb-definition-02",
+  "Sheath thickens and tendons stop gliding; postpartum, often 4 to 6 weeks after birth -> cards.stb-patho-02",
+  "Finkelstein test -> cards.stb-diagnosis-04",
+  "X-ray usually not needed -> cards.stb-diagnosis-10",
+  "Activity change, thumb splint especially at night, injection, surgery if severe or not better at 6 weeks -> cards.stb-management-08",
+  "A fall with snuffbox pain suggests scaphoid fracture -> cards.stb-s3-aud01"
+ ],
+ "note": "'Saw through' in the brief is misleading: the sleeve thickens and the tendons drag. Not called inflammation, as the lesson says it is not.",
+ "reviewed": true
+}

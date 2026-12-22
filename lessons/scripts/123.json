@@ -1,0 +1,21 @@
+{
+ "no": 123,
+ "lesson": 89,
+ "name": "corkscrew",
+ "title": "The Sore Healed by Itself. Why Is That Bad News?",
+ "text": "It was a small sore. It didn't hurt, and a few weeks later, it was gone. He forgot about it. It didn't forget about him.\nThe germ behind it is shaped like a corkscrew. It slips in during sex. And within hours, it's in the glands. The sore only shows up weeks later.\nSo when the skin closes, nothing has ended. The guest is already inside.\nA month or two later, spots. On his palms, and his soles. They don't itch. And they fade too.\nThen silence, sometimes for years. But it can reach the eyes, the brain, and the big artery from the heart.\nSo skip the cream. Do a blood test. If it's early and it's negative, repeat it.\nIt's called syphilis. And penicillin cures it. Caught early, that's usually one injection.\nPartners need a test too. And so does every pregnant woman, at her first visit, because it can reach the baby.\nPain would have sent him to a doctor. Don't wait for pain.",
+ "story": "Hook: a calendar page flips and a small round mark on a plain patch of skin fades to nothing in 0.4 s; a man shrugs and closes his locker. Keep it respectful: no private parts, only a neutral patch of skin with a clean, firm-edged spot. Travel through the skin: a slim corkscrew germ turns its way between cells into a vessel, reaches a gland under a clock marked HOURS. Behind it the skin closes like a sliding door. Score: a body map with a slowly spreading glow, always visible, that keeps growing while the skin looks clear. Palms and soles show flat, coppery spots, then fade. Years flip; glow touches eye, brain, aorta. Card crossed out: IT'S GONE. Blood tube, one injection vial, glow goes out. Partner and pregnant woman in hijab each get a test tube. End: calendar page, loop.",
+ "facts": [
+  "Corkscrew-shaped bacterium -> cards.sti-definition-07",
+  "Reaches nodes within hours, spreads through the body -> cards.sti-patho-08",
+  "Painless chancre 3 to 4 weeks after exposure, heals alone in 3 to 12 weeks -> cards.sti-presentation-05",
+  "Rash on palms and soles 6 to 12 weeks after the chancre, usually not itchy -> cards.sti-presentation-07",
+  "Rash fades untreated, then silent for years; eyes; curable; partners tested -> https://www.cdc.gov/syphilis/about/index.html",
+  "Brain and aorta -> cards.sti-complications-06, cards.infect-s5-add01",
+  "Blood tests negative for the first 3 to 6 weeks -> cards.sti-diagnosis-08c",
+  "Early: one dose benzathine penicillin -> cards.sti-management-10",
+  "Screen every pregnant woman at first visit -> cards.sti-complications-07"
+ ],
+ "note": "Hook 'healed by itself' kept in the title. Late latent disease needs three weekly doses and neurosyphilis two weeks in the vein, so the script says 'caught early, usually one injection'. Rash timing rounded: 6 to 12 weeks after the sore. Independent review: No change needed.",
+ "reviewed": true
+}

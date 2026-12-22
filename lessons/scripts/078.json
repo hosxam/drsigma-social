@@ -1,0 +1,18 @@
+{
+ "no": 78,
+ "lesson": 50,
+ "name": "saltbrake",
+ "title": "His sodium was fixed overnight. Why can't he move?",
+ "text": "On Monday, his sodium was dangerously low. By Tuesday, it was perfect. On Friday, he can't move his legs. What went wrong?\nGo back two weeks. He was drinking, and barely eating. His blood slowly filled with water. And water crept into his brain cells.\nThe skull won't stretch. So they threw out some of their own salts, to fit. Clever. But it takes days to undo.\nThen came the drip. By morning, his blood was salty again. And water follows salt. It rushed out of the cells. They shrivelled. And in the brainstem, the insulation came off the wires.\nHis brain still gives the order. It never arrives.\nSo was the drip wrong? No. If low sodium causes a seizure, he needs strong salt, now. Small doses, until the sodium is up by four to six.\nThen, the brake. No more than ten in a day. For a drinker, or anyone underfed, eight. Climbing too fast? Stop the salt, and call a senior.\nMonday needed a push. Tuesday needed a brake.",
+ "story": "Hook: a wall gauge marked SODIUM slams from LOW to NORMAL at 0.3 s, green tick, then the patient's foot under the blanket refuses to lift, day card flips to FRIDAY. Rewind two weeks: man, fifties, empty plates. Travel into brain tissue: round cells taking in blue water, pressing on bone; they push white salt grains out and shrink back to size. Drip opens, salt pours into the vessel outside, blue water streams OUT of the cells, they shrivel in baked steps. Dive to the centre of the pons: nerve cables, cream insulation peels, light pulses stop halfway. Score: SODIUM needle with a red speed limit, +10 A DAY, second mark +8, always visible. Card crossed out: FASTER IS BETTER. Replay: small bolus, needle up 4 to 6, seizure storm calms, brake pedal pressed, needle climbs slowly, insulation stays on. End: gauge again at LOW, loop.",
+ "facts": [
+  "Water enters brain cells and they swell -> cards.nwa-def-cl1",
+  "Cells shed solutes to adapt, cannot recapture them quickly, rapid correction dehydrates tissue and strips myelin; symptoms usually 1 to 14 days later -> https://www.ncbi.nlm.nih.gov/books/NBK551697/",
+  "ODS: flaccid paralysis, central pons, alcohol and undernutrition raise risk -> sum.49-s2-33, cards.nwa-comp-02",
+  "Seizure: 3% saline boluses until up 4 to 6 mmol/L -> sum.49-s2-02, cards.nwa-mgmt-04",
+  "Limit 10 in 24 h, 8 with ODS risk -> cards.nwa-mgmt-07",
+  "Overshoot: stop hypertonic saline, re-lower, escalate to a senior -> cards.nwa-mgmt-cl1, sum.49-s2-35"
+ ],
+ "note": "What-we-see line refined: the cells first adapt by shedding salts, then shrivel during fast correction. Units (mmol/L) belong on screen.",
+ "reviewed": true
+}

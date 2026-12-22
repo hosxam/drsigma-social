@@ -1,0 +1,17 @@
+{
+ "no": 122,
+ "lesson": 88,
+ "name": "longwayhome",
+ "title": "Why Does a Gut Worm Make Him Cough?",
+ "text": "This worm lives in the gut. So what is it doing in his lungs?\nHe's six. He ate a carrot, straight from the garden. And in the soil on it was an egg, too small to see.\nIt hatches in his bowel. That's home. But the young worm leaves.\nIt bores into the blood. Through the liver. Through the heart. And out to the lungs, where the vessels get so thin that it's stuck. So it breaks through, into the air. And he starts to cough.\nThen it climbs, up to his throat. And he swallows it.\nBack in the bowel, it grows up.\nA chest infection? An antibiotic won't touch this. Look in his blood. A crowd of eosinophils, the cells that come out for worms.\nIn the lungs, you treat the wheeze. In the gut, a worm medicine clears it.\nVomiting, with belly pain? Hospital. Many worms can block the bowel.\nIt's called Ascaris. Wash the hands. Wash the carrot. And it never gets to travel.",
+ "story": "Hook: a boy coughs and a tiny cartoon-free, realistic pale worm larva shoots up a glowing windpipe at 0.4 s, freeze, question mark. Rewind to a vegetable garden: small muddy hand, carrot, bite. Map view of the body, one glowing line drawn as we travel: bowel, through the wall, portal vein, liver, right side of the heart, lung vessels narrowing until the larva is stuck, out into an air sac, up the airways, over the throat, swallow, down the food pipe, stomach, bowel. Order must be exact. Score: a route bar with five stations, GUT, BLOOD, LUNG, THROAT, GUT, always visible. Cream card crossed out: IT'S A CHEST INFECTION, antibiotic capsules bounce off. Blood film with pink-grained eosinophils gathering. Inhaler at the LUNG station, worm tablet at the GUT station. Belly icon with a tangle, HOSPITAL. End: tap runs over hands and carrot, egg washes away, bite, loop.",
+ "facts": [
+  "Swallowed eggs from soil or hands soiled with human faeces -> cards.par-definition-04",
+  "Hatch, cross the wall, portal vein, liver, lungs, climb, swallowed, become adults -> cards.par-patho-02, https://www.cdc.gov/dpdx/ascariasis/index.html",
+  "Lung phase cough, wheeze, eosinophilia -> sum.87-s2-01",
+  "Lung phase: treat symptoms, worm drugs typically not used; gut infection is treated -> cards.par-management-16, cards.par-management-16b",
+  "Tangled worms block the bowel in children: colicky pain, vomiting -> cards.par-patho-04"
+ ],
+ "note": "Rule kept. Eosinophils can be normal once the worms are in the gut, so the script ties the clue to the cough phase. In pregnancy the worm drug is pyrantel, not narrated.",
+ "reviewed": true
+}

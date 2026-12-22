@@ -1,0 +1,20 @@
+{
+ "no": 120,
+ "lesson": 86,
+ "name": "getawaycar",
+ "title": "He Only Drank Fresh Milk. Why Has He Sweated for Weeks?",
+ "text": "The fever comes back in the evening. By morning, his sheets are soaked. Five weeks now. Where is it hiding?\nHe has a few goats. Every day he drinks the milk warm, straight from the bucket.\nIn that milk was a germ called Brucella. His white cells found it, and swallowed it. That should've been the end.\nBut this germ can live in there. It multiplies, inside the very cell that was sent to kill it. Like a thief, hiding in the back of the police car. And the car drives him around. Spleen. Liver. Spine.\nJust a virus? After five weeks, ask a better question. What do you drink?\nThen test his blood, and warn the lab, they can catch it too.\nNow the trap. One antibiotic, one week. He feels better, and it comes back. It takes two antibiotics, together, for at least six weeks, to reach the ones in hiding.\nAnd the milk? Boil it. Goat, sheep, cow, or camel.\nThe sun goes down. Tonight, the sheets stay dry.",
+ "story": "Hook: sun drops behind a farm window at 0.3 s and a sleeping man throws off a soaked sheet, thermometer shooting up. Goat farmer, warm milk drunk unboiled. Travel into the blood: tiny short rods, small as grains. A white cell swallows some; the bubble around them should dissolve them, the lights inside dim, but the germs settle and double. Cut to the image: a thief ducking low in the back of a police car, car driving along a vessel road with signs SPLEEN, LIVER, SPINE. Score: TEMPERATURE wave line rolling up and down across five weeks, always visible. Cream card crossed out: IT'S A VIRUS. Blood bottle with a warning label for the lab. One drug for one week: wave flattens, returns. Two drugs, six week calendar: wave goes flat. Milk boils in a pot. End: sunset, dry sheet, loop.",
+ "facts": [
+  "Raw goat, sheep, cattle, camel milk; local disease in the UAE -> cards.bru-definition-06, cards.bru-definition-06b",
+  "Weeks of waves of fever with drenching sweats, evening fever -> cards.bru-presentation-02, cards.bru-presentation-02b, cards.brucel-s2-add01",
+  "Hides inside cells -> cards.bru-patho-06",
+  "Lives and multiplies in macrophages, which carry it to other organs -> https://pmc.ncbi.nlm.nih.gov/articles/PMC4478208",
+  "Spleen, liver, spine -> cards.bru-presentation-06, cards.bru-complications-02",
+  "Warn the lab -> cards.bru-diagnosis-02",
+  "Two drugs, six weeks; one drug relapses -> sum.85-s2-02, cards.brucel-s4-add01",
+  "Boiling milk works -> cards.bru-management-09"
+ ],
+ "note": "Rule kept. Drugs not named because they differ under ten years and in pregnancy, and 5 to 15% still relapse, so follow-up for a year belongs in the caption. REVIEW: text: 'together, for six weeks, to reach' -> 'together, for at least six weeks, to reach' (brain, heart disease need longer (sum.85-s2-02)); text: 'And tonight, the sheets' -> 'Tonight, the sheets' (length only); text: 'That should have been the end' -> 'That should've been the end' (length only).",
+ "reviewed": true
+}

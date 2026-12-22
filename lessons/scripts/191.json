@@ -1,0 +1,17 @@
+{
+ "no": 191,
+ "lesson": 131,
+ "name": "thinpouch",
+ "title": "He's Losing a Lot of Blood and Feels Nothing. Where Is It Coming From?",
+ "text": "The toilet is full of blood. And he feels no pain at all. Where is it coming from?\nHe's seventy two. Something this bad should hurt.\nTravel up, into the large bowel. Over the years, small pouches have pushed out through the wall. They come out at its weak spots. And the weak spots are where the blood vessels pass through.\nSo a small artery ends up stretched over the pouch. One day, it gives way. Straight into the bowel.\nNothing is swollen. Nothing is infected. It just pours.\nIt must be cancer? It could be, so somebody has to look. But a sudden, heavy, painless bleed is often one of these pouches. Diverticula.\nMost stop by themselves. Don't bet on it at home. Go to hospital, now.\nFirst, fluids, and blood if he needs it. Is he steady? Then a camera. Still pouring, and his pressure is falling? A C.T. of the vessels, to find the leak.\nNo pain was never good news. That pipe just has no alarm.",
+ "story": "Hook: a white bathroom, a man of 72 seen from behind, the water in the bowl turns red in 0.3 s (flat colour, no gore), his hand rests calmly on his belly, a PAIN gauge stays at ZERO. Travel up into the large bowel. Cut-away wall: muscle bands with small gaps where arteries pass. Baked steps: the lining bulges through a gap, becomes a pouch, the artery is lifted and stretched over its dome, thins, opens, red stream into the bowel. Score: BLOOD LEVEL falling, PAIN flat at zero, both always visible. Cream card crossed out: IT MUST BE CANCER, small tag SOMEONE STILL LOOKS. Hospital: fluid bag first. Fork: STEADY = camera; STILL POURING = C.T. of the vessels with one bright leaking dot. A clip closes it. End: PAIN gauge still zero, back to the bathroom, loop.",
+ "facts": [
+  "Painless bright or maroon bleeding, usually moderate to severe, commonest cause of acute lower GI bleeding in adults; most stop spontaneously -> https://www.msdmanuals.com/professional/gastrointestinal-disorders/diverticular-disease/colonic-diverticulosis",
+  "Pouches push out at weak points next to vessels; arteriole stretched and torn -> same MSD page",
+  "Diverticula are mucosal pouches -> lesson 131 header",
+  "Resuscitate first; stable: colonoscopy; ongoing and significant: CT angiography -> sum.130-s2-18, sum.130-s2-19",
+  "Serious causes must be excluded -> cards.sco-definition-08"
+ ],
+ "note": "Rule kept, but 'unstable = CT angiogram' needs resuscitation first, so fluids and blood come before the scan. MSD calls the vessel mechanism proposed, not proven; an upper source also has to be excluded in an unstable patient (left out for length).",
+ "reviewed": true
+}

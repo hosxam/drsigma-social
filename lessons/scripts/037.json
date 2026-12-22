@@ -1,0 +1,17 @@
+{
+ "no": 37,
+ "lesson": 10,
+ "name": "midsprint",
+ "title": "Two People Faint. Both Wake Up. Why Is Only One in Danger?",
+ "text": "Two people faint today. Both wake up. Both say, I'm fine. Only one of them is in danger. Which one?\nThe first is having a blood test. She sees the needle. She goes warm, then sweaty, then pale. And down she slides.\nLook at her heart. A nerve has pulled the brake. The beat slows, the vessels open, the pressure drops. Lying flat, the blood comes back, and so does she.\nThe second is running for a ball. No warning at all. He drops in the middle of the sprint.\nLook at his heart. It was working flat out. And either the rhythm broke, or the way out was blocked. This time, it came back. Next time, it might not.\nSo ask what they were doing. Ask if they felt it coming. Ask if anyone in the family died young. And both get a heart tracing.\nDuring effort, or a strange tracing? A heart doctor, within a day. No running, no driving, until they say so.\nShe saw it coming. He didn't.",
+ "story": "Hook: split screen. Left, a student in hijab in a blood-test chair; right, a young man sprinting on a pitch. At 0.4 s both drop, same frame, same thud. Rewind each. Left: needle, cheeks turn pale, sweat beads, slow slide into the nurse's arms. Travel to her heart: a nerve pulls a brake lever, beat slows, vessels widen, pressure falls; legs flat, blood runs back, colour returns. Right: no warning lamp, mid-stride fall, arms down. His heart at full speed: rhythm line breaks into chaos, then a second view, thick muscle narrowing the way out. Score: two heart traces side by side with a WARNING lamp, lit left, dark right, always visible. Card crossed out: A FAINT IS A FAINT. Three question icons: DOING WHAT, WARNING, FAMILY. Both get twelve leads. Right branch: HEART DOCTOR, 24 H, boots hung up. End: both sit up, I'M FINE, loop.",
+ "facts": [
+  "Student at blood test vs man mid-sprint -> cards.syn-presentation-01",
+  "Reflex faint: vagal brake, vessels open; prodrome of warmth and sweating -> cards.syn-patho-07, cards.syn-presentation-02",
+  "Exertion, no warning, family sudden death under 40: cardiac; injury because no warning -> cards.syn-presentation-04, cards.syn-complications-02",
+  "Arrhythmia or obstruction (aortic stenosis, HCM), worse with exercise; next episode may be fatal -> cards.syn-patho-12, cards.syn-complications-04",
+  "12-lead ECG for everyone; red flag: cardiology within 24 hours -> sum.9-s2-23"
+ ],
+ "note": "Rule kept. 'No running until then' is a safety line; the lesson itself only stops driving. A faint just AFTER a run is more often simple (cards.syn-presentation-05), so the storyboard must show him mid-stride. REVIEW: text: 'And no running until then.' -> 'No running, no driving, until they say so.' (a hidden cause may outlast the first visit, and the lesson bars driving until the cause is found).",
+ "reviewed": true
+}

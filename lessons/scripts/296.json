@@ -1,0 +1,18 @@
+{
+ "no": 296,
+ "lesson": 189,
+ "name": "unsignedform",
+ "title": "He refuses the surgery that would save him. Who decides?",
+ "text": "The pen is on the table. The form is ready. And he smiles, and says, no thank you. Now what?\nHe's sixty six. The operation could save his life. His son says, make him.\nBut look at what a signature is made of. He can understand. He's been told everything. And nobody is pushing him. Take one away, and it's only ink.\nSo check them. Is his mind clear, or is it the sedative? Does he know what no means? Ask him, in his own words.\nHe tells you, calmly. He could die of this.\nThen it's his decision. Not yours. Not his son's. In Dubai, the code says so, even when the choice may end his life.\nWrite down what you explained, and what he chose. And then stay. He said no to an operation. He didn't say no to you.\nA child, or someone who can't decide, in an emergency? That's different. You treat.\nThe form is still blank. And he can still change his mind.",
+ "story": "Hook: a pen slides across a table to an older man; at 0.4 s he gently slides it back. Quiet hospital room, son standing, surgeon in scrubs with folded arms, everyone dignified. Travel into the signature line itself: the ink breaks into four pillars, CLEAR MIND, FULL FACTS, UNDERSTANDS, NO PRESSURE. Remove one and the signature crumbles; put it back. Score: the four pillar lights, always visible, lit one by one as the doctor checks: sedative drip looked at, picture of the operation, his own speech bubble, son stepping back. Cream card crossed out: THE DOCTOR KNOWS BEST. Second small one: LET HIS SON SIGN. Notes being written, a follow-up date, a chair pulled closer. Side tile: CHILD, OR CANNOT DECIDE, IN AN EMERGENCY: TREAT. End: blank form, open door in warm light, pen rolls back to the middle, loop.",
+ "facts": [
+  "Capacity, information, understanding, voluntariness -> cards.fcn-patho-02",
+  "Sedatives can cloud capacity -> cards.fcn-patho-03; teach-back -> sum.188-s2-01",
+  "Capable informed adult may refuse even if it may lead to death (Dubai code 2025) -> cards.consen-s2-add01, sum.188-s2-05",
+  "Relatives cannot overrule -> cards.fcn-presentation-05",
+  "Document and arrange follow-up, keep caring -> sum.188-s2-06, cards.fcn-presentation-04",
+  "Emergency without possible consent: treat; child whose parents refuse life-saving care: treat and escalate -> sum.188-s2-18, sum.188-s2-22"
+ ],
+ "note": "Rule kept. Added the exception for a child or a person who cannot decide in an emergency.",
+ "reviewed": true
+}

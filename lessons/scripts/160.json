@@ -1,0 +1,17 @@
+{
+ "no": 160,
+ "lesson": 117,
+ "name": "pushedair",
+ "title": "He can't breathe. Why not put the tube in first?",
+ "text": "He came off his motorbike, and he can't breathe. Every hand reaches for the tube. One doctor says, wait. Why?\nShe listens. The left side has breath. The right side is silent.\nNow, when you breathe, your chest pulls air in. A machine pushes.\nAnd his right lung is torn. The tear works like a one way valve. Air slips out, around the lung, and it can't come back. It's already pressing on the big veins that fill his heart.\nSo put the tube in, and squeeze the bag. Where does that air go? Out through the tear. You aren't filling a lung. You're pumping up the trap. And his heart runs empty.\nOne silent side, hollow as a drum, and a falling pressure? That's a tension pneumothorax. Don't wait for a picture.\nLet the air out first. A needle, or a finger, through the side of the chest. Then a drain, straight away.\nHis pressure climbs. And now, if he still needs it, pass the tube.",
+ "story": "Hook: trauma bay, helmet on the floor; a hand squeezes a ventilation bag at 0.3 s and the man's right chest swells instead of moving. Freeze, a second hand stops it: WAIT. Travel inside the chest from the front (his RIGHT is on the viewer's left): right lung shrunken with a small flapped tear, air packed round it, heart and windpipe shoved to his LEFT, great veins pinched. Comparison strip: YOUR CHEST PULLS, arrow in; THE BAG PUSHES, arrow in. Pushed air streams out of the flap in baked steps. Score: BLOOD PRESSURE bar falling with each squeeze, always visible. Cream card crossed out: INTUBATE NOW. A smaller one: WAIT FOR THE X-RAY. Needle in the side of the chest, fourth or fifth space, hiss of air, heart swings back, veins fill, drain follows. Order tiles: AIR OUT, DRAIN, TUBE. End: hand returns to the bag, loop.",
+ "facts": [
+  "One-way valve, trapped air, less blood back to the heart -> cards.st1-patho-02, cards.st1-patho-02b",
+  "Positive pressure pushes more air through the leak -> cards.st1-patho-04",
+  "Silent side, low pressure; bedside diagnosis, no imaging -> cards.st1-presentation-20, cards.st1-diagnosis-02",
+  "Decompress before ventilating -> sum.116-s2-07, cards.st1-s4-add01",
+  "Needle or finger thoracostomy, side of chest, then drain straight away -> sum.116-s2-06"
+ ],
+ "note": "Rule kept. Overlaps with the finished 'tension' video, so this one is only about why the ventilator bag is dangerous. Review: added 'hollow as a drum': a silent side with low pressure can also be blood in the chest; the drum-like sound is what points to air (cards.st1-presentation-05). Two trims for length.",
+ "reviewed": true
+}

@@ -1,0 +1,18 @@
+{
+ "no": 312,
+ "lesson": 203,
+ "name": "flipmirror",
+ "title": "She loved him this morning. Why does she hate him tonight?",
+ "text": "At breakfast, he was the best man she'd ever met. At seven, he answers a message late. By eight, he's the worst. What happened in that hour?\nImagine that everyone you love is a mirror. For most of us, the glass is a bit of both. Late, and still yours.\nHers has two sides. Gold, or black. And fear flips it. The feeling that she's about to be left.\nA late reply. To her, it's the door closing. The fear is real. And hours later, it can turn back to gold.\nThat speed is the clue. In bipolar disorder, a mood holds for days, or weeks. Hers turns in hours. And it's been like this for years. It's called borderline personality disorder.\nA tablet isn't the main treatment. Therapy is. She learns to notice the flip, and to wait before she acts.\nAnd if she talks about hurting herself, take it seriously, every time. Stay with her, and get help.\nHe's late again. The mirror moves. This time, she holds it still.",
+ "story": "Hook: a hand mirror showing a man's smiling face in gold light flips at 0.3 s to its black side with a hard click. Kitchen at evening, a woman in hijab, a phone face up on the table: MESSAGE SEEN. She is sympathetic, never a monster. Travel into the mirror: most people's glass shows gold and grey mixed; hers has two separate faces on one hinge. Triggers brush the hinge: a late reply, a tired voice, a door half closed. Score: a mood line on a one-day clock, always visible, swinging within HOURS; beside it a slow wave across DAYS AND WEEKS labelled BIPOLAR. Cream card crossed out: SHE'S BIPOLAR. Therapy room, two chairs, her finger learns to rest on the hinge: NOTICE, WAIT. A hand on her shoulder, ASK AND STAY. No injury shown. End: phone buzzes late, mirror trembles, holds, loop.",
+ "facts": [
+  "Swings from idealising to devaluing, splitting -> cards.per-c21-08",
+  "Fear of abandonment sets off crises -> cards.per-patho-04",
+  "Shifts last hours, rarely more than a few days, react to stressors; bipolar moods more sustained -> cards.per-c21-12, cards.per-c21-20",
+  "Psychotherapy is the mainstay, no medicine treats the core symptoms -> sum.202-s2-02, cards.per-management-03",
+  "Assess risk every time -> cards.per-complications-02",
+  "Bipolar episodes last days to weeks (hypomania at least 4 days, mania a week, depression two weeks) -> standard diagnostic criteria"
+ ],
+ "note": "Rule kept. One bad evening is not a diagnosis: the lesson needs 5 of 9 criteria and a long pattern, so put A LONG PATTERN, NOT ONE BAD DAY on screen. Review: self-harm line now ends on getting help; 'one thing flips it' was too absolute.",
+ "reviewed": true
+}

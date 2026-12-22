@@ -1,0 +1,15 @@
+{
+ "no": 154,
+ "lesson": 114,
+ "name": "heavywomb",
+ "title": "Numb Legs, and Suddenly She Feels Sick. What Just Dropped?",
+ "text": "Her legs are numb. Her baby is minutes away. And suddenly she says, I'm going to be sick. What just dropped?\nHer blood pressure. And two things pulled it down.\nThe first is the spinal. It numbs the nerves for pain. But it also silences the nerves that keep her vessels tight. So they all relax, and the blood sinks into her legs.\nThe second is the baby. She's flat on her back. And the full womb is lying on the big vein that brings that blood home.\nSo less comes back. The heart has less to pump. She feels sick. And the baby lives on that same pressure.\nIs the spinal failing? Does she need another dose? No. That would open the vessels even more.\nShift the womb to the left, off the vein. Run in fluid. Above all, give a medicine that tightens the vessels again. And keep checking.\nSoon, the colour is back in her face. And then, a cry. That one isn't hers.",
+ "story": "Hook: a woman in a hijab-style theatre cap lies on an operating table behind a drape; at 0.3 s her hand flies to her mouth and the pressure number on the monitor falls. Anaesthetist at her head, nothing surgical shown. Travel to the lower back: medicine spreads round the nerves, two switches go off, PAIN and VESSEL TONE. Vessels in legs and pelvis widen in baked steps, blood pools. Cut-away from the side: full womb with baby head down presses the big vein, which runs to the RIGHT of the spine; flow to the heart becomes a thread. Score: BLOOD PRESSURE gauge with a small baby heart trace, both always visible. Card crossed out: ANOTHER DOSE. Two hands and a wedge under her RIGHT hip move the womb to HER left, vein springs open; fluid bag; syringe marked TIGHTEN. Gauge climbs. End: newborn's cry, then the monitor dips, loop.",
+ "facts": [
+  "Low pressure and nausea after spinal for caesarean: left uterine displacement, vasopressor, monitoring, not another dose -> cards.sbp-management-11",
+  "Spinal is a single injection round the spinal nerves -> cards.sbp-s0-add02",
+  "Sympathetic block, vasodilation, pooling, gravid uterus on the vena cava, less venous return; nausea; fluids help, vasopressor is the mainstay; harm can reach the fetus -> https://pmc.ncbi.nlm.nih.gov/articles/PMC10928312"
+ ],
+ "note": "Rule kept, with the vasopressor as the main treatment and tilt and fluid as helpers. Independent review: The vasopressor is the main treatment, so the text now says 'above all'.",
+ "reviewed": true
+}

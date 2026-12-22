@@ -1,0 +1,18 @@
+{
+ "no": 33,
+ "lesson": 6,
+ "name": "emptydocks",
+ "title": "He's 21 and Eats Salad. Why Is His Blood Full of Fat?",
+ "text": "He's twenty one. He runs, he eats salad, and his cholesterol is higher than his grandfather's. What is he doing wrong?\nNothing. Go to his liver. Its cells have docks, to pull cholesterol out of the blood. A parcel of L.D.L. floats by, a dock grabs it. Gone.\nBut he was born with a faulty gene, and too few of his docks work. So the parcels float past, round and round. Some push into his artery walls. Since the day he was born.\nAnd some settle in his tendons. Feel the back of his heel. That lump isn't from running.\nSalad is good for him. But it can't build a dock. A statin helps the liver build more. For life.\nFirst, repeat the test, and rule out other causes, like the thyroid.\nThen pick up the phone. His parents, brothers, sisters. Each has about a one in two chance of carrying it.\nIt's called familial hypercholesterolaemia. He's twenty one, and he found it early. Who else in the family?",
+ "story": "Hook: a young man bites into a salad while a blood tube beside him fills with yellow at 0.4 s and a gauge slams to the top; his grandfather's gauge next to it is lower. Travel along a vessel to a liver cell, drawn as a harbour wall with docks. Normal cell: yellow L.D.L. parcels with a tag land in docks, are pulled in, water clears. His cell: many docks boarded up, parcels drift past, circle the body, return. Steps: parcels slip under the lining of an artery and heap up, slowly, calendar running from birth. Achilles tendon at the back of the heel, smooth firm lump under skin. Score: L.D.L. gauge, always visible. Cream card crossed out: IT'S HIS DIET, salad bowl cannot fix a dock. Statin arrives, new docks open, gauge falls. End: phone rings at a family table, salad, loop.",
+ "facts": [
+  "LDL receptor pulls LDL into liver cells; leftovers enter the artery wall -> cards.lip-patho-02",
+  "Inherited fault, LDL high from birth -> cards.lip-patho-04, cards.lip-patho-07",
+  "Tendon xanthoma, most often the Achilles, practically makes the diagnosis -> cards.lip-presentation-04",
+  "Lifestyle is not enough; statin for life makes more receptors -> cards.lip-management-02, cards.lip-management-04",
+  "Measure LDL twice, exclude secondary causes including thyroid -> cards.lip-diagnosis-04",
+  "Half of first-degree relatives carry it; test the family -> cards.lip-definition-08, sum.5-s2-04"
+ ],
+ "note": "Digits in the hook put into words. Not narrated: statins are stopped before trying to conceive (sum.5-s2-08), worth a line in the caption for women.",
+ "reviewed": true
+}

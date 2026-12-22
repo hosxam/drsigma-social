@@ -1,0 +1,21 @@
+{
+ "no": 38,
+ "lesson": 11,
+ "name": "wantedposter",
+ "title": "How does a sore throat scar a heart twenty years later?",
+ "text": "At nine, she had a sore throat, and it got better. At twenty nine, her heart can't manage the stairs. What connects the two?\nGo back to that throat. The germ was strep. Her immune system studied it, and printed wanted posters. Antibodies, all hunting for one face.\nThey won. The germ was gone. But the posters stayed up.\nAnd in her joints, and on the valves of her heart, there are proteins with almost the same face. So a few weeks later, the antibodies came for her.\nFirst, one knee. Then the other ankle. Terrible pain, and then it was gone. That's rheumatic fever. The joints recover. A heart valve can scar.\nAnother strep throat, another attack, another scar. Until the valve hardly opens.\nSo treat a strep throat properly. A child whose joint pain jumps around, weeks later? Scan the heart. And after one attack, penicillin, every four weeks, for years. It's boring. It saves valves.\nThere's an old saying. It licks the joints, but it bites the heart.",
+ "story": "Hook: a woman in hijab, late twenties, stops dead on a stair at 0.4 s, hand on the rail, and the shadow behind her on the wall is a nine-year-old girl holding her throat. Travel into the throat: round strep germs in chains, each with a spiky coat. Immune cell sketches the coat, posters print: WANTED. Y-shaped antibodies catch the germs, throat clears. Week counter 1, 2, 3. Antibodies stream through the blood, reach a knee, then the opposite ankle (each flares and settles), then the MITRAL valve, between left atrium and left ventricle, whose leaflets carry a near-identical pattern. Score: VALVE OPENING gauge, always visible, dropping one notch per attack while the years run. No live germs on the valve. Card crossed out: THE THROAT GOT BETTER, SO IT'S OVER. Calendar with a penicillin mark every 28 days, gauge holds. End: valve barely opens, back on the stair, loop.",
+ "facts": [
+  "Molecular mimicry: strep M protein resembles joint lining, heart muscle and valves -> cards.rhd-patho-02",
+  "Delayed immune reaction, bug often gone -> cards.rhd-definition-02; usually 2 to 3 weeks -> cards.rhd-presentation-02",
+  "Migratory polyarthritis, extreme pain, settles -> cards.rhd-presentation-04",
+  "Repeat attacks scar the valves more -> cards.rhd-patho-11",
+  "Chronic RHD: mitral stenosis, often 15 or more years later -> sum.10-s2-08, cards.rhd-complications-04",
+  "Echo for everyone with suspected ARF -> sum.10-s2-01",
+  "Benzathine penicillin every 28 days for years -> sum.10-s2-05",
+  "Prompt adequate treatment of strep throat prevents the first attack -> https://www.cdc.gov/group-a-strep/hcp/clinical-guidance/acute-rheumatic-fever.html",
+  "Licks the joints, bites the heart -> cards.rhd-patho-12"
+ ],
+ "note": "The four-weekly penicillin is for people who have already had rheumatic fever, not for every sore throat; the script says 'after one attack'.",
+ "reviewed": true
+}

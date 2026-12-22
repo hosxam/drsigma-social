@@ -1,0 +1,18 @@
+{
+ "no": 228,
+ "lesson": 149,
+ "name": "snoozebutton",
+ "title": "One Tablet, the Morning After. What Does It Really Do?",
+ "text": "One small tablet, the morning after. People whisper that it ends a pregnancy. So what does it actually find in there?\nUsually, no pregnancy at all. Not even an egg.\nGo to the ovary. The egg is still in its bubble, waiting for the signal to leave. That could be tomorrow. And sperm can wait for it, for days.\nThat's the race. If the egg comes out while they're still alive, they can meet.\nThe tablet doesn't chase the sperm. It presses snooze. The egg stays in, and by the time it leaves, the sperm should be gone.\nAnd if she's already pregnant? The tablet doesn't end that.\nBut it has a limit. Once the egg is out, it can't call it back. So take it as soon as you can, within five days. A copper coil, in the same five days, works even better.\nThree weeks later, do a test, to be sure. Until then, use condoms.\nOne tablet. It didn't end anything. It asked an egg to wait.",
+ "story": "Hook: a single white tablet lands on a bedside table next to an alarm clock; at 0.3 s a finger taps the clock's SNOOZE button and the ringing stops. Woman in a hijab, dressed, thoughtful, private, no partner shown. Travel to the ovary: the egg inside a fluid-filled bubble at the surface, a signal light blinking amber. In the tube beside it, a few small sperm shapes wait (simple, tasteful), a fading 5 DAY timer above them. Score: two timers, always visible: EGG LEAVES and SPERM LAST. The tablet's molecules reach the signal light and hold it; the egg timer jumps back, the sperm timer runs out, then the egg leaves alone. Card crossed out: IT CAUSES AN ABORTION. Second case: egg already out, tablet arrives, nothing changes. Clock: SOONER IS BETTER. Copper coil icon with a gold star. Calendar: TEST AT 3 WEEKS. End: tablet lands again, loop.",
+ "facts": [
+  "Pills mainly delay or inhibit ovulation, do not end an implanted pregnancy, not abortion pills -> cards.fpl-patho-10",
+  "Sooner is better, within 120 hours -> cards.fpl-management-05, cards.fpl-s4-add01",
+  "Copper IUD over 99% effective within 120 hours, the most effective -> cards.fpl-management-02, sum.148-s2-18",
+  "Does not induce an abortion -> https://www.who.int/news-room/fact-sheets/detail/emergency-contraception",
+  "No effect after ovulation; covers the days until sperm are no longer viable -> https://rightdecisions.scot.nhs.uk/dg-refhelp/sexual-health/contraception/emergency-contraception/mode-of-actionefficacy-of-available-methods",
+  "Pregnancy test three weeks after sex -> https://www.gwh.nhs.uk/wards-and-services/sexual-health/emergency-contraception/emergency-contraceptive-pill-with-levonorgestrel"
+ ],
+ "note": "Rule kept, two limits added: it does not work once the egg has left, and the copper coil is more effective. Review: safety: the egg is only delayed, so later sex in the same cycle is not covered (CDC: barrier or abstinence after the pill, https://www.cdc.gov/contraception/hcp/usspr/emergency-contraception.html).",
+ "reviewed": true
+}

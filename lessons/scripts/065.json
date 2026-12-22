@@ -1,0 +1,17 @@
+{
+ "no": 65,
+ "lesson": 38,
+ "name": "halfsentence",
+ "title": "His oxygen is 97%. Why does he need intensive care?",
+ "text": "Ninety seven percent. A lovely number. And the doctor is calling intensive care. What did she notice?\nShe asked for his address. He had to stop for air, halfway down the street.\nHe has myasthenia. His nerves still give the order. But his own antibodies have wrecked the places where the muscle hears it. So the first pull is strong, and the tenth is weak. First, his eyelids. Now, with a chest infection, the muscles that breathe.\nEach breath gets a little smaller. But the clip on his finger only sees oxygen. And oxygen falls late. The bellows are giving up, and the light is still green.\nSo measure the bellows. One deep breath in, then blow it all out. Repeat it. You're looking for the fall.\nUnder twenty millilitres for every kilo? Or down by more than thirty percent? Intensive care.\nChoking on his saliva, or running out of air mid sentence? Don't wait for the finger to agree.\nNinety seven percent. Now ask him his address.",
+ "story": "Hook: a fingertip clip flashes a green 97% at 0.3 s while the man beside it stops mid-word, his speech bubble cut in half. Older man, propped up in bed; doctor in hijab listening. Travel to the breathing muscle: nerve ending, gap, muscle membrane; messengers fly out, Y-shaped antibodies sit on and break the receivers, the muscle sheet pulls strongly, then less, then barely. Show the diaphragm as real bellows under the lungs, each stroke shorter. Two gauges side by side, always visible: OXYGEN steady green, BREATH SIZE sliding down. Cream card crossed out: 97%, ALL GOOD. He blows into a tube; three bars, each lower than the last. Marks: UNDER 20 ML PER KILO, DOWN MORE THAN 30%. Trolley to the ICU doors. End: the clip glows green, the speech bubble breaks again, loop.",
+ "facts": [
+  "Antibodies destroy receptors on the muscle; weaker with use -> cards.mya-definition-02, cards.mya-patho-07",
+  "Crisis often triggered by infection; breathing muscles -> cards.mya-complications-02",
+  "Saturation 97% does not exclude respiratory failure, oxygen drops late; measure FVC repeatedly -> cards.mya-complications-04",
+  "FVC under 20 mL/kg or a fall over 30% = ICU referral; unfinished sentence -> cards.mya-complications-05",
+  "Trouble with secretions is a warning -> cards.gravis-s5-add01"
+ ],
+ "note": "Rule kept.",
+ "reviewed": true
+}

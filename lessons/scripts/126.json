@@ -1,0 +1,18 @@
+{
+ "no": 126,
+ "lesson": 92,
+ "name": "quietlodgers",
+ "title": "There Are Bacteria in Her Urine. Why Is the Best Treatment Nothing?",
+ "text": "There are bacteria in her urine. The lab printed it in red. So why is the best treatment nothing?\nShe's sixty eight. No burning. No fever. No rushing to the toilet. She only came about her diabetes.\nGo into the bladder, and meet them. They aren't attacking anything. They just live here, like quiet lodgers.\nNow send in an antibiotic. The lodgers are gone. And the room is empty.\nBut an empty room gets a new tenant. Maybe a rough one. Maybe one the antibiotic can't kill. In one trial, women who kept getting infections were treated for quiet bacteria. They got more infections. Not fewer.\nSo positive doesn't mean ill. No symptoms? Don't treat it. Better still, don't send the test.\nTwo exceptions. In pregnancy, those quiet germs can climb to the kidney, and bring the baby early. And before some bladder or prostate surgery. Those two, you treat.\nAnd if it burns, or she gets a fever? That's different. See a doctor.\nUntil then, let the lodgers sleep.",
+ "story": "Hook: a urine report slides out of a printer and a red POSITIVE stamp hits it at 0.4 s, a woman of 68 in hijab looks up from her tea, perfectly well. Travel into the bladder: a calm golden room, smooth wall, a few rod bacteria resting on small cushions, wall not inflamed. Score: SYMPTOMS gauge at ZERO, always visible. Card crossed out: POSITIVE MEANS ANTIBIOTICS. Rewind trial: capsule beads rain in, lodgers vanish, room empty, echo. Door opens: a spiky, armoured newcomer walks in, capsule beads bounce off, the wall reddens, SYMPTOMS gauge jumps. Rewind to the quiet room. Two exception doors: PREGNANT (germs climb the tube up to the kidney, treat), SURGERY THROUGH THE BLADDER (scope waits, treat first). Small sign: BURNING OR FEVER = SEE A DOCTOR. End: she sips tea, paper with the red stamp, loop.",
+ "facts": [
+  "Bacteria without symptoms is a lab result, not a disease -> cards.uti-definition-04",
+  "Do not screen or treat healthy non-pregnant women, diabetes, care homes, long-term catheters -> cards.uti-management-02",
+  "Exceptions: pregnancy; urological procedure that injures the lining -> cards.uti-definition-06, sum.91-s2-10",
+  "Pregnancy: pyelonephritis, premature delivery -> cards.uti-complications-07",
+  "Drives resistance -> cards.uti-complications-11a",
+  "Randomised trial, women with a recent UTI: recurrence 3.5% untreated vs 8.8% treated at 3 months -> https://clinician.nejm.org/JW201210110000001"
+ ],
+ "note": "Rule kept. The trial was in younger, sexually active premenopausal women with a UTI in the past year, so the script says 'women who kept getting infections' and gives no numbers; do not draw them as 68. Review: the patient is 68, so 'In pregnancy'; surgery exception worded so a lay listener understands it (cards.uti-definition-06).",
+ "reviewed": true
+}

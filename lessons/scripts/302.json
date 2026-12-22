@@ -1,0 +1,20 @@
+{
+ "no": 302,
+ "lesson": 195,
+ "name": "wrongbag",
+ "title": "Two teaspoons of the wrong blood. Why is that enough?",
+ "text": "Two teaspoons. That's all the blood he's had so far. And he's already shivering.\nIt's the wrong group. And the antibodies against it have been in his blood for years, just waiting.\nThe new cells drift in. The antibodies land on them. And the cells burst, inside the vessel. What spills out turns his urine red, and can choke his kidneys. His pressure can crash.\nBut it starts small. Fever. A faster pulse. An ache in the back. So someone says, it's just a fever, slow it down.\nDon't slow it. Stop it. Keep the line in his vein open, because he may need it in a minute. Check his breathing. Call for help. Then check the bag against his wristband.\nNo more blood goes in, until the blood bank says so.\nMost of the time, the mistake started with a label.\nSo before any bag, don't ask, is this you? Ask him to say his name, and his date of birth.\nTwo teaspoons. One question would have kept them out.",
+ "story": "Hook: a drip chamber lets one red drop fall and as it lands, at 0.4 s, the man's hand clenches the blanket and shivers. Two teaspoons shown beside a nearly full bag. Travel into his vein: his own red cells carry blue badges; new cells with orange badges drift in. Y-shaped antibodies, already lining the stream, snap onto orange badges only; those cells burst into pink haze, clean and anatomical. Haze drifts to the kidney filter, urine bag turns red. Score: BLOOD GIVEN in ml (10) next to his PRESSURE bar, always visible. Card crossed out: JUST A FEVER, SLOW IT DOWN. Roller clamp closes, blood bag off, the cannula stays in with clear fluid. Two labels side by side, bag and wristband, one letter differs. Nurse in hijab asks, he answers. End: clamp shut, drop frozen, loop.",
+ "facts": [
+  "As little as 10 mL can start it -> sum.194-s2-03, cards.fpr-patho-01",
+  "Fever and pulse first, then flank or back pain, low pressure, red urine, shock -> cards.fpr-presentation-02",
+  "Recipient antibodies destroy donor cells inside the vessels; kidney injury; keep the line open -> https://www.msdmanuals.com/professional/hematology-and-oncology/transfusion-medicine/complications-of-transfusion",
+  "ABO antibodies exist without earlier transfusion -> basic physiology",
+  "Stop, keep venous access, ABC, identity checks -> cards.fpr-management-12",
+  "No more blood until cleared -> cards.fpr-c21-20",
+  "Usually label or identity errors -> cards.fpr-patho-02",
+  "Patient states name and date of birth -> cards.fpr-definition-05"
+ ],
+ "note": "Review: 'Nothing more goes in' made 'No more blood goes in': the line stays open and he may need fluid.",
+ "reviewed": true
+}

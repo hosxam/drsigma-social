@@ -1,0 +1,17 @@
+{
+ "no": 47,
+ "lesson": 16,
+ "name": "bareairway",
+ "title": "His Flu Was Getting Better. Why Can't He Breathe on Day Six?",
+ "text": "On Wednesday, he was eating soup, and complaining about the soup. On Friday, he can't finish a sentence. What happened to his flu?\nThe flu was nearly done. It's what it left behind.\nHis airway has a carpet. Millions of tiny hairs, that sweep every germ up and out. The virus has been ripping it up. Now there are bare patches. And nothing sweeps.\nBacteria that live quietly in many noses drift down. This time, they land, and they stay.\nThe air sacs fill with pus. One of these bacteria, staph, can even eat holes in the lung.\nIs the flu just dragging on? No. Better, then a new fever and a worse cough? That's a second illness. A bacterial pneumonia.\nSo he needs a chest X-ray, and antibiotics today. Bringing up blood, or holes on the film? Tell them about the flu. Plain amoxicillin may not be enough.\nShort of breath, blue, or confused? Call an ambulance.\nHe'd been well enough to complain. Listen when that stops.",
+ "story": "Hook: a man at a kitchen table lifts a soup spoon, calendar flips WED to FRI at 0.3 s, the spoon drops and he leans on the table, breathing fast. Travel down the windpipe: a golden carpet of tiny hairs waves upward, carrying dust and germs to the throat. Flu viruses strip patches in baked steps until the floor is bare. Grape-like clusters (staph) and paired cocci drift down from the nose, land on the bare patches, stick. Deeper: air sacs fill with cream fluid; one patch of lung hollows into a cavity (clean, no blood). Score: a FEVER line, always visible: up, down to normal, then up again, higher. Card crossed out: JUST THE FLU DRAGGING ON. X-ray with a white patch and a ring-shaped hole. Antibiotic drip labelled TODAY, note clipped to it: HAD THE FLU. Ambulance icon. End: fever line drops, soup spoon rises, loop.",
+ "facts": [
+  "Fever and cough returning after improving = secondary bacterial pneumonia, 'just the flu dragging on' is the trap -> cards.pnu-presentation-14",
+  "Flu damages the airway lining and opens the door to pneumococcus and Staph aureus -> cards.pnu-patho-14",
+  "Impaired ciliary clearance; S. aureus is a normal upper-airway inhabitant; coinfection often within 6 days -> https://pmc.ncbi.nlm.nih.gov/articles/PMC5324726",
+  "Staph: abscesses, cavities, coughing blood -> sum.15-s2-29, cards.pnu-complications-04",
+  "Plain amoxicillin is the trap in post-flu necrotising pneumonia with MRSA risk; add MRSA cover -> cards.pnu-complications-06"
+ ],
+ "note": "Hook softened from 'dying' to 'can't finish a sentence' (no drama about death). Staph is a classic cause but not the only one (pneumococcus too), so the rule names bacterial pneumonia, with staph as the dangerous version.",
+ "reviewed": true
+}

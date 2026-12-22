@@ -1,0 +1,19 @@
+{
+ "no": 35,
+ "lesson": 8,
+ "name": "sandpaper",
+ "title": "Why Does Leaning Forward Stop His Chest Pain?",
+ "text": "He's thirty, with a stabbing chest. He lies down, and it's worse. He leans forward, and it lets go. What kind of heart pain cares how you sit?\nProbably not a blocked artery. That usually hurts in any position.\nThis is the bag around the heart. Two thin layers, with a little fluid between them, so the heart can slide.\nLast week, he had a virus. Now the layers are inflamed. Smooth silk has turned to sandpaper. And his heart is rubbing on it, with every beat. You may even hear it scratch.\nLie flat, or breathe in deep, and the layers press and stretch. Lean forward, and they ease apart.\nOn the heart tracing, a heart attack marks one area. This one lifts the line almost everywhere. That's pericarditis.\nBut he doesn't get to decide that at home. New chest pain needs a tracing, now. And an ultrasound, to look for fluid squeezing the heart.\nThen, anti inflammatories and colchicine.\nA heart attack doesn't care how you sit. This one does.",
+ "story": "Hook: a man on a sofa grips his chest; at 0.4 s he swings up, elbows on knees, and the red glow in his chest dims. He lies back: it flares. Travel through the ribs to the heart in its bag: outer layer, thin bright film of fluid, inner layer on the muscle, sliding like silk. Virus week: both faces swell and roughen, grains catch, small sparks at each beat, scratchy sound. Score: PAIN bar, always visible, tied to his posture: flat high, deep breath higher, leaning forward low. Side view: when he leans, the heart swings towards the breastbone and the rough faces ease. Tracing: one patch raised for a blocked artery, versus nearly all leads raised with a saddle shape. Card crossed out: IT'S A HEART ATTACK, but only AFTER the tracing prints. Ultrasound shows a thin dark rim. End: he lies back, flare, loop.",
+ "facts": [
+  "Two-layer bag with a little fluid -> cards.peri-definition-02",
+  "Sharp, worse lying flat and breathing in, better leaning forward; usually viral -> sum.7-s2-01, cards.peri-presentation-02",
+  "A heart attack hurts the same whichever way you sit -> cards.peri-presentation-01",
+  "Friction rub, inflamed layers rubbing, may be absent -> cards.peri-presentation-04",
+  "Diffuse concave ST elevation versus one artery's territory -> sum.7-s2-02, cards.peri-diagnosis-07",
+  "Echo for everyone; tamponade is the danger -> cards.peri-diagnosis-11, cards.peri-definition-07",
+  "Aspirin or ibuprofen plus colchicine -> cards.peri-management-06"
+ ],
+ "note": "Safety added: relief on leaning forward does not let anyone rule out a heart attack at home, so the script sends every new chest pain for a tracing the same day. 'Everywhere' became 'almost everywhere' (aVR and V1 are spared). Independent review: 'Not a blocked artery. That hurts in any position' was absolute; history alone cannot rule out a heart attack (JAMA Rational Clinical Examination 2015), so 'probably' and 'usually'.",
+ "reviewed": true
+}

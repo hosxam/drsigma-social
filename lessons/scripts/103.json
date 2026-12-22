@@ -1,0 +1,18 @@
+{
+ "no": 103,
+ "lesson": 74,
+ "name": "copymachine",
+ "title": "His back has ached for months. Why are his kidneys failing?",
+ "text": "He came about his back. The blood test came back about his kidneys. What connects the two?\nHe's seventy two, so everyone blames his age. But go into the bone. These are plasma cells. Each one makes its own antibody.\nThen one of them jams, like a copy machine. It copies itself, again and again. And every copy prints the same useless protein.\nThey wake up the cells that eat bone. They switch off the cells that build it. So holes appear, and nobody fills them. That's the ache. They slow down the red cells. That's why he's tired.\nAnd that protein? Pieces of it wash into the kidney, and set, inside its tiny pipes. The calcium from his bones makes it worse.\nThree problems. One cell. It's a cancer, called myeloma.\nSo from sixty, with bone pain that stays? Check his blood count, his calcium, his kidneys. And look for that protein.\nWeak or numb legs? Scan him urgently.\nHis back wasn't just old. It was trying to report a fault.",
+ "story": "Hook: an older man bends for his shopping bag, hand to his back at 0.3 s, and a lab sheet slaps down over him: KIDNEYS, in red. Travel into a vertebra: honeycomb bone, marrow full of plasma cells, each with its own coloured Y. One cell shudders like a jammed office copier and spits identical copies, all purple, all carrying the same purple Y. Purple crowd nudges bone-eating cells awake, bone-building cells dim; round punched-out holes open in baked steps (dark holes, not white patches). Red cells thin out. Purple fragments ride the blood to the kidney and set as plugs in the tubules. Score: COPIES counter with three small lights, BONE, BLOOD, KIDNEY, going amber one by one. Cream card crossed out: HE'S SEVENTY TWO, IT'S ARTHRITIS. Tubes: COUNT, CALCIUM, KIDNEYS, PROTEIN. Legs weak: URGENT MRI. End: copier light blinks, bag drops, loop.",
+ "facts": [
+  "Clonal plasma cells make one antibody and destroy bone -> cards.lym-definition-07",
+  "Osteoclasts on, osteoblasts off, lytic holes, calcium released -> cards.lym-patho-07b",
+  "Light chains clog the tubules, calcium adds injury -> cards.lym-patho-10",
+  "Anaemia from suppressed red-cell production -> cards.lym-patho-11",
+  "60 or over with persistent bone pain: blood count, calcium, protein tests -> cards.lym-presentation-11; kidney function -> cards.lym-diagnosis-22b",
+  "New back pain with weak legs: urgent MRI -> cards.lym-complications-05"
+ ],
+ "note": "Rule kept. 'Look for that protein' covers electrophoresis, immunofixation and serum free light chains; put the names on screen if there is room. REVIEW: text: 'One cell. It's called myeloma.' -> 'One cell. It's a cancer, called myeloma.' (the script never said it is a cancer); text: 'So over sixty, with' -> 'So from sixty, with' (NICE and the lesson say 60 or over); text: 'Weak legs? Scan him urgently.' -> 'Weak or numb legs? Scan him urgently.' (numbness is the same cord red flag (cards.lym-complications-05)); text: 'And all that protein? Pieces' -> 'And that protein? Pieces' (length only). Also dropped 'too' for length.",
+ "reviewed": true
+}

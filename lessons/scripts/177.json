@@ -1,0 +1,17 @@
+{
+ "no": 177,
+ "lesson": 124,
+ "name": "needletrail",
+ "title": "There's a lump in his bone. Why won't they take a sample today?",
+ "text": "There's a lump just above his knee, and it aches at night. He's fifteen. A needle would give the answer in a minute. So why does the doctor put it down?\nBecause of what a needle leaves behind.\nWatch it go in. Skin. Muscle. Bone. It takes its little sample. And on the way out, it can drop a few cells along the path. If this is a bone cancer, that clean muscle isn't clean any more.\nLater, the surgeon has to remove the tumour, and the whole path with it. A planned path is a thin strip. A careless one makes saving the leg harder.\nSo the order matters. First an X-ray. If it looks suspicious, send him to a bone tumour centre, now. There they map it. The leg. The lungs. The other bones.\nAnd then comes the needle. In the hands of the team that will operate.\nThat's how you protect his leg.\nA needle takes one minute. The path it leaves has to be planned.",
+ "story": "Hook: a needle comes down fast towards a teenager's knee and at 0.3 s stops a finger's width above the skin; a hand moves it aside. Boy in football kit on a couch, father beside him. Cutaway of the lower thigh from the front: skin, muscle, thigh bone, tumour glowing in the flared end just above the knee (not in the joint). Ghost replay: needle goes in, comes out, a dotted trail of amber cells stays in the muscle. Two legs side by side: PLANNED PATH, thin strip lifted out with the tumour; WRONG PATH, wide amber patch. Score: CLEAN TISSUE bar, always visible. Cream card crossed out: BIOPSY IT TODAY. Route tiles: X-RAY, BONE TUMOUR CENTRE, MRI, LUNGS, BONES, and only then NEEDLE, held by the surgeon who will operate. No open wounds. End: needle held above the skin again, loop.",
+ "facts": [
+  "Osteosarcoma: metaphysis, usually around the knee, adolescents, night pain -> sum.123-s2-09",
+  "Careless needle track spills tumour cells; the definitive surgical team should biopsy -> cards.so2-s3-add03",
+  "Staging before biopsy, at a sarcoma reference centre -> cards.so2-diag-13, sum.123-s2-10",
+  "X-ray first, then MRI, chest CT, bone scan -> cards.so2-c21-30, cards.so2-s3-add02",
+  "Biopsy path counts as contaminated and is removed with the tumour -> ESMO guideline https://discovery.ucl.ac.uk/10142480/1/ESMO%20EURACAN%20GENTURIS%20PaedCan-BONE-Manuscript-Revised-Clean-TablesFiguresSupplementary.pdf"
+ ],
+ "note": "Rule kept, and made urgent: 'not today' means refer now, not wait. ESMO also lets a dedicated radiologist do the biopsy once agreed with that surgeon; 'the team that will operate' covers it.",
+ "reviewed": true
+}

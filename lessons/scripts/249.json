@@ -1,0 +1,18 @@
+{
+ "no": 249,
+ "lesson": 157,
+ "name": "wrapping",
+ "title": "Her blood test found Down syndrome. Why isn't that a yes?",
+ "text": "A blood test says there's a high chance her baby has Down syndrome. It's an excellent test. So why isn't that a yes?\nFollow the tube back to her arm. Floating in her blood are tiny scraps of D.N.A. Most are hers. Some come from the pregnancy. The lab counts them. A few too many from chromosome twenty one, and it raises a flag.\nBut where did those scraps fall from? Not from the baby. From the placenta.\nUsually, the two match. Now and then, the placenta carries an extra chromosome, and the baby doesn't.\nSo the test read the envelope. Nobody has opened the letter.\nRun it again? You'd only read the same envelope twice.\nFirst, talk. Then a careful scan. And if she wants to be certain, there's a needle. Early on, it samples the placenta. From fifteen weeks, the water around the baby. The risk is small, but it's real. So it's her choice.\nHigh chance isn't a yes. It's an envelope, with her name on it.",
+ "story": "Hook: an envelope stamped HIGH CHANCE slaps onto a table at 0.3 s, a woman in hijab reaches for it and stops. Match-cut to a blood tube; travel back through the vein. In the stream: many blue scraps (hers), fewer gold scraps. Follow the gold ones upstream to the placenta, where they flake off its surface; the baby floats beyond, tasteful silhouette, cord attached. Counting tray: gold scraps sorted into columns, column 21 slightly too tall, flag goes up. Split view: placenta with an extra chromosome, baby without. Score: SCREEN / ANSWER slider, always visible, stuck at SCREEN. Card crossed out: POSITIVE MEANS YES; small card crossed out: REPEAT THE TEST. Counselling chairs, ultrasound sweep, then two doors: placenta sample (from 10 weeks, first trimester), water sample (FROM 15 WEEKS). Slider moves to ANSWER. End: envelope on the table, loop.",
+ "facts": [
+  "cfDNA is the most sensitive and specific screen, works on a mix of maternal and placental DNA, still a screen -> cards.ant-diagnosis-14",
+  "Placental cells can differ from the baby (confined placental mosaicism) -> cards.ant-complications-08",
+  "Do not repeat the screen -> cards.ant-diagnosis-29",
+  "Counselling, detailed scan, then diagnostic test -> cards.ant-c21-15",
+  "CVS 10 weeks to end of first trimester; amniocentesis safest after 14 weeks -> cards.ant-c21-05",
+  "Small fetal loss risk about 0.1 to 0.2% -> sum.156-s2-11"
+ ],
+ "note": "CVS also samples placenta, so the script never says the first-trimester needle samples the baby. The reviewer may add that amniocentesis settles a mosaic CVS (cards.ant-complications-08). Review: amniocentesis 'after fourteen weeks' made 'from fifteen weeks' in text and story: RCOG Green-top 8 says not before 15+0, NHS says 15 to 20 weeks; still fits the lesson.",
+ "reviewed": true
+}

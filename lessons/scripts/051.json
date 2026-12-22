@@ -1,0 +1,17 @@
+{
+ "no": 51,
+ "lesson": 22,
+ "name": "fullmask",
+ "title": "Her oxygen reads 99. So why can't she stay awake?",
+ "text": "They turned up her oxygen, and the number is beautiful. Ninety nine percent. So why can't she keep her eyes open?\nSmoke has ruined parts of her lungs. In those corners, the air barely moves. So her body does something clever. It pinches the vessels there, and sends the blood to better places, where it can drop off its carbon dioxide.\nNow flood her with oxygen. The pinched vessels open. Blood pours back into the bad corners, and leaves with its carbon dioxide still on board.\nBreath by breath, it builds up. And too much carbon dioxide makes you sleepy. Her chin drops. The monitor still says ninety nine. It only counts oxygen.\nSo with C.O.P.D., more isn't safer. Aim for eighty eight to ninety two. And check a blood gas. That shows the carbon dioxide.\nHigh, and turning her blood acid? A tight breathing mask can help.\nBut don't pull the oxygen off. She needs it. Just not all of it.\nNinety percent. And she's awake, asking for tea.",
+ "story": "Hook: a hand twists an oxygen dial to full, the mask fogs and hisses at 0.3 s, the monitor jumps to 99 and her chin sinks. Older woman in hijab propped up in bed. Travel into the lung: two neighbouring clusters of air sacs, one healthy, one baggy with still air. The vessel to the baggy one is pinched, blood detours to the healthy one and drops grey carbon dioxide beads. Oxygen floods in blue, the pinch opens, blood runs to the baggy cluster and comes back still carrying grey beads. Score: two bars always visible, OXYGEN full and CARBON DIOXIDE climbing, with her head dropping in steps. Card crossed out: MORE OXYGEN IS SAFER. Dial turned down to a narrow band 88 TO 92, artery sample shows the grey bar, tight mask pushes it down. End: she lifts a glass of tea, a hand reaches for the dial, loop.",
+ "facts": [
+  "COPD target 88 to 92 percent; extra oxygen can raise CO2 -> cards.cop-management-25",
+  "CO2 retention makes patients drowsy -> cards.copd-s5-add02",
+  "Oxygen opens pinched vessels in poorly ventilated lung, main cause of the rise; do not withhold oxygen -> https://pmc.ncbi.nlm.nih.gov/articles/PMC3682248/",
+  "Blood gas; NIV if PaCO2 6.0 kPa or more with pH 7.35 or less -> cards.cop-management-28",
+  "Smoke is a main cause -> cards.cop-definition-05"
+ ],
+ "note": "The common 'she loses her drive to breathe' explanation is a minor factor, so the script uses the vessel mechanism. Independent review: No change needed.",
+ "reviewed": true
+}

@@ -1,0 +1,18 @@
+{
+ "no": 39,
+ "lesson": 12,
+ "name": "hammerbeat",
+ "title": "His artery is tearing. Why slow his heart before dropping the pressure?",
+ "text": "Something ripped between his shoulder blades. It was worst in the very first second. His main artery is tearing. And the first drug is for his heart. Why?\nGo into the wall. It's built in layers, like plywood. The inner one has split. And blood has found the gap.\nNow listen. Every heartbeat is a hammer. It drives blood into that gap, and peels the layers a little further. A hundred and ten blows, every minute.\nHis pressure is high, so it's tempting to just open the vessels. But then the body panics. It thinks he's bleeding, and it whips the heart. Faster. Harder. You've sped up the hammer.\nSo hold the hammer. A beta blocker, first. Heart rate, sixty or below. Then, if the top pressure is still over a hundred and twenty, open the vessels.\nAnd call the surgeon. If the tear is near the heart, he needs an operation now.\nListen again. Sixty. The hammer is slow. The wall is holding.",
+ "story": "Hook: a hammer blow lands on a layered wall at 0.2 s and a crack jumps one brick further; match-cut to a man clutching between his shoulder blades. Travel into the aorta, long section, right way up: arch at the top, branches to the head, down behind the heart. Three layers; inner layer torn, blood slips into a second channel, the peel moves on with every beat, both down and back up. Score: HEART RATE and TOP PRESSURE, both always visible, 110 and 180. Wrong turn: vessels open first, pressure drops, heart races, crack leaps. Cream card crossed out: DROP THE PRESSURE FIRST. Rewind. Order tiles: 1 SLOW THE HEART, 60 OR BELOW. 2 THEN OPEN THE VESSELS, UNDER 120. Hammer slows, peel stops. Upper aorta glows: SURGERY NOW, phone. End: slow hammer lifts, falls, loop.",
+ "facts": [
+  "Tear in the inner layer, blood peels the wall into a second channel -> cards.aod-definition-02",
+  "Abrupt, worst at onset, between the shoulder blades -> cards.aod-presentation-02",
+  "High pressure hits the weak spot with every beat -> cards.aod-patho-02; can track back -> cards.aod-patho-09",
+  "Vasodilator first causes reflex fast heart and can extend the tear -> cards.aod-management-06",
+  "Beta blocker first, rate 60 or below, systolic under 120 -> sum.11-s2-04, cards.aod-management-14",
+  "Ascending aorta involved: emergency surgery -> sum.11-s2-05"
+ ],
+ "note": "Rule kept. Added the surgeon for a tear near the heart, because drugs alone are not the treatment there. Note 'over 120' in the script means systolic; show TOP PRESSURE on screen. Review: 'top pressure', because the 120 limit is systolic.",
+ "reviewed": true
+}

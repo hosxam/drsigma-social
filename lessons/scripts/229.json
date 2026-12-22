@@ -1,0 +1,17 @@
+{
+ "no": 229,
+ "lesson": 149,
+ "name": "tinyladder",
+ "title": "She Has a Coil and She's Pregnant. Why Take It Out Now?",
+ "text": "She has a coil. She's also pregnant. And she wants this baby. So why would you touch the coil?\nIt's rare. But today, it's her.\nFirst, a scan. Is the pregnancy in the womb, or stuck in a tube? With a coil, you have to check.\nIt's in the womb. And beside it sits a small plastic T. Two thin threads hang down from it, out through the neck of the womb.\nThose threads may be a ladder. Germs live below. And the baby is upstairs.\nLeave it alone? A coil that stays in makes a miscarriage, an infection, or an early birth more likely.\nSo if the threads can be seen, a clinician takes hold, and pulls gently. As early as possible. It lowers the risk. It doesn't erase it, and she hears that first. Never pull them yourself.\nNo threads? Then nobody goes fishing. Find it on the scan.\nAfterwards, any fever, pain, bleeding, or discharge? She comes in straight away.\nOne gentle pull. And the ladder is gone.",
+ "story": "Hook: a pregnancy test shows two lines and at 0.4 s a small plastic T drops into frame beside it. Woman in hijab, surprised, happy. Ultrasound first: check the tubes, then a small sac glowing INSIDE the womb, tick. Clean front cutaway of the womb: sac high up, coil beside it, two fine threads running down through the cervix into the top of the vagina, no nudity, diagram only. Germs below look up; threads turn into a tiny ladder; a few start to climb. Score: RISK gauge, always visible, creeping up. Card crossed out: LEAVE IT ALONE. Gloved hand with a small clamp (diagram level) draws the threads down, the T folds its arms and slides out, ladder gone, gauge drops but NOT to zero. Side panel: NO THREADS = SCAN, DON'T FISH. Warning icons: FEVER, PAIN, BLEEDING, DISCHARGE. End: T on a tray beside the test, loop.",
+ "facts": [
+  "Pregnancy with a coil is rare: fewer than 1 in 100 users in the first year -> cards.fpl-definition-06",
+  "Strings visible, wanted pregnancy: remove as soon as possible by gentle traction; leaving risks miscarriage, preterm birth, infection -> cards.fpl-complications-02, sum.148-s2-07",
+  "Evaluate for ectopic; removal lowers risk but not to baseline; strings not visible: ultrasound -> https://www.cdc.gov/contraception/hcp/usspr/intrauterine-contraception.html",
+  "Warning signs -> cards.fpl-complications-05",
+  "Strings may be a path for ascending infection -> https://pmc.ncbi.nlm.nih.gov/articles/PMC3418877"
+ ],
+ "note": "Rule extended: exclude an ectopic pregnancy first, and removal is by a clinician, never at home. The ladder idea is a proposed route, not proven, so the script says 'may be'. Independent review: Added 'Never pull them yourself'; trimmed for room.",
+ "reviewed": true
+}

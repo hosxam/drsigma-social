@@ -1,0 +1,17 @@
+{
+ "no": 53,
+ "lesson": 25,
+ "name": "lostedge",
+ "title": "How can a missing line on an X-ray find his pneumonia?",
+ "text": "There's a pneumonia hiding in this X-ray. Don't look for what's there. Look for what's missing.\nAn X-ray is a picture of shadows. Air looks black. The heart looks white. And you see the heart's edge for one reason. There's air right beside it.\nNow go into that air. Tiny bubbles. Germs get in, and the bubbles fill with fluid. So what was black, turns white.\nWhite lung, against a white heart. And the line between them disappears. Like a polar bear, walking into snow.\nThat's an address. On the right side, only one lobe touches that edge. The middle one.\nThe patch sits low, so someone says, lower lobe. Check the diaphragm. That's what the lower lobe rests on. Still a sharp line? Then it's the middle lobe.\nAnd if the lobe has shrunk, and pulled its neighbours over? That's a collapse. Find out why.\nSo trace every border with your finger. And stop where it stops.\nThe pneumonia didn't just draw something on this film. It rubbed something out.",
+ "story": "Hook: a finger runs down the right border of the heart on a glowing chest film and at 0.4 s the line under it vanishes. SIDES: patient's right is on the LEFT of the picture. Fly into the film, into lung beside the heart: a honeycomb of black air sacs, bacteria drift in, sacs fill pale one by one. Cut between inside view and film: each filled sac turns a black pixel white until heart and lung merge. A white bear steps into snow, only its eyes remain. Score: EDGE meter, SHARP to GONE, always visible. 3D lungs turn: right middle lobe, a wedge in front, touches the heart; right lower lobe sits behind and on the diaphragm. Cards crossed out: JUST FIND THE WHITE PATCH, LOWER LOBE. Diaphragm line glows, still sharp. Small split: shrunken lobe pulling its neighbours. End: finger back at the top, loop.",
+ "facts": [
+  "Edges appear only where two densities meet; lung filled with pus or fluid loses the edge (silhouette sign) -> cards.cxr-patho-02, cards.cxr-patho-01",
+  "Right heart border lost, right diaphragm still visible: right middle lobe -> cards.cxr-diagnosis-07",
+  "Hidden diaphragm would mean lower lobe; pneumonia keeps lobe size -> cards.cxr-s3-aud01",
+  "Collapse shrinks the lobe and pulls neighbours -> cards.cxr-patho-09",
+  "Unexplained significant collapse needs bronchoscopy or CT -> cards.interp-s5-add01"
+ ],
+ "note": "Title keeps the question; the narration opens on a flat statement. The lost edge can also come from collapse, so one line covers it.",
+ "reviewed": true
+}

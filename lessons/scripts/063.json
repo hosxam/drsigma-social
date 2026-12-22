@@ -1,0 +1,17 @@
+{
+ "no": 63,
+ "lesson": 37,
+ "name": "nosuntan",
+ "title": "He Works Indoors and His Skin Turned Bronze. Where Did the Tan Come From?",
+ "text": "It's January. He works in an office. So where did he get that tan?\nHe's fifty. He's tired. His knuckles ache. And last month, he was told he has diabetes.\nGo down to his gut, where the iron in his food comes in. Iron has a way in. It has no real way out.\nSo there's a guard on the door. A hormone from the liver, called hepcidin. When you have enough iron, it shuts the gate.\nHe was born with a guard who hardly turns up. So the gate stays open. A little extra iron, day after day, for decades.\nIt has to land somewhere. In the skin, it looks like bronze. In the pancreas, the sugar climbs. In the liver and the heart, it damages cells.\nIt's called haemochromatosis. So check his ferritin and his transferrin saturation.\nThe treatment? Take blood, again and again. New blood uses up the stored iron. And test his close family.\nIt was never the sun. It was the gate.",
+ "story": "Hook: a snowy or grey rainy window, a man at an office desk, his face turns from pale to bronze in one wipe at 0.4 s, colleague lifts sunglasses as a question. Travel down to the gut wall: iron beads arrive with food, a small gate in the lining cells, a guard badge HEPCIDIN sent from the liver. Normal body: gate shuts when the store is full. His: guard's chair empty, gate stuck open, beads stream in while the calendar flips decades. No exit door anywhere in the room. Score: IRON STORE gauge, always visible, climbing. Beads land: skin bronze, pancreas (sugar meter up), liver (large, brown, right side of the body), heart, index and middle knuckles. Card crossed out: NICE HOLIDAY TAN. Blood tube: carriers seen as trucks, almost all full. Blood bag fills, gauge steps down. Brother and sister join the queue. End: the gate stuck open, desk, loop.",
+ "facts": [
+  "Middle-aged man, tired, bronze, diabetes, MCP arthropathy; transferrin saturation and ferritin -> sum.36-s2-08",
+  "No exit for iron, hepcidin is the brake, too low or ignored in HH -> cards.liv-patho-06",
+  "Iron makes free radicals that injure cells; symptoms come late -> cards.liv-patho-07",
+  "Liver, skin, pancreas, joints; heart -> cards.liv-presentation-07, cards.liv-complications-04",
+  "Venesection; test adult first-degree relatives -> sum.36-s2-09"
+ ],
+ "note": "Rule widened: ferritin goes with transferrin saturation, as the lesson orders both. Venesection does not reverse diabetes, joints or cirrhosis, so the script does not promise a cure. Independent review: Closing line blamed dinner; the cause is the inherited gate, not the diet.",
+ "reviewed": true
+}

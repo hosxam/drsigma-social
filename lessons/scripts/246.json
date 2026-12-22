@@ -1,0 +1,16 @@
+{
+ "no": 246,
+ "lesson": 156,
+ "name": "busybuilder",
+ "title": "The Patch Stopped Her Hot Flushes. How Could It Give Her Cancer?",
+ "text": "Her hot flushes are gone. The patch works. So how could it give her cancer?\nShe's fifty three. Her own oestrogen ran low, so now she wears it on her skin.\nBut go down to the womb, to its lining. In here, oestrogen is a builder.\nSo it builds. A layer, and another layer. In the years of her periods, a second hormone came every month, and said, stop. Progesterone. Then the old layer was cleared away.\nBut this patch only brings the builder. Nobody says stop. Month after month, the lining gets thicker. The cells crowd together, and some turn strange. And over years, that can become cancer.\nSo the oestrogen isn't the villain. Sending it alone is.\nIf she still has her womb, she needs a partner for it. A progestogen. About two weeks each month, or every day. After a total hysterectomy, oestrogen alone is usually enough. No lining, nothing to build.\nBleeding she didn't expect? She gets it checked.\nSame patch. But now, the builder has a boss.",
+ "story": "Hook: a small clear patch is pressed onto a hip over clothing line at 0.3 s, a hot red glow round the woman (hijab, bedroom) goes cool blue, and at the same moment a brick drops inside a womb-shaped window. Travel to the womb lining: a tidy inner wall. A gold builder (oestrogen) lays layer on layer. Flashback calendar: every month a blue foreman (progesterone) raises a hand, building stops, the old layer is swept out. Back to now: patch sends gold only, no foreman; the wall thickens in baked steps, cells crowd, a few go odd in shape and dark. Score: LINING THICKNESS gauge, always visible. Card crossed out: OESTROGEN IS OESTROGEN. Split: WOMB = gold plus blue, gauge falls; WOMB REMOVED = gold alone, empty site. Small sign: UNEXPECTED BLEEDING, GET CHECKED. End: patch pressed on again, both figures walk in, loop.",
+ "facts": [
+  "Uterus present: combined; progestogen protects the lining; after total hysterectomy: oestrogen alone -> cards.mnp-management-05, sum.155-s2-02",
+  "Unopposed oestrogen raises hyperplasia risk; progestogen 12 to 14 days a month or daily; persistent or worrying unscheduled bleeding is assessed -> https://thebms.org.uk/wp-content/uploads/2026/05/14-NEW-BMS-TfC-Progestogens-and-endometrial-protection-MAY2026-A.pdf",
+  "Unopposed oestrogen raises endometrial cancer risk, more with longer use; adding progestin removes the excess -> https://www.cancer.gov/types/uterine/hp/endometrial-prevention-pdq",
+  "After hysterectomy for endometriosis combined HRT is preferred, hence 'usually' -> cards.mnp-c21-24"
+ ],
+ "note": "'Usually' covers the endometriosis exception. Very low-dose vaginal oestrogen needs no progestogen (cards.mnp-management-19); left out for length, could go in the caption. REVIEW: text: 'Some days each month, or every day.' -> 'About two weeks each month, or every day.' (BMS May 2026: 12 to 14 days a month; under 10 days raises the risk); text: 'And bleeding she didn't expect?' -> 'Bleeding she didn't expect?' (length only).",
+ "reviewed": true
+}

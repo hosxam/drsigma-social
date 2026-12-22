@@ -1,0 +1,18 @@
+{
+ "no": 135,
+ "lesson": 100,
+ "name": "halfbelt",
+ "title": "Why does shingles stop exactly at the middle?",
+ "text": "Blisters, all along the left side of her ribs. And at the middle of her chest, they stop. As if someone drew a line. Who drew it?\nWhen she was six, she had chickenpox. The spots went away. The virus didn't. It crept into a nerve root, beside her spine, and fell asleep.\nSkin is wired in stripes. Each root looks after one stripe, on one side. In the middle, the other side takes over.\nSixty years later, the virus wakes up. In one root. It travels out along that wire. So the pain comes first. Two or three days later, the blisters. That's shingles.\nEveryone blames the new soap. But an allergy doesn't follow one nerve.\nShe needs an antiviral tablet, as early as possible. Day five, and new blisters are still coming? Treat her anyway.\nBlisters on the tip of her nose? Her eye is at risk. Eye doctor, today. Very weak immune system? Hospital, for a drip.\nNobody drew that line. She was born with it.",
+ "story": "Hook: a glowing marker line races down the middle of a covered torso drawing (body map, not nude) and at 0.4 s red blisters bubble up along ONE stripe and hit the line like a wall. Woman in hijab, sixties, hand on her left ribs. Rewind: small girl with chickenpox spots, spots fade, a few virus dots slide along a nerve to a small bead beside the spine (dorsal root ganglion) and sleep. Body map: coloured stripes left and right, meeting at the midline. One left bead lights up, sparks run outward along that single wire: PAIN bar rises first, DAY counter 1, 2, 3, then blisters. Score: PAIN bar plus day counter. Card crossed out: IT'S AN ALLERGY (soap bar). Cream stops at the skin; tablet reaches the nerve, sparks fade. Face map: nose tip blister, eye beside it flashes. All on her LEFT. End: midline glows, loop.",
+ "facts": [
+  "Virus sleeps in the dorsal root ganglion after chickenpox, wakes; one-sided, stops at the midline -> cards.sin-patho-07, cards.sin-definition-08",
+  "Pain first, vesicles within 2 to 3 days, one or two dermatomes -> cards.sin-presentation-04",
+  "Oral antiviral not topical; early -> cards.sin-management-14, cards.sin-management-08",
+  "New blisters still forming, even day 5: treat -> sum.99-s2-09",
+  "Nose tip vesicles (Hutchinson): ophthalmologist -> sum.99-s2-10, cards.sin-complications-05",
+  "Severely immunocompromised: IV aciclovir -> cards.infect-s4-add02"
+ ],
+ "note": "",
+ "reviewed": true
+}

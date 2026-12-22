@@ -1,0 +1,18 @@
+{
+ "no": 183,
+ "lesson": 126,
+ "name": "blindpouch",
+ "title": "She keeps blowing bubbles. Why won't the tube go down?",
+ "text": "She's one hour old, and she keeps blowing bubbles. Everyone reaches for a camera. What is she really telling them?\nEvery newborn swallows spit. She can't. Her food pipe leaves the throat, goes a little way, and just ends. Like a road with a wall across it.\nSo the spit fills that pouch, and spills over. Some comes out as bubbles. And some slips next door, into her windpipe.\nA nurse passes a soft tube. It stops. Push harder? No. The tube isn't stuck. It has just found the wall.\nNow an X-ray. Look lower. There's air in her stomach. How did it get there? The bottom half of her food pipe is joined to her windpipe.\nSo no milk. A tube in the pouch, with gentle suction that doesn't stop. Head up. And call the surgeon.\nA baby who bubbles, then chokes or turns blue at her first feed? Stop the feed. Get help.\nThe pouch is empty. She's breathing quietly. And there isn't a bubble in sight.",
+ "story": "Hook: a shiny bubble swells at a wrapped newborn's lips and pops at 0.3 s; a phone lowers, the smile fades. Side cutaway of head and chest (windpipe in FRONT, food pipe BEHIND): spit drops run down the food pipe, reach a rounded blind end in the upper chest, fill it, spill back up and over into the windpipe. Soft tube slides in, bumps the wall, curls. Card crossed out: PUSH HARDER. X-ray frame: tube tip high, black air bubble in the stomach under the left diaphragm. Camera goes down the windpipe near its fork and finds the side opening into the lower food pipe; each cry pushes an air puff through. Score: POUCH LEVEL gauge, always visible, tipping over the red line. Milk bottle crossed out. Suction tube empties the pouch, cot tilts head up, gauge falls. Surgeon's phone rings. End: quiet lips, one new bubble begins, loop.",
+ "facts": [
+  "Newborn, excess secretions, coughing and cyanosis after feeds -> cards.sgo-presentation-09",
+  "Upper gullet ends blindly, lower part joins the windpipe -> cards.sgo-c21-05",
+  "Tube will not pass; radiograph confirms -> cards.sgo-presentation-10",
+  "Gas in the stomach means a distal fistula -> cards.sgo-presentation-12",
+  "Nil by mouth, sump catheter in the pouch on continuous suction -> cards.sgo-management-02",
+  "Head up 30 degrees -> cards.sgo-management-04"
+ ],
+ "note": "Independent review: No change needed.",
+ "reviewed": true
+}

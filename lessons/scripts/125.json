@@ -1,0 +1,20 @@
+{
+ "no": 125,
+ "lesson": 91,
+ "name": "longpause",
+ "title": "She Isn't Coughing. Why Is This Baby in Danger?",
+ "text": "A grandfather has a cough. The baby in his arms doesn't. So why is she the one in danger?\nHe thinks it's a cold. It's whooping cough. In him, that's weeks of coughing. In her, it can look like nothing.\nGo into her chest. The germs are stuck to the lining of her airway. An older child would cough, and cough, and then that famous whoop.\nShe's five weeks old. She may do neither. Instead, in the night, her chest rises, it falls. And it waits.\nThat pause is called apnoea. It can be the only sign.\nSo no cough doesn't mean no whooping cough. A baby who stops breathing, or turns blue or grey, needs an ambulance. Even if she looks fine a minute later.\nBut there's a way to protect her before she's born. One vaccine, for her mother, in every pregnancy. Between twenty seven and thirty six weeks. The mother makes the antibodies, and passes them across.\nAnd grandfather? If he's coughing, he can wave from the door.",
+ "story": "Hook: a grandfather turns away to cough, the sleeping newborn in his arms stays still and silent; at 0.4 s the small breathing line above her goes flat for one beat. Travel into her airway, a very narrow tube: tiny rod-shaped bacteria cling to the hairs of the lining, toxin dots drift off. Side by side: an older child coughs in a burst, then whoops; the baby's side stays quiet. Night cot from above, blanket low, face peaceful: chest up, down, pause. Score: BREATHS line, always visible; the pause is a gap that grows, a soft blue tint at the lips, no distress. Card crossed out: NO COUGH, NO WHOOPING COUGH. Ambulance light, breathing line resumes. Rewind: pregnant mother in a hijab, vaccine in the upper arm, calendar 27 TO 36 WEEKS, golden antibodies cross the placenta and coat the baby's airway. End: grandfather waves from the doorway, coughs, loop.",
+ "facts": [
+  "Adults with faded protection infect babies, taken for a bad cold -> cards.rsp-patho-01, cards.rsp-patho-04",
+  "Whole illness lasts about 7 weeks -> cards.infect-s2-04b",
+  "Coughing fits then whoop -> cards.rsp-presentation-04",
+  "In infants apnoea may be the only symptom, little or no cough -> cards.infect-s2-04c",
+  "Under 3 months may not whoop; blue or grey: call an ambulance -> https://www.nhs.uk/conditions/whooping-cough/",
+  "Tdap every pregnancy, 27 to 36 weeks, Dubai Health Authority -> cards.infect-s4-10b",
+  "Mother's antibodies pass to the baby before birth -> https://www.cdc.gov/pertussis/pregnant/mom/deadly-disease-for-baby.html",
+  "Bacteria attach to the airway lining and release toxin (storyboard only) -> basic microbiology"
+ ],
+ "note": "Rule softened: young babies with pertussis MAY stop breathing, and it may be the only sign; not every baby does.",
+ "reviewed": true
+}

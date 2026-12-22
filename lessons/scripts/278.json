@@ -1,0 +1,19 @@
+{
+ "no": 278,
+ "lesson": 173,
+ "name": "goodbyerash",
+ "title": "Her Fever Finally Broke. Why Did the Rash Start Then?",
+ "text": "Four days of high fever. This morning, it's gone. So why is she covered in pink spots now?\nShe's one. She caught a common virus, in somebody's saliva.\nFor days, it multiplied. Her brain turned up the heat. Forty degrees. And she still wanted to play.\nThen her antibodies arrived. The virus lost. The fever dropped, fast. And only then did the skin turn pink. Chest and tummy first, then the neck and arms.\nSo the spots aren't the attack. They seem to be her own defence, passing through the skin on the way out.\nIs it an allergy? If she's had a new medicine, ask the doctor. But look at the order. Days of fever, fever gone, then a rash, in a happy child? That's roseola.\nIt fades within two days.\nA fit, a child who's hard to wake, or spots that don't fade under a glass? Don't wait. Get help now.\nThe rash isn't the beginning. It's the goodbye.",
+ "story": "Hook: a thermometer drops from 40 to 37 at 0.2 s and, on the same beat, pink spots pop up across a smiling baby's tummy (baby in a vest and nappy). Rewind four days: calendar DAY 1 to 4. Travel into the blood: round spiky viruses multiply, thermostat in the brain turns up. Score: a two-line strip always visible, FEVER as a red line, RASH as a pink line that starts only where the red one ends. Antibodies arrive in a wave, viruses fade, fever falls; the wave passes just under the skin and small vessels blush pink. Order on the body: chest, tummy, back, then neck and arms; face mostly clear. Card crossed out: SHE'S ALLERGIC, with a small medicine bottle and a question mark. Glass test: these spots fade; a second panel, spots that stay, red light, hospital. End: spots fade, thermometer climbs back, loop.",
+ "facts": [
+  "HHV-6B, 6 months to 3 years, 39.5 to 40.5 for 3 to 7 days, child alert, then rash as the fever falls -> sum.172-s2-01, cards.exa-presentation-02",
+  "About day 4 fever falls fast; chest, tummy and back first, then neck and arms; hours to 2 days -> cards.exa-presentation-04",
+  "Spreads in saliva -> cards.exa-patho-02",
+  "Rash appears as antibodies rise and viraemia falls, immune-driven; it blanches -> https://www.statpearls.com/point-of-care/28644",
+  "Clinical diagnosis by sequence; symptomatic treatment -> cards.exa-diagnosis-02, cards.exa-management-13",
+  "Febrile seizure is the main complication, rarely encephalitis -> cards.exa-complications-02",
+  "Non-fading spots mean blood in the skin -> scripts_b2.py glassrash, lesson 080"
+ ],
+ "note": "Picture corrected: the rash is thought to be driven by the child's own immune response, not a mark left by the virus, so the script says 'seem to be her own defence'. A drug rash cannot be excluded by timing alone, so new medicines go to the doctor. Child changed to a girl.",
+ "reviewed": true
+}

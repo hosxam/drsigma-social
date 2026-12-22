@@ -1,0 +1,19 @@
+{
+ "no": 139,
+ "lesson": 104,
+ "name": "cleanskin",
+ "title": "He Itches Everywhere. So Why Is His Skin Normal?",
+ "text": "He's been scratching for six weeks. There's no rash. So what is he scratching?\nLook closely at the marks. Straight lines, wherever his nails can reach. He made those himself.\nSo stop looking at the skin. An itch is only a signal. And something in his blood is ringing the bell.\nFollow it down, to the liver. It empties its waste into a small pipe, as bile. Block that pipe, and the waste backs up into the blood. It drifts past the itch nerves, all over his body. That can happen before his eyes turn yellow.\nDry skin is common, so a cream is a fair first try. But no cream reaches a liver.\nAnd it isn't only the liver. Failing kidneys can do it. So can the thyroid, low iron, a blood disease, or a new tablet.\nItch, with no rash? Take blood. Losing weight, or sweating at night? Go this week. Pregnant, or turning yellow? Go today.\nHe can stop scratching his skin. The itch was never in it.",
+ "story": "Hook: a man's hand rakes down his own forearm at 0.2 s, four pale pink lines appear; a magnifying glass slides in and finds clear skin between them. Marks only where hands reach; the middle of his back is clean. Travel through the skin: nerve endings drawn as small bells, ringing. Follow the blood down to the liver, upper RIGHT of the belly: green-gold bile runs through a pipe; a block appears, the level rises, golden dots spill into the blood and brush past the bells everywhere. Score: ITCH bell counter, always visible. Card crossed out: MOISTURISE, cream wiped on, bells keep ringing. Then five lit organs in turn: LIVER, KIDNEYS, THYROID, IRON, BLOOD, plus a tablet. One blood tube fills with five ticks. Red flags: loose belt, wet pillow = THIS WEEK; yellow eye, pregnant belly = TODAY. No blood or raw wounds. End: hand lifts to the forearm again, loop.",
+ "facts": [
+  "Itch without rash points to the whole body: cholestasis, kidney, thyroid, iron deficiency, polycythaemia vera, drug -> sum.103-s2-01, cards.prr-definition-05",
+  "Scratching itself marks the skin -> cards.prr-definition-02",
+  "Cholestatic itch is widespread with no rash -> cards.prr-presentation-02b",
+  "Bile constituents enter the circulation and trigger itch fibres; can come before jaundice; exact substance unproven -> https://pmc.ncbi.nlm.nih.gov/articles/PMC4952797",
+  "Most itch is skin disease, including dry skin -> cards.prr-presentation-02",
+  "Tests: full blood count, liver, kidney, thyroid -> cards.prr-diagnosis-02",
+  "Red flags: weight loss, night sweats, jaundice -> cards.prurit-s2-add01"
+ ],
+ "note": "Rule kept. The crossed-out card needs care: dry skin is a common cause of itch, so the script allows a cream first and only says it cannot treat an internal cause. Independent review: Added itching in pregnancy (may be cholestasis, NHS: contact the maternity unit urgently) and moved yellow skin or eyes from 'this week' to 'today'.",
+ "reviewed": true
+}

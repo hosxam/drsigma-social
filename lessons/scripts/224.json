@@ -1,0 +1,19 @@
+{
+ "no": 224,
+ "lesson": 147,
+ "name": "emptyplate",
+ "title": "Pus in Her Urine, No Germs. What's Hiding?",
+ "text": "It burns when she pees. There's pus in the sample. And the lab says, nothing grew. So who is her body fighting?\nWatch the lab. It spreads a drop of urine on a plate of food, and keeps it warm. Most bladder germs love it. By the next day, the plate is covered.\nBut one germ never eats at that table. Chlamydia can only grow inside a living cell. And there are none on that plate. So it stays empty.\nSterile doesn't mean she's fine. And another week of bladder tablets isn't the answer.\nUse a test that looks for the germ's D.N.A. A urine sample, or a simple swab.\nIt's often silent, and it isn't a verdict on anyone. Antibiotics treat it. Her partner gets treated too, or it can come back.\nPregnant? Say so, because the medicine changes. Fever, or pain low in the belly? Be seen today. It may be climbing.\nAnd if that test is clear, keep looking.\nAn empty plate isn't an answer. It's the wrong plate.",
+ "story": "Hook: a lab dish slams onto a bench beside a cloudy urine pot at 0.3 s, lid lifts: completely empty, while a microscope circle next to it is crowded with white cells. Woman in hijab in a clinic chair, calm, treated with respect, no body shown. Lab scene as a dinner table: a warm plate of jelly, ordinary rod germs sit down, eat, colonies spread overnight. Then a tiny round germ stands at the plate and does not eat; travel to where it does live, inside a cell of the cervix or urethra lining, as a snug bubble filling up. Score: split counter always visible, PUS CELLS high, GROWTH zero. Cream card crossed out: IT'S STERILE, SHE'S FINE. D.N.A. test: a small machine lights up on one matching strand. Two pill boxes, one for her, one for her partner. End: dish lid closes, slams down again, loop.",
+ "facts": [
+  "Sterile pyuria: the missing test is the STI NAAT -> cards.sti-complications-11",
+  "Dysuria with negative cultures and new discharge: send NAATs; vaginal, cervical or urine samples -> sum.146-s2-09, cards.sti-diagnosis-02",
+  "Chlamydia is an obligate intracellular germ -> https://www.msdmanuals.com/professional/infectious-diseases/chlamydia-and-mycoplasmas/chlamydia",
+  "Often silent -> cards.sti-presentation-06",
+  "Doxycycline, or azithromycin in pregnancy; partners treated -> sum.146-s2-10",
+  "Can ascend to pelvic inflammatory disease -> cards.sti-patho-02",
+  "Other causes of sterile pus include TB, treated infection, stones -> https://patient.info/doctor/investigations/sterile-pyuria"
+ ],
+ "note": "Rule kept but softened: chlamydia is one cause of sterile pus, not the only one, so the script ends the test step with 'keep looking'.",
+ "reviewed": true
+}
