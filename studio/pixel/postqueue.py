@@ -19,8 +19,11 @@ order=json.load(open('lessons/plan/order.json')) if os.path.exists('lessons/plan
 new=sorted([r['folder'] for r in rows if r['folder'] not in have],key=lambda f:(order.index(int(f[:3])) if int(f[:3]) in order else 999,f))
 last=max([q['at'] for q in Q if q['at']>'2026-12-22T19']+['2026-12-22T18:00'])
 t=D.datetime.fromisoformat(last[:16])
+SKIP={'2027-01-11T10:00','2027-01-14T10:00'}   # kept: enrolment opens, results day
+step=lambda t:t+D.timedelta(hours=8) if t.hour==10 else (t+D.timedelta(days=1)).replace(hour=10)
 for f in new:
-    t=t+D.timedelta(hours=8) if t.hour==10 else (t+D.timedelta(days=1)).replace(hour=10)
+    t=step(t)
+    while t.strftime('%Y-%m-%dT%H:%M') in SKIP: t=step(t)
     Q.append(dict(at=t.strftime('%Y-%m-%dT%H:%M:00+04:00'),folder=f))
 json.dump(Q,open('lessons/queue.json','w'),indent=0)
 for q in Q: print(q['at'][:16],q['folder'])
