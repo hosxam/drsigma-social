@@ -1,0 +1,77 @@
+import sys;sys.path.insert(0,'/home/claude/px')
+import sndlib as L;L.load('tabletfortwo','film');globals().update({k:v for k,v in vars(L).items() if not k.startswith('__')})
+import film as F
+c=C;U=rng.uniform
+for k in('fine','why','seed','brain','borrow','most','own','hers','all','wait','slow','wait2','doc','day','quart','check','birth','lines','one'):cut(c[k])
+cut(F.LOOP)
+def nz(d,l,h,a=30):t=T(d);return bp(rng.standard_normal(len(t)),l,h)*np.exp(-t*a)
+def room(d,l=80,h=420):t=T(d);return bp(rng.standard_normal(len(t)),l,h)*np.minimum(1,np.minimum(t,d-t)*5)*(.8+.2*np.sin(2*np.pi*.4*t))
+def swish(d=.2,l=300,h=1300):l,h=sorted((l,h));t=T(d);return bp(rng.standard_normal(len(t)),l,h)*np.sin(np.pi*t/d)**2
+def tock():return rev(nz(.08,500,2600,70)+.6*nz(.08,140,500,45),.25,.2)
+def clink():t=T(.18);return (nz(.18,3200,7800,46)+.35*nz(.18,1500,2600,60))
+def bub(f=300):t=T(.09);return np.sin(2*np.pi*(f*t+2600*t*t))*np.exp(-t*34)*np.minimum(1,t*300)
+def page():return swish(.16,900,5200)
+def sip(d):t=T(d);return bp(rng.standard_normal(len(t)),700,2600)*(.55+.45*np.sin(2*np.pi*(17+3*np.sin(t*5))*t))*np.minimum(1,np.minimum(t,d-t)*8)
+def under(a,b,g=.16):add(a,room(b-a,60,300),g)
+def beads(a,b,n,g=.10):
+    for i in range(n):add(a+(b-a)*(i+U())/n,nz(.03,1400,5200,120),g*U(.6,1.2),U(-.6,.6))
+# kitchen table, morning
+add(0,room(c['seed'],150,900),.09)
+add(.08,hiss(.4),.07);add(.10,snap(),.55,-.4);add(.30,snap(),.85,-.4);add(.30,rev(thud(),.4,.4),.7)
+for i in range(3):add(.45+i*.17,nz(.05,2400,5200,90),.10,.6)
+add(c['fine']+.2,breath(.7),.10)
+add(c['up']-.6,swish(.35,900,4200),.22);add(c['up']-.5,tock(),.6);add(c['up']+.06,rev(thud(),.5,.4),.95);add(c['up']+.08,tock(),.9)
+for i in range(5):add(c['up']+.25+i*.06,tock(),.32*(1-i*.17))
+# the seed, then inside
+add(c['seed']+.3,nz(.03,1800,5200,110),.45);add(c['brain']-.4,whoosh(.5,150,2600),.42)
+under(c['brain'],c['most'],.24)
+for i in range(18):add(c['build']-.1+i*.13+U(0,.05),nz(.025,2600,9000,190),.22,U(-.5,.5))
+beads(c['need']+.05,c['but']+.2,20,.18)
+for i in range(6):add(c['need']+.1+i*.28,bub(U(240,420)),.12,U(-.5,.5))
+for i in range(10):add(c['but']+.05+i*.05,key(),.5,.45)
+for i in range(3):add(c['month']+.12+.22*i,page(),.5,-.4+.4*i);add(c['month']+.2+.22*i,snap(),.5,-.4+.4*i)
+beads(c['borrow'],c['most'],34,.2)
+for i in range(9):add(c['borrow']+.1+i*.28,bub(U(180,360)),.16,U(-.5,.5))
+for t in np.arange(c['every'],c['most'],.55):add(t,swish(.4,90,320),.40)
+# the other mother
+add(c['most']+.18,swish(.3,600,3000),.35);add(c['most']+.45,tock(),.5)
+under(c['own'],c['all'],.2)
+for i in range(9):add(c['turns']+i*.06,snap(),.55,.4)
+add(c['turns'],whoosh(.6,200,2600),.28);beads(c['own'],c['hers'],26,.24)
+for i in range(3):
+    t=c['hers']+.03+i*.62
+    if t<c['all']-.1:[add(t+j*.05,snap(),.4*(1-j*.25),.4) for j in range(3)];add(t+.1,thud(),.35,.4)
+# one glass
+add(c['all']+.55,swish(.34,900,300),.25,.2);p=c['all']+.89;add(p,rev(nz(.16,500,2600,26),.4,.3),.95);add(p+.02,drop(320),.45);add(p+.03,clink(),.6)
+for i in range(16):add(p+.1+i*.06,bub(U(260,620)),.18*(1-i/20),U(-.3,.5))
+beads(p,p+.6,14,.3)
+add(c['meas']+.02,nz(.4,2600,7000,7),.22);add(c['meas']+.4,snap(),.5)
+add(c['all']+.1,sip(.4),.12);add(c['meas']+.6,sip(.5),.12)
+add(c['two']+.1,whoosh(.35,300,3000,0),.3);add(c['two']+.4,clink(),.7,-.4)
+add(c['two']+.5,sip(1.7),.20,.15);add(c['two']+.6,sip(1.6),.12,-.6)
+add(c['sink'],sip(1.6),.17);beads(c['sink'],c['wait'],16,.22);add(c['sink']+.1,whoosh(1.2,90,2000,0),.35)
+# waiting
+under(c['wait'],c['doc'],.2);add(c['wait']+.1,clink(),.45,-.3);add(c['wait']+.1,snap(),.5)
+t_=T(c['slow']-c['wait']);add(c['wait'],bp(rng.standard_normal(len(t_)),3500,9000)*np.minimum(1,(t_[-1]-t_)*8),.06,.4)
+for i in range(3):add(c['wait']+.2+i*.36,tock(),.35,.4)
+for t in np.arange(c['slow'],c['wait2'],.30):add(t,swish(.26,150,900),.4,U(-.4,.4))
+for t in np.arange(c['wait2']+.05,c['doc'],.27):add(t,page(),.42,U(-.4,.2));add(t+.12,key(),.6)
+for d in(0,.16):add(c['low']-.10+d,whoosh(.16,900,6000),.42);add(c['low']-.04+d,snap(),.85)
+add(c['low']+.1,rev(thud(),.8,.5),.6)
+# today
+add(c['doc'],room(c['day']-c['doc'],150,900),.09);add(c['doc']+.2,swish(.3,300,1700),.32,.3)
+add(c['day']+.12,rev(thud(),.4,.35),1.);add(c['day']+.13,snap(),.8);add(c['pos'],snap(),.8);add(c['pos']+.12,snap(),.9)
+add(c['quart']+.22,swish(.32,500,3000),.45);add(c['quart']+.54,rev(thud(),.4,.35),.95);add(c['quart']+.54,tock(),1.);beads(c['quart']+.6,c['check'],14,.24)
+add(c['check'],nz(.4,1200,4000,7),.30,-.3)
+for i in range(4):add(c['check']+.36+i*.42,clink(),.6,-.4);add(c['check']+.38+i*.42,snap(),.5,-.4)
+add(c['half'],nz(.45,1000,3800,6),.34);add(c['half']+.4,tock(),.6)
+# after the birth
+add(c['birth'],room(c['lines']-c['birth'],150,900),.08)
+for i in range(3):add(c['birth']+.25+i*.62,breath(.45),.12,-.4)
+add(c['birth']+.5,swish(.4,500,2200),.16);add(c['back']-.2,tock(),.5,.5);add(c['back']+.12,swish(.33,2600,600),.28,.5);add(c['back']+.45,tock(),.55,.5)
+# loop
+add(c['lines']+.2,snap(),.6,-.4);add(c['lines']+.45,snap(),.7,-.4)
+p=c['one']+.39;add(c['one']+.05,swish(.34,900,300),.25,.2);add(p,rev(nz(.16,500,2600,26),.4,.3),1.);add(p+.02,drop(300),.45);add(p+.03,clink(),.6);beads(p,p+.8,26,.32)
+for i in range(16):add(p+.1+i*.06,bub(U(260,620)),.18*(1-i/20),U(-.3,.5))
+add(c['big'],sip(.9),.16)
+done('/home/claude/px/vid/tabletfortwo/mix.wav',((c['brain'],c['most']),))
