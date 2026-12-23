@@ -1,0 +1,10 @@
+from scene import *
+SL=dict(SITC,waist=(6,4,-9),neck=(30,8,-24))
+AW=dict(SITC,waist=(2,0,2),neck=(10,-6,0))
+t=time.time()
+SL.update(solve(SL,1,(.435,.055,.0),(.47,-.15,.05),(1,.1,.2),seeds=[(0,0,50,0,0,-60,0),(-10,0,40,-10,20,-50,0),(0,20,60,0,0,-70,30),(0,-20,60,0,0,-70,-30)]))
+SL.update(solve(SL,-1,(-.24,-.06,.10),(-.10,-.27,.28),(-.2,1,.1)))
+AW.update(solve(AW,1,(.42,.18,.04),(.47,.36,.17),(.25,.75,-.6)))
+AW.update(solve(AW,-1,(-.42,.18,.04),(-.41,.38,.18),(-.2,.75,-.6)))
+pickle.dump(dict(SL=SL,AW=AW),open(A_+'pose.pkl','wb'));print(time.time()-t)
+AW2=dict(AW,wrL=66,fiL=30,wrR=-50,fiR=-5)
