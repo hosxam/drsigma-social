@@ -1,0 +1,68 @@
+import sndlib as L;L.load('sealedsoil','film');globals().update({k:v for k,v in vars(L).items() if not k.startswith('__')})
+c=C;OUT='/home/claude/px/vid/sealedsoil/';LOOP=D-.50
+for k in('surg','puts','leaves','did','imag','farm','go','first','cover','tet','look','pink','sdf','dirty'):cut(c[k])
+cut(LOOP)
+U=lambda a=.6:rng.uniform(-a,a)
+def seq(a,b,s,f):
+    for t in np.arange(a,b,s):f(t)
+def soft(d,l,h):t=T(d);n=rng.standard_normal(len(t));return bp(n,l,h)*np.sin(np.pi*t/d)**1.3
+def gritty(d=.10):t=T(d);n=rng.standard_normal(len(t));return bp(n,1500,7000)*np.exp(-t*45)*(.5+np.abs(rng.standard_normal(len(t))))
+def squelch(d=.3):t=T(d);n=rng.standard_normal(len(t));return bp(n,220,1100)*np.abs(np.sin(2*np.pi*(9+7*t/d)*t))*np.sin(np.pi*t/d)
+def clink(d=.6):t=T(d);return sum(np.sin(2*np.pi*f*t)*np.exp(-t*q) for f,q in((1730,22),(2890,30),(4310,38),(6120,50)))/4+bp(rng.standard_normal(len(t)),2500,9000)*np.exp(-t*70)*.6
+def water(d):t=T(d);return bp(rng.standard_normal(len(t)),700,7500)*np.minimum(1,np.minimum(t*10,(d-t)*8))
+def thread(t):add(t,soft(.09,1800,7000),.22,U(.3));add(t+.05,snap(),.18,U(.3))
+def crossed(t):
+    for d in(0,.16):add(t+d,whoosh(.16,900,6000),.45);add(t+d+.06,snap(),.85)
+    add(t+.2,thud(),.4)
+# hook
+add(0,whoosh(.36,500,5000),.55,.4);add(.35,thud(),.8);add(.36,clink(.3),.35,.2);add(.37,gritty(.2),.6)
+for i in range(16):add(.40+rng.uniform(0,.5),gritty(.05),.22,U())
+for i in range(8):add(c['full']+.05+i*.11,gritty(.07),.22,U())
+# wash 1, tray
+add(c['surg']+.05,water(c['puts']-c['surg']-.05),.36,.1)
+for i in range(6):add(c['surg']+.25+i*.12,gritty(.05),.18,U());add(c['surg']+.2+i*.13,drop(380+60*i),.10,U())
+add(c['puts'],whoosh(.40,400,4000),.4,.3);h=c['puts']+.42;add(h,rev(clink(),.6,.35),1.);add(h,thud(),.5);add(h+.14,clink(.3),.45,-.2);add(h+.26,clink(.2),.22,.2);add(h+.12,whoosh(.4,300,2500),.25,.5)
+add(c['leaves']+.1,squelch(.35),.16);add(c['did']+.55,thud(),.5);add(c['did']+.55,snap(),.6);add(c['did']+.2,soft(.5,400,2200),.16)
+# what if : six stitches, thread pulled
+a,b=c['imag']+.45,c['line']+.45;seq(a,b,(b-a)/6,thread);add(b-.05,soft(.3,900,6000),.3)
+for i in range(4):add(c['line']+.65+i*.08,soft(.10,5000,11000),.10,U())
+add(c['farm']+.1,soft(1.3,600,2600),.16)
+for i in range(5):add(c['farm']+.3+i*.21,soft(.10,2600,5200),.12,U())
+add(c['go']+.05,whoosh(.42,200,3500),.7);add(c['go']+.42,rev(thud(),.7,.5),.7)
+# under the line
+for i in range(8):add(c['still']+.1+i*.13,gritty(.06),.18,U(.3))
+add(c['strip'],soft(.4,150,900),.4,-.3);add(c['dead'],thud(),.7);add(c['dead']+.02,rev(snap(),.6,.5),.4)
+beat=lambda t,g=.26:(add(t,thud(),g),add(t+.16,thud(),g*.5))
+seq(c['noblood'],c['but'],.72,lambda t:beat(t,.22))
+for i in range(12):add(c['white']+.1+i*.12,drop(230+20*(i%5)),.12,-.3+U(.2))
+for i in range(12):add(c['so']+.1+i*.10,snap(),.13,-.3+U(.2));add(c['so']+.1+i*.10,drop(600+40*(i%4)),.05,-.3)
+for i in range(3):add(c['neith']+.27+i*.09,thud(),.5,-.3+.1*i);add(c['neith']+.27+i*.09,snap(),.4)
+for i in range(7):add(c['but']+.05+i*.05,squelch(.12),.32,U(.3))
+seq(c['there'],c['shes'],.13,lambda t:add(t,gritty(.04),.14,U(.4)))
+add(c['closed']-.12,whoosh(.2,300,3000),.5);add(c['closed'],rev(thud(),.8,.5),1.1);add(c['closed']+.01,snap(),.8);add(c['closed']+.04,soft(.25,120,500),.5)
+for a,n in((c['mult'],8),(c['mult']+.55,14),(c['mult']+1.1,18),(c['noway'],18),(c['deeper'],16)):
+    for i in range(n):add(a+i*.045,squelch(.09),.19,U());add(a+i*.045,drop(280+240*rng.random()),.05,U())
+seq(c['pus_'],c['abx'],.34,lambda t:add(t,squelch(.34),.34,U(.3)));add(c['noway'],rev(soft(2.0,60,320),.6,.4),.75)
+seq(c['noway'],c['abx'],.44,lambda t:beat(t,.36))
+z=c['deeper']+.42;add(z,whoosh(.16,300,2600),.4);add(z+.08,snap(),.5);crossed(z+.36)
+for i in range(16):add(c['abx']+.1+i*.08,drop(560+50*(i%5)),.07,.4+U(.2));add(c['abx']+.7+i*.05,soft(.06,3000,8000),.10,U(.3))
+add(c['knife']-.26,whoosh(.3,900,8000),.45,.4);add(c['knife'],rev(clink(.5),.5,.3),.5)
+# rewind, cut, wash twice
+r=c['cut']-c['first'];add(c['first'],shimmer(r+.12),.5);add(c['first'],whoosh(r+.1,600,7000,0),.6)
+seq(c['first'],c['cut'],.045,lambda t:add(t,key(),.35,U()))
+add(c['cut'],whoosh(.18,900,8000),.4,.3);seq(c['cut']+.16,c['wash']-.12,.11,lambda t:(add(t,soft(.10,1200,5200),.34,-.2),add(t+.04,squelch(.08),.18,-.2)))
+add(c['wash']+.06,water(c['again']-c['wash']-.14),.44,.1);add(c['again'],water(c['cover']-c['again']-.06),.52,.1)
+for i in range(9):add(c['wash']+.25+i*.15,gritty(.05),.18,U());add(c['wash']+.2+i*.17,drop(360+50*(i%5)),.11,U())
+# dressing
+add(c['cover']+.04,whoosh(.24,250,2000),.35);add(c['cover']+.26,soft(.22,200,1800),.9);add(c['cover']+.26,thud(),.5)
+add(c['open_']+.05,soft(.35,500,3200),.3);add(c['open_']+.3,snap(),.35)
+seq(c['tet'],c['tet']+.55,.11,lambda t:add(t,soft(.14,700,4800),.34,U(.3)));add(c['tet']+.1,whoosh(.2,400,4000),.35,.4);add(c['shots']+.02,soft(.10,1600,6000),.5,.3);add(c['shots']+.12,snap(),.8,.3)
+seq(c['look']+.1,c['pink'],.17,lambda t:add(t,np.tile(soft(.018,3800,5200),2),.22,U()));add(c['look'],soft(1.3,150,700),.3);add((c['look']+c['pink'])/2,whoosh(.35,300,3000),.3)
+add(c['pink']+.06,soft(.36,500,4200),.5,.2)
+for i in range(5):add(c['pink']+.40+i*.07,soft(.10,5000,11000),.12,U())
+a,b=c['now']+.10,c['sdf']-.22;seq(a,b,(b-a)/6,thread);add(c['sdf']+.05,soft(.4,300,1800),.16)
+add(c['dirty']+.02,whoosh(.25,300,3000),.35);add(c['dirty']+.22,thud(),.55)
+add(c['once'],snap(),.6,-.4);d1=c['dress']-.12;add(d1+.24,soft(.22,200,1800),.9);add(d1+.24,thud(),.5)
+add(c['then'],snap(),.6,-.4);add(c['then']+.02,whoosh(.3,500,4000),.3,.3);a,b=c['byn']-.10,LOOP-.02;seq(a,b,(b-a)/6,thread)
+add(LOOP,whoosh(.5,300,4000),.45,.4)
+done(OUT+'mix.wav',[(c['surg'],c['puts']),(c['go']+.4,c['cover'])])

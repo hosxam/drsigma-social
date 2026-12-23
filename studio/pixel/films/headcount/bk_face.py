@@ -1,0 +1,5 @@
+import sys;sys.path.insert(0,'/home/claude/px/vid/headcount')
+src=open('/home/claude/px/vid/headcount/bk_ppl.py').read().split("if __name__")[0];exec(src)
+PW=hx('14202e 22364a 345068 4a6e88 648ca4 80a8bc 9cc0d0 b8d6e0 d2e8ee e8f6f8 ffffff');WN=hx('16040e 2a0a1a 431228 5e1c38 7a2a4a 963e5e b05874 c87a90 dea2b0 f0ccd2 fcf0f0');UN=hx('0c1420 141f30 1e2e44 2a4058 3a546e 4e6c86 66869e 82a0b4 a2bac8 c6d8e0 eaf2f6')
+SKC=hx('2a120c 482216 6a3824 8e5236 ac6c4a c88862 dea47e f0c29e fadcc0 fff2e2 ffffff')
+d=face(SKC,PW,WN,UN,1.02,-9);pickle.dump(d,open(A_+'face.pkl','wb'));show([dict(im=paint(d['im'],d['P'],d['face'],.92,w,(0,0),1),m=d['m']) for w in(0,.7)],'/home/claude/px/vid/headcount/t/face.png',k=1.4,bg=(180,130,50))
