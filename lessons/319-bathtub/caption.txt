@@ -1,0 +1,13 @@
+Fewer people caught it this year. So why are more people living with it?
+
+Picture a bath. The tap is the new cases. The water is everybody who has the disease today. People leave through the drain in two ways: they are cured, or they die. Now a medicine arrives that keeps people alive but doesn't cure them. The drain gets narrow, so the water rises, even with a slower tap. Nobody failed. Those are people who are still alive.
+
+The tap is incidence: new cases over time. The bath is prevalence: everyone who has it right now. To see if prevention works, watch the tap. To plan your clinics, measure the bath.
+
+Now try this one: a new treatment cures the disease in days instead of months, and the number of new cases stays the same. What happens to the prevalence? 👇
+
+Send this to the friend who mixes up incidence and prevalence every single time.
+
+Anatomy models adapted from the HuBMAP Human Reference Atlas, CC BY 4.0
+
+#EMREE #epidemiology #publichealth #medicalinterns #UAEdoctors
