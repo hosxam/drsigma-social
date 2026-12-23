@@ -1,0 +1,76 @@
+import sys;sys.path.insert(0,'/home/claude/px')
+import sndlib as L;L.load('borrowedache','film');globals().update({k:v for k,v in vars(L).items() if not k.startswith('__')})
+import film as F
+c=C;U=rng.uniform
+for k in F.CUT:cut(c[k])
+cut(F.LOOP)
+def nz(d,l,h,a=30):t=T(d);return bp(rng.standard_normal(len(t)),l,h)*np.exp(-t*a)
+def room(d,l=80,h=420):t=T(d);return bp(rng.standard_normal(len(t)),l,h)*np.minimum(1,np.minimum(t,d-t)*5)*(.8+.2*np.sin(2*np.pi*.4*t))
+def swish(d=.2,l=300,h=1300):t=T(d);return bp(rng.standard_normal(len(t)),l,h)*np.sin(np.pi*t/d)**2
+def hoof():a=nz(.12,90,420,34);b=nz(.05,600,2200,80);a[:len(b)]+=.35*b;return a
+def snort():t=T(.55);n=rng.standard_normal(len(t));return bp(n,250,1800)*np.sin(np.pi*np.minimum(1,t/.5))**.7*(.55+.45*np.sign(np.sin(2*np.pi*(26-14*t)*t)))
+def squelch(d=.18):t=T(d);n=rng.standard_normal(len(t));return bp(n,180,1100)*np.sin(np.pi*t/d)*(.6+.4*np.sin(2*np.pi*34*t))
+def beat():return rev(np.pad(nz(.12,40,130,26),(0,10)),.2,.15)
+def crackle(d,n,g,at,p=.5):
+    for i in range(n):add(at+U(0,d),nz(.02,1500,7000,190),g*U(.5,1),U(-p,p))
+# arena: evening wind, hooves, leather, the slide and the sand
+for a,b in((0,c['go']),(c['she'],c['look']),(F.LOOP,D)):
+    t=T(b-a);add(a,bp(rng.standard_normal(len(t)),180,700)*(.6+.4*np.sin(2*np.pi*.35*t+1))*np.minimum(1,np.minimum(t,b-a-t)*6),.16)
+for i,t in enumerate((.02,.15,.30,.44)):add(t,hoof(),.75,-.3+.15*i)
+for t in(.62,1.55,2.05):add(t,hoof(),.30,-.3)
+add(.12,swish(.34,300,1700),.45);add(.45,swish(.45,200,2600),.55,.1)
+add(F.HIT,rev(nz(.34,60,380,13),.4,.25),1.3,.2);add(F.HIT+.01,nz(.5,900,5200,9),.40,.2);add(F.HIT+.16,hiss(.5),.07,.2)
+for i in range(3):add(.55+i*.16,ting((2100,3300))[:int(.12*sr)],.05,-.1)
+add(1.35,snort(),.34,-.4)
+add(c['but']+.12,swish(.4,300,1500),.35,.1);add(c['ache']-.05,breath(.55),.20,.1)
+for t in(c['ache']+.05,c['ache']+.6):add(t,beat(),.6,.2)
+# press, move, fine
+add(c['press']+.06,swish(.24,400,2400),.3,.5);add(c['press']+.30,nz(.10,150,800,40),.7,.2);add(c['press']+.62,nz(.08,150,800,45),.4,.2)
+for k in('n1','n2'):add(c[k],snap(),.6,.4);add(c[k]+.06,key(),.7,.4)
+add(c['move']+.08,swish(.5,250,1300),.4,.2);add(c['move']+.62,swish(.45,250,1200),.3,.2);add(c['fine']+.12,snap(),.8,.4);add(c['fine']+.18,key(),.8,.4)
+# down and in
+for i in range(3):add(c['go']+.10+i*.18,swish(.16,700,3200),.18,.2)
+add(c['under'],shimmer(.55),.10);add(c['under'],whoosh(.55,250,3000),.30);add(c['sits'],drop(420),.22)
+for t in np.arange(c['soft']+.05,c['fall'],.29):add(t,squelch(.22),.32,U(-.2,.2))
+add(c['pack']-.05,squelch(.3),.6);t=T(c['fall']-c['pack']);add(c['pack'],bp(rng.standard_normal(len(t)),120,600)*(.5+.5*np.abs(np.sin(2*np.pi*3.4*t)))*np.minimum(1,(t[-1]-t)*8),.26)
+add(c['tore']-.02,rev(nz(.30,300,3600,12),.35,.25),.85);add(c['tore'],thud(),.7);crackle(.26,14,.35,c['tore'],.3)
+t=c['leak']
+while t<c['coll']:add(t,drop(U(240,420)),.22*U(.6,1),U(-.4,.4));t+=U(.09,.17)
+t=T(c['sheet']-c['creep']-.1);add(c['creep']+.05,bp(rng.standard_normal(len(t)),100,520)*np.linspace(.2,1,len(t))*np.minimum(1,(t[-1]-t)*6),.34)
+add(c['sheet']+.02,breath(.92),.36);add(c['sheet']+.98,breath(.85),.26)
+crackle(1.2,60,.40,c['irr'],.5);t=T(1.2);add(c['irr'],bp(rng.standard_normal(len(t)),900,4200)*(.5+.5*np.sin(2*np.pi*2.7*t))*np.exp(-t*.6),.16)
+# the nerve
+add(c['strange']+.1,shimmer(.5),.09);crackle(1.0,20,.16,c['strange'])
+for t in np.arange(c['strange']+.1,c['call'],.80):add(t,beat(),.50);add(t+.28,beat(),.32)
+t=T(.95);add(c['neck']-.05,bp(rng.standard_normal(len(t)),700,3800)*np.sin(np.pi*t/.95),.24);crackle(.8,40,.22,c['neck'],.2);add(c['neck']+.76,snap(),.8);add(c['neck']+.80,thud(),.45)
+for i in range(3):add(c['neck']+.92+i*.09,key(),.6)
+add(c['same']+.95,whoosh(.85,400,3400),.24,.4);crackle(.9,30,.2,c['same']+1.0,.5);add(c['tip']+.33,snap(),.65,.6);add(c['tip']+.36,thud(),.3,.5)
+# the call: a dry telephone rattle, not a tune
+def ringer(d=.34):t=T(d);return bp((np.sin(2*np.pi*24*t)>0)*rng.standard_normal(len(t)),1700,3600)*np.minimum(1,np.minimum(t,d-t)*60)
+for t in(c['call']+.10,c['call']+.52,c['call']+1.18):add(t,rev(ringer(),.3,.2),.32)
+for k in(0,.18):add(c['call']+.12+k,whoosh(1.0,300,4200),.20)
+for t in np.arange(c['brain']+.05,c['guess'],.111):add(t,key(),.75,-.3)
+add(c['guess'],snap(),1.0,-.2);add(c['guess']+.01,thud(),.75);add(c['guess']+.10,snap(),.4)
+# the gallery
+add(c['xr']+.02,servo(.42),.06);add(c['xr'],shimmer(.45),.10);add(c['xr']+.05,swish(.2,900,5200),.35);add(c['get'],rev(nz(.05,900,4200,60),.8,.6),.35)
+for d in(0,.16):add(c['wrong']+d,whoosh(.16,900,6000),.42);add(c['wrong']+d+.06,snap(),.8)
+# ward and doors
+a=c['check'];add(a,room(c['crash']-a),.12)
+for t in np.arange(a+.12,c['crash'],.41):add(t,beep(820,.05),.07,.4)
+add(a+.15,swish(.3,300,1400),.25);add(c['pres'],hiss(.85)*np.linspace(1,.2,int(.85*sr)),.10)
+for k,g in(('crash',1.),('steady',.8)):add(c[k]+.10,rev(nz(.2,90,700,16),.4,.3),.7*g);add(c[k]+.14,swish(.42,150,900),.5*g);add(c[k]+.46,thud(),.35*g)
+for i in range(3):add(c['crash']+.05+i*.17,beep(1040,.07),.09,-.4)
+add(c['us']+.05,squelch(.35),.5);t=T(c['surg']-c['us']);add(c['us'],bp(rng.standard_normal(len(t)),200,900)*(.4+.6*np.abs(np.sin(2*np.pi*2.2*t))**3)*np.minimum(1,(t[-1]-t)*6),.32);add(c['full']-.2,swish(.8,90,700),.45)
+add(c['surg']+.05,snap(),.8);add(c['surg']+.10,thud(),.4);add(c['surg'],room(c['steady']-c['surg'],100,600),.16)
+for t in(c['surg']+.36,c['surg']+.62):add(t,rev(nz(.06,3000,9000,60),.4,.4),.30,U(-.3,.3))
+add(c['ct'],servo(.8),.07);t=T(.84);add(c['ct'],bp(rng.standard_normal(len(t)),200,1600)*(.6+.4*np.sin(2*np.pi*9*t))*np.minimum(1,np.minimum(t,.84-t)*9),.24);add(c['ct']+.36,snap(),.4,.3)
+for i in range(7):add(c['many']+.28+i*.2,squelch(.12),.32,-.3+.1*i);add(c['many']+.33+i*.2,key(),.28,-.3+.1*i)
+add(c['knife']-.06,rev(nz(.12,3200,9500,30),.4,.35),.45,.3);add(c['knife']+.16,whoosh(.16,900,6000),.4);add(c['knife']+.22,snap(),.8)
+a=c['keep'];add(a,room(c['she']-a),.12)
+for t in(a+.1,a+.75):add(t,beep(720,.06),.07,.4)
+add(c['she']+.1,swish(.35,300,1500),.3);add(c['she']+.5,breath(.5),.16)
+for t in(c['she']+.3,c['she']+.9):add(t,beat(),.55,.2)
+for i in range(3):add(c['look']+.08+i*.12,swish(.16,700,3200),.18,.2)
+add(c['look']+.22,shimmer(.5),.10);add(c['look']+.22,whoosh(.5,250,3000),.30);add(c['look']+.72,drop(420),.22)
+for i,t in enumerate((F.LOOP+.05,F.LOOP+.2)):add(t,hoof(),.6,-.3)
+done('/home/claude/px/vid/borrowedache/mix.wav',((c['soft'],c['strange']),(c['us'],c['surg'])))
