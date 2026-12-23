@@ -1,0 +1,13 @@
+Two women take the same test. Both are positive. So why is only one of them likely to be ill?
+
+Because of where they live. The test catches 9 out of 10 people who are ill, and it wrongly flags 1 in 10 who aren't. In a village where 50 of 100 people are ill, 50 people test positive and 45 of them really have it. In a village where only 1 of 100 is ill, about 11 test positive and only 1 is real.
+
+The test didn't get worse. It just met more healthy people. When the disease is rare, the positive predictive value falls, so confirm a positive with another test.
+
+Now try this one: what happens to the negative predictive value of the same test when the disease gets rarer? 👇
+
+Send this to the friend who still mixes up sensitivity and predictive value.
+
+Anatomy models adapted from the HuBMAP Human Reference Atlas, CC BY 4.0
+
+#EMREE #biostatistics #screening #medicalinterns #UAEdoctors

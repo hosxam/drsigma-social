@@ -1,0 +1,18 @@
+{
+ "no": 323,
+ "video": "https://raw.githubusercontent.com/hosxam/drsigma-social/main/lessons/323-predictive-value-two-villages/video.mp4",
+ "cover": "https://raw.githubusercontent.com/hosxam/drsigma-social/main/lessons/323-predictive-value-two-villages/cover.jpg",
+ "caption": "Two women take the same test. Both are positive. So why is only one of them likely to be ill?\n\nBecause of where they live. The test catches 9 out of 10 people who are ill, and it wrongly flags 1 in 10 who aren't. In a village where 50 of 100 people are ill, 50 people test positive and 45 of them really have it. In a village where only 1 of 100 is ill, about 11 test positive and only 1 is real.\n\nThe test didn't get worse. It just met more healthy people. When the disease is rare, the positive predictive value falls, so confirm a positive with another test.\n\nNow try this one: what happens to the negative predictive value of the same test when the disease gets rarer? 👇\n\nSend this to the friend who still mixes up sensitivity and predictive value.\n\nAnatomy models adapted from the HuBMAP Human Reference Atlas, CC BY 4.0\n\n#EMREE #biostatistics #screening #medicalinterns #UAEdoctors",
+ "youtube_title": "Same test, both positive. Why is only one likely to be ill? #EMREE",
+ "youtube_text": "Two women take the same test. Both are positive. So why is only one of them likely to be ill?\n\nBecause of where they live. The test catches 9 out of 10 people who are ill, and it wrongly flags 1 in 10 who aren't. In a village where 50 of 100 people are ill, 50 people test positive and 45 of them really have it. In a village where only 1 of 100 is ill, about 11 test positive and only 1 is real.\n\nThe test didn't get worse. It just met more healthy people. When the disease is rare, the positive predictive value falls, so confirm a positive with another test.\n\nDrSigma is EMREE exam prep for doctors applying to residency in the UAE: https://drsigma.net\n\nAnimation made with AI tools. Anatomy models adapted from the HuBMAP Human Reference Atlas, CC BY 4.0\n\n#EMREE #biostatistics #screening #medicalinterns #UAEdoctors #Shorts",
+ "youtube_tags": [
+  "EMREE",
+  "EMREE exam",
+  "UAE residency",
+  "EMREE 2027",
+  "biostatistics",
+  "screening",
+  "medicalinterns",
+  "UAEdoctors"
+ ]
+}

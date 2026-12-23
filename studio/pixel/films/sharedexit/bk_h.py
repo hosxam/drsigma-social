@@ -1,0 +1,5 @@
+import sys;sys.path.insert(0,'/home/claude/px/vid/sharedexit')
+exec(open('/home/claude/px/vid/sharedexit/lp_bk_people.py').read().split("if __name__")[0])
+SKH=hx('240e0a 421c12 62301c 844628 a45e38 c0784c d69464 e6b082 f2caa0 fae0c0 fff2e2');HAH=hx('0a0607 140c0d 201516 2e2020 3e2c2a 503a36 664c46 7c6058 94786e b09a8e d8c8bc')
+VIOL=hx('140830 22104a 341a6a 4a2890 623ab2 7c52cc 986ee0 b490f0 ceb4f8 e6d8fd f8f2ff')
+bake('H',SKH,HAH,VIOL,('bust','head'))

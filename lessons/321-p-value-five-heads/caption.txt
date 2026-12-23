@@ -1,0 +1,15 @@
+Your trial says p = 0.04. So is there a 96% chance the drug works?
+
+No. Put 32 people in a room, give each one an ordinary coin and let everyone toss five times. On average, one of them gets five heads. She doesn't have a magic coin. For one person that happens about 3 times in 100, by luck alone.
+
+A p value asks the same thing. Pretend the drug does nothing, then ask how often luck alone would give a result at least this big. At p = 0.04, about 4 times in 100.
+
+So it tells you how surprising your data is. It can't tell you the chance that the drug works, because you assumed it didn't at the start. And it says nothing about how big the effect is. For that, read the size and the range around it.
+
+Now try this one: a trial reports an odds ratio of 1.14 with a 95% confidence interval of 0.80 to 2.30. Is it significant, and does it prove the drug has no effect?
+
+Send this to the friend who says "p is low, so it works".
+
+Anatomy models adapted from the HuBMAP Human Reference Atlas, CC BY 4.0. Hand model adapted from MakeHuman (CC0).
+
+#EMREE #medicalstudents #biostatistics #evidencebasedmedicine #UAEdoctors
