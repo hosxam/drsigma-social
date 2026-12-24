@@ -803,5 +803,45 @@
 {
 "at": "2027-04-02T18:00:00+04:00",
 "folder": "127-lupus-sunlight"
+},
+{
+"at": "2027-04-03T10:00:00+04:00",
+"folder": "137-acne-blocked-pore"
+},
+{
+"at": "2027-04-03T18:00:00+04:00",
+"folder": "115-sspe-measles"
+},
+{
+"at": "2027-04-04T10:00:00+04:00",
+"folder": "284-newborn-sepsis-no-fever"
+},
+{
+"at": "2027-04-04T18:00:00+04:00",
+"folder": "100-dvt-long-flight"
+},
+{
+"at": "2027-04-05T10:00:00+04:00",
+"folder": "046-mycoplasma-walking-pneumonia"
+},
+{
+"at": "2027-04-05T18:00:00+04:00",
+"folder": "286-milk-iron-deficiency"
+},
+{
+"at": "2027-04-06T10:00:00+04:00",
+"folder": "129-giant-cell-arteritis-jaw"
+},
+{
+"at": "2027-04-06T18:00:00+04:00",
+"folder": "257-threatened-miscarriage"
+},
+{
+"at": "2027-04-07T10:00:00+04:00",
+"folder": "221-corneal-ulcer-no-patch"
+},
+{
+"at": "2027-04-07T18:00:00+04:00",
+"folder": "261-growth-restriction-placenta"
 }
 ]
