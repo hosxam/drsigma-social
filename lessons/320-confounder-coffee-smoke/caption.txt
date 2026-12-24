@@ -1,0 +1,13 @@
+People who drink a lot of coffee get more lung cancer. So should you put the cup down?
+
+The link shows up in real studies. But smokers tend to drink more coffee, and it's the smoke that goes into the lung. Look only at people who have never smoked, and coffee makes no clear difference. Smoking was behind both the cup and the cancer. That's a confounder.
+
+The rule: a confounder is a third factor linked to both the exposure and the outcome. A bigger study won't remove it. You'll only be more sure of the wrong answer. Randomise, or split the groups and compare again.
+
+Now try this one: a study finds that people who carry a lighter get more lung cancer. What would you split the groups by?
+
+Send this to the friend who just gave up coffee because of a headline.
+
+Anatomy models adapted from the HuBMAP Human Reference Atlas, CC BY 4.0
+
+#EMREE #Epidemiology #Confounding #MedicalStudent #UAEDoctors
