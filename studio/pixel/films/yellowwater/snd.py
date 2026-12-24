@@ -1,0 +1,60 @@
+import sys;sys.path[:0]=['/home/claude/px','/home/claude/px/vid/yellowwater']
+import sndlib as L;L.load('yellowwater','film');globals().update({k:v for k,v in vars(L).items() if not k.startswith('__')})
+c=C;E=D-.78
+nb=lambda d,l,h,k=30:bp(rng.standard_normal(int(d*sr)),l,h)*np.exp(-T(d)[:int(d*sr)]*k)
+for k in('hit','scan','why','bec','go','art','shoot','onscan','water','hour','came','gone','stain','hosp','take','yq','find','drow','no','call','ask','read'):cut(c[k])
+cut(E)
+def crash(t,g=1.):
+    add(t,thud(),.6*g);add(t,nb(.28,2400,9500,18),.62*g);add(t,nb(.09,900,3000,60),.5*g)
+    for i in range(16):u=t+.02+abs(rng.normal(0,.16));add(u,nb(.10,2600+1500*rng.random(),9000,70),.12*g*(1-.4*rng.random()),rng.uniform(-.6,.6))
+def throb(t,g=.3):add(t,thud(),g);add(t+.13,thud(),g*.55)
+add(.06,whoosh(.28,300,2200,0),.26);crash(.37);add(.42,breath(.45,1),.30)
+for u in(.80,1.2):throb(u,.36)
+def tick(t,g=.4):add(t,nb(.018,2200,6000,260),g);add(t+.004,nb(.03,500,1400,150),g*.6)
+def race(a,b,n0,n1,g=.34):                                # clock hands racing: ticks that bunch up and spread out
+    u=a
+    while u<b:
+        k=(u-a)/(b-a);r=n0+(n1-n0)*np.sin(np.pi*k);tick(u,g*(.7+.3*rng.random()));u+=1/r
+race(c['hit']+.1,c['ago']+.15,8,26);add(c['hit']+.15,whoosh(1.1,200,1800),.2);add(c['ago']+.15,snap(),.7);add(c['ago']+.15,thud(),.35)
+for u in(2.95,3.2):tick(u,.4)
+def hum(a,b,g=.2):d=b-a;t=T(d);add(a,bp(rng.standard_normal(len(t)),160,900)*np.minimum(1,np.minimum(t,d-t)*8)*(.7+.3*np.sin(2*np.pi*7*t)),g)
+for a,b in((c['scan'],c['scan']+.65),(c['onscan'],c['onscan']+.6),(c['read'],c['read']+.3)):hum(a,b,.30)
+hum(c['onscan']+.5,c['water'],.10);hum(c['hour'],c['came'],.10);hum(c['gone'],c['stain'],.10)
+add(c['clean']+.02,snap(),.6);add(c['clean']+.10,snap(),.45)
+add(c['why']+.05,nb(.08,500,2600,50),.4)
+for d in(0,.16):add(c['home']+.02+d,whoosh(.16,900,6000),.45);add(c['home']+.08+d,snap(),.8)
+throb(c['bec']+.35,.4);throb(c['bec']+.80,.42)
+race(c['go']+.05,c['started'],10,24,.28);add(c['go']+.05,whoosh(.95,250,3000),.30);add(c['started']-.02,nb(.2,2400,9000,20)[::-1],.4);add(c['started']+.12,snap(),.5)
+add(c['art']+.1,whoosh(1.1,160,1500),.26);add(c['there']-.08,whoosh(.36,300,3800),.32)
+for u in np.arange(c['there']+.32,c['it'],.42):throb(u,.36)
+b=c['burst'];throb(c['it']+.02,.45);add(b,snap(),.95);add(b,nb(.35,200,1500,13),.75);add(b,thud(),.7);add(b+.03,rev(whoosh(.6,200,2600,0),.5,.4),.34)
+def spurt(a,z,g):
+    for u in np.arange(a,z,.53):t=T(.42);add(u,bp(rng.standard_normal(len(t)),260,1500)*np.sin(np.pi*t/.42)**2,g);add(u,thud(),g*.8)
+spurt(b+.15,c['onscan'],.24);t=T(2.);add(c['shoot'],bp(rng.standard_normal(len(t)),180,900)*np.sin(np.pi*t/2),.2)
+add(c['fresh'],snap(),.5);add(c['first']+.1,snap(),.5)
+for u in np.linspace(c['first']+.2,c['best']-.05,7):tick(u,.42)
+add(c['best'],snap(),.55)
+d=c['hour']-c['water'];t=T(d);add(c['water'],bp(rng.standard_normal(len(t)),200,1300)*(.55+.45*np.sin(2*np.pi*.8*t))*np.minimum(1,np.minimum(t,d-t)*4),.26)
+for i in range(16):add(c['water']+.1+i*.17+.05*rng.random(),drop(420+260*rng.random()),.05,rng.uniform(-.6,.6))
+for u in np.linspace(c['hour']+.1,c['came']-.3,9):tick(u,.40)
+add(c['came']+.15,nb(.12,300,1500,30),.3);add(c['came']+.35,breath(.7,0),.14)
+from scen import RO
+for r in RO:
+    u=c['red']-.0+(r*2.5+.5)/1.42
+    if u<c['hosp']+.1:p=rng.uniform(-.6,.6);add(u-.02,drop(300+240*rng.random()),.10,p);add(u,nb(.07,700,4200,50),.30,p)
+d=c['time']-c['turn']+.4;t=T(d);add(c['turn']-.1,bp(rng.standard_normal(len(t)),300,2200)*np.sin(np.pi*t/d)**1.3,.16)
+for u in np.linspace(c['time']+.05,c['hosp']-.1,6):tick(u,.40)
+for u in np.linspace(c['hosp']+.1,c['twelve']+.15,6):tick(u,.40)
+add(c['twelve']+.2,snap(),.7);add(c['twelve']+.2,thud(),.3)
+for u in(33.95,34.3):tick(u,.4)
+a=c['take'];add(a+.25,whoosh(.3,700,3500),.22);add(a+.42,nb(.05,500,2500,70),.5);add(a+.68,snap(),.45)
+for u in np.arange(a+.95,c['yq'],.13):add(u,drop(520+80*rng.random()),.065,-.4)
+add(c['yq']-.02,whoosh(.3,300,2500,0),.22);add(c['yq']+.29,rev(nb(.12,2500,7000,45)),.32);add(c['bled'],snap(),.4)
+add(c['find']+.02,whoosh(.65,200,2400),.26);add(c['find']+.45,snap(),.6);throb(c['before'],.38);throb(c['before']+.45,.40)
+add(c['drow']+.2,breath(.95,0),.26);add(c['no']-.10,whoosh(.16,400,3000),.3);add(c['no'],thud(),.3)
+for d in(0,.16):add(c['no']+.05+d,whoosh(.16,900,6000),.42);add(c['no']+.10+d,snap(),.75)
+add(c['call']+.02,nb(.05,600,2600,60),.55);add(c['call']+.06,thud(),.25)
+for i in range(4):add(c['call']+.28+i*.12,nb(.03,900,3200,120),.4)
+race(c['ask']+.05,c['read']-.1,8,22,.30)
+add(E+.25,nb(.05,1500,5000,60),.14)
+done('/home/claude/px/vid/yellowwater/mix.wav',((c['shoot'],c['onscan']),(c['water'],c['hour']),(c['stain'],c['hosp'])))
