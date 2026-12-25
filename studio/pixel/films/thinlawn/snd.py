@@ -1,0 +1,62 @@
+import sys;sys.path[:0]=['/home/claude/px','/home/claude/px/vid/thinlawn']
+import sndlib as L;L.load('thinlawn','film');globals().update({k:v for k,v in vars(L).items() if not k.startswith('__')})
+import film as F
+c=F.c;U=rng.uniform
+for k in('near','so','come','thick','hers','scr','inst','gard','coil','right','less','isnt','chk','bl','heavy','hop','tab','just','risky','end','win'):cut(c[k])
+cut(F.LOOP)
+nz=lambda d:rng.standard_normal(int(d*sr))
+def fit(a,b):n=min(len(a),len(b));return a[:n]*b[:n]
+def nb(d,l,h,a=30):t=T(d);return bp(nz(d),l,h)*np.exp(-t*a)
+def cloth(d=.4,h=2600):t=T(d);return fit(bp(nz(d),350,h),np.sin(np.pi*t/d)*(.6+.4*np.sin(2*np.pi*13*t)))
+def tock():t=T(.10);return nb(.10,500,1900,60)+.5*np.sin(2*np.pi*240*t)*np.exp(-t*55)
+def paper(d=.32):t=T(d);return fit(bp(nz(d),1100,7000),np.sin(np.pi*t/d)**.7*(.45+.55*(np.sin(2*np.pi*46*t+3*np.sin(2*np.pi*7*t))>-.2)))
+def grass(d=.5):t=T(d);return fit(bp(nz(d),1500,6500),np.sin(np.pi*t/d)**1.2*(.6+.4*np.sin(2*np.pi*9*t)))
+def squish(d=.3):t=T(d);return bp(nz(d),120,900)*np.sin(np.pi*t/d)**1.4*(.7+.3*np.sin(2*np.pi*31*t))
+def bub():t=T(.06);f=U(300,700);return np.sin(2*np.pi*(f*t+2600*t*t))*np.exp(-t*60)
+def bed(a,b,l,h,g,w=.6):d=b-a;t=T(d);add(a,fit(bp(nz(d),l,h),np.minimum(1,np.minimum(t,d-t)*6)*(.85+.15*np.sin(2*np.pi*w*t))),g)
+bed(0,c['so'],80,320,.26);bed(c['end'],D-.02,80,320,.24)           # cabin air
+add(.10,paper(.42),1.);add(.13,rev(nb(.10,900,5000,40),.3,.3),.8,-.2);add(.30,whoosh(.4,300,2600,0),.45,.3);add(.72,paper(.40),.85);add(.90,whoosh(.4,300,2600,0),.40,.3);add(.05,tock(),.5)
+add(c['near']+.25,cloth(.35),.4);add(c['near']+.45,tock(),.45,.4)
+a=c['so'];add(a+.06,nb(.28,800,3500,9),.6,-.4);add(a+.33,tock(),.7);add(a+.56,tock(),.8);add(a+.58,thud(),.5);add(c['small']-.12,whoosh(.25,400,2600),.35)
+a=c['come'];add(a+.02,whoosh(.7,150,1700),.6);add(c['womb']+.05,rev(squish(.45),.4,.3),.7);bed(c['come'],c['thick'],110,520,.10,1.2)
+add(c['each']+.2,squish(1.0),.45);
+for i in range(9):add(c['each']+.2+i*.13,bub(),.18,U(-.4,.4))
+bed(c['thick'],c['hers'],900,3800,.07,.5);add(c['thick']-.02,grass(1.2),.55);add(c['thick']+1.0,grass(1.1),.40,.3);add(c['lawn']+.3,grass(1.0),.30,-.3)
+for i in range(16):add(c['shed']+i*.045,nb(.10,900,4200,38),.30,U(-.6,.6))
+add(c['shed']+.1,rev(nb(.5,160,900,7),.4,.3),.6)
+a=c['hers'];bed(a,c['scr'],110,520,.12,1.6)
+for i in range(16):add(a+.08+i*.11,bub(),.30,U(-.3,.3))
+for i in range(7):add(c['far']+i*.055,key(),.6,.2+.05*i)
+add(c['far']+.40,thud(),.8)
+a=c['scr'];add(a+.05,snap(),.6)
+q=a+.30
+while q<c['roots']:add(q,nb(.16,1300,6800,16),.55,-.6+1.2*(q-a)/1.2);add(q+.05,grass(.2),.35);q+=.115
+add(c['roots']+.05,whoosh(.6,150,1500),.5);add(c['roots']+.35,rev(thud(),.4,.3),.5)
+add(c['nxt']+.02,paper(.25),.6);add(c['nxt']+.1,grass(1.1),.65)
+for i in range(8):add(c['nxt']+.35+i*.09,key(),.5,.3)
+add(c['back']+.16,nb(.14,300,2600,22),.9,-.2);add(c['back']+.32,nb(.14,300,2600,22),.9,.2)
+a=c['inst'];add(a+.05,squish(.7),.6);add(a+.68,snap(),.7,-.3);add(a+.78,snap(),.7,.3);add(a+.98,tock(),.6)
+a=c['gard'];bed(a,c['coil'],900,3800,.06,.5);add(a+.05,grass(.6),.4);add(a+.24,whoosh(.22,400,2200,0),.4);add(a+.46,nb(.14,300,1700,28),.8)
+for a,b,g in((c['coil']+.5,c['right'],.22),(c['right'],c['less'],.30)):
+    q=a
+    while q<b-.05:add(q,nb(.05,2600,7000,70),g,U(-.6,.6));q+=U(.05,.11)
+add(c['stops'],grass(.5),.4);add(c['stops']+.55,grass(.4),.35);add(c['stops']+1.1,grass(.35),.3)
+for i in range(8):add(c['lessb']-.05+i*.17,key(),.55,.3)
+for i in range(4):add(c['less']+.6+i*.55,bub(),.18)
+add(c['lot']+.35,tock(),.7)
+a=c['isnt']
+for i in range(6):add(a+.10+i*.07,nb(.12,500,3800,30),.5,-.4+.16*i)
+for q in(c['first']-.35,c['first']+.05,c['first']+.45,c['first']+.9,c['give']+.15,c['give']+.55):add(max(q,a+.6),thud(),.55);add(max(q,a+.6),snap(),.5)
+add(c['bef']+.05,whoosh(.3,300,2200),.35)
+a=c['chk'];add(a+.05,hiss(1.2),.20);add(c['fib']-.40,nb(.07,1200,5200,50),.8);add(c['fib']-.30,nb(.12,1500,6000,30),.8)
+for i in range(3):add(c['fib']+.05+i*.12,bub(),.5)
+add(c['fib']+.45,tock(),.6)
+a=c['bl'];add(a+.1,squish(.5),.6);add(a+.62,tock(),.5);bed(c['heavy'],c['hop'],110,560,.13,1.3)
+for i in range(14):add(c['heavy']+.25+i*.12,nb(.05,1500,5200,70),.32,U(-.5,.5))
+for a in(c['hop']+.12,c['noh']+.03):add(a,rev(bub(),.2,.2),.6);add(a+.12,nb(.12,400,1800,30),.35)
+add(c['noh']+.28,nb(.14,300,2600,22),.7,.2)
+a=c['tab'];add(a+.02,whoosh(.3,300,2400),.4);add(a+.28,tock(),.8);add(a+.33,nb(.18,1800,7000,18),.4)
+for j in range(5):add(c['just']+.33+j*.15,tock(),.8,-.3+.15*j);add(c['just']+.33+j*.15,nb(.05,1800,6000,80),.4)
+a=c['risky'];bed(a,c['end'],110,460,.15,1.1);add(a+.3,rev(thud(),.4,.4),.8);add(a+.48,rev(thud(),.4,.4),.9)
+a=c['end'];add(a+.18,paper(.42),.9);add(a+.38,whoosh(.4,300,2600,0),.4,.3);add(c['win']+.05,cloth(.4,2200),.5);add(c['win']+.9,breath(.9),.18);add(F.LOOP-.02,paper(.2),.5)
+done('/home/claude/px/vid/thinlawn/mix.wav',((c['come'],c['thick']),(c['hers'],c['scr']),(c['heavy'],c['hop']),(c['risky'],c['end'])))
