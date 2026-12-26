@@ -883,5 +883,45 @@
 {
 "at": "2027-04-12T18:00:00+04:00",
 "folder": "191-diverticular-bleed"
+},
+{
+"at": "2027-04-13T10:00:00+04:00",
+"folder": "090-diabetic-foot-stone"
+},
+{
+"at": "2027-04-13T18:00:00+04:00",
+"folder": "264-epidural-low-pressure"
+},
+{
+"at": "2027-04-14T10:00:00+04:00",
+"folder": "072-guillain-barre-chicken"
+},
+{
+"at": "2027-04-14T18:00:00+04:00",
+"folder": "207-thyroid-surgery-haematoma"
+},
+{
+"at": "2027-04-15T10:00:00+04:00",
+"folder": "105-cord-compression-cancer"
+},
+{
+"at": "2027-04-15T18:00:00+04:00",
+"folder": "081-creatinine-low-muscle"
+},
+{
+"at": "2027-04-16T10:00:00+04:00",
+"folder": "225-bacteriuria-pregnancy"
+},
+{
+"at": "2027-04-16T18:00:00+04:00",
+"folder": "162-seat-belt-bowel-injury"
+},
+{
+"at": "2027-04-17T10:00:00+04:00",
+"folder": "034-aortic-stenosis-quiet-murmur"
+},
+{
+"at": "2027-04-17T18:00:00+04:00",
+"folder": "197-pyloric-stenosis-alkalosis"
 }
 ]
