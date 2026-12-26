@@ -1,0 +1,72 @@
+import sys;sys.path.insert(0,'/home/claude/px')
+import sndlib as L;L.load('loosetile','film');globals().update({k:v for k,v in vars(L).items() if not k.startswith('__')})
+import film as F
+c=C
+def nzb(d,l,h):t=T(d);return bp(rng.standard_normal(len(t)),l,h)
+_wh=whoosh
+def whoosh(d=.4,l=300,h=3500,up=1):
+    if h>1300:return _wh(d,l,h,up)
+    t=T(d);return nzb(d,l,h)*np.sin(np.pi*t/d)**2
+def cloth(d):return nzb(d,300,2200)*np.hanning(int(d*sr))
+def paper(d):t=T(d);return (nzb(d,900,5200)*(.5+.5*np.abs(np.sin(2*np.pi*11*t))))*np.minimum(1,np.minimum(t,d-t)*8)
+def flow(d,l=250,h=2200):t=T(d);return nzb(d,l,h)*np.minimum(1,np.minimum(t*8,(d-t)*8))*(.7+.2*np.sin(2*np.pi*1.7*t)+.1*np.sin(2*np.pi*4.3*t))
+def room(d):t=T(d);return nzb(d,120,500)*np.minimum(1,np.minimum(t*4,(d-t)*4))
+def crackle(d):t=T(d);return nzb(d,2200,8000)*(np.abs(bp(rng.standard_normal(len(t)),15,70))*7).clip(0,1)**1.5*np.minimum(1,np.minimum(t*6,(d-t)*6))
+def squeeze(d=.6):t=T(d);s=(np.sin(2*np.pi*(70*t-30*t*t))>.5).astype(float);return bp(s+.4*rng.standard_normal(len(t)),180,1800)*np.sin(np.pi*t/d)
+def heartb():t=T(.13);return np.sin(2*np.pi*(95*t-120*t*t))*np.exp(-t*30)+.2*nzb(.13,150,700)*np.exp(-t*40)
+def ceram():t=T(.12);return bp(rng.standard_normal(len(t)),1400,5200)*np.exp(-t*70)+.35*np.sin(2*np.pi*1730*t)*np.exp(-t*60)+.25*np.sin(2*np.pi*2610*t)*np.exp(-t*80)
+def grind(d):t=T(d);return nzb(d,500,2600)*(np.abs(bp(rng.standard_normal(len(t)),8,40))*6).clip(0,1)*np.minimum(1,np.minimum(t*8,(d-t)*8))
+def woodk():t=T(.14);return np.sin(2*np.pi*(410*t-300*t*t))*np.exp(-t*42)+.6*np.sin(2*np.pi*760*t)*np.exp(-t*70)+.5*nzb(.14,500,2600)*np.exp(-t*90)
+def crossx(t):
+    for d in(0,.16):add(t+d,whoosh(.16,900,6000),.45);add(t+.06+d,snap(),.8)
+def ticks(t0,n,dt,g=.4):
+    for i in range(n):add(t0+i*dt,snap(),g*(1 if i%2 else .75))
+def beats(a,b,dt,g):
+    t=a
+    while t<b:add(t,heartb(),g);add(t+.13,heartb(),g*.45);t+=dt
+for t in F.CT:cut(t)
+for n,t in F.PL_+F.BL_:add(t,ceram(),.42,-.4);add(t+.62,ceram(),.22,-.2)          # a tile drops out of the row
+for t,n in F.HST[1:]:add(t,drop(210),.28,.4);add(t,thud(),.25,.4)
+add(0,room(c['go']),.05);add(.06,cloth(1.0),.75);add(.12,whoosh(.8,300,2600),.45);add(1.0,thud(),.35);beats(.1,c['she'],.62,.34)
+add(c['why']+.1,breath(.8),.25);add(c['why']+1.0,breath(.7,0),.2)
+add(c['she'],room(1.6),.12);add(c['she']+.2,cloth(.3),.2);ticks(c['hour']+.05,14,.05,.42);add(c['hour'],whoosh(.8,300,2400,0),.35);add(c['hurt']+.1,thud(),.6);add(c['hurt']+.1,cloth(.4),.45);add(c['hurt']+.35,breath(.5),.4)
+add(c['let'],squeeze(1.1),.40);beats(c['let'],c['go'],.5,.5)
+a=c['go'];add(a,whoosh(.55,150,1200),.6);add(a+.1,flow(1.4,130,700),.35);add(a+.4,whoosh(.8,250,2200),.3)
+a=c['plac'];add(a,flow(c['like']-a,130,700),.30);add(a+.05,thud(),.6);
+for i in range(6):add(a+.15+i*.07,snap(),.25,(-1)**i*.4)
+a=c['like'];add(a+.10,thud(),.9);add(a+.10,ceram(),.8);add(a+.14,grind(.35),.35)
+a=c['now'];add(a+.28,grind(.9),.75);add(a+.32,ceram(),.6);add(a+.35,squeeze(.7),.3);add(a,flow(1.8,130,700),.25)
+a=c['ves'];add(a,flow(c['push']-a+.1,150,900),.32);add(c['tears'],paper(.18),.7);add(c['tears'],snap(),.9);add(c['tears'],thud(),.6);add(c['tears']+.05,flow(c['lifts']-c['tears'],250,2000),.55)
+for i in range(16):add(c['push']+i*.12,drop(260+20*(i%5)),.09,rng.uniform(-.5,.5))
+a=c['lifts'];add(a+.1,grind(.8),.6);add(a+.1,squeeze(.8),.35);add(c['so'],flow(c['edges']-c['so']+.05,250,2100),.55);add(c['so']+.1,grind(1.0),.4)
+for i in range(11):add(c['so']+i*.12,drop(240+20*(i%5)),.09,rng.uniform(-.5,.5))
+a=c['edges'];add(a,flow(c['noway']-a,130,800),.35);
+for d in(.12,.42):add(a+d+.18,snap(),.8);add(a+d+.18,thud(),.4)
+a=c['noway'];add(a,flow(c['hand']-a,120,650),.42);add(a+.1,whoosh(.75,200,1500,0),.45);add(a+.88,thud(),.6)
+a=c['hand'];add(a,room(3.8),.10);add(a+.15,cloth(.45),.45);add(a+.55,thud(),.3)
+for i in range(2):add(c['soft']+.05+i*.62,cloth(.5),.42);add(c['soft']+.2+i*.62,whoosh(.3,150,700),.25)
+add(c['wood']+.05,grind(.7),.55);add(c['wood']+.05,crackle(.7),.4)
+for t in F.KN:add(t,woodk(),1.1)
+a=c['baby'];add(a,flow(c['every']-a,150,900),.32);beats(a+.05,c['every'],.42,.6)
+for i in range(12):add(a+.1+i*.16,drop(640+40*(i%4)),.07,rng.uniform(-.5,.5))
+a=c['every'];add(a,flow(1.5,130,700),.30);add(a+.1,grind(1.2),.5)
+beats(c['lose'],c['scan'],.60,.5);add(c['lose'],whoosh(.7,150,1100,0),.4)
+a=c['scan'];add(a,servo(1.0),.07);add(a,hiss(1.0),.10);add(a+.12,paper(.14),.45);add(a+.13,thud(),.4);add(c['miss']+.02,whoosh(.6,300,2600),.5);crossx(c['miss']+.12);add(c['miss']+.55,thud(),.5)
+a=c['call'];add(a+.10,thud(),1.);add(a+.10,ceram(),.6);add(a,flow(c['treat']-a,120,700),.36)
+a=c['treat'];add(a,room(1.4),.12)
+for i in range(5):add(a+.08+i*.2,thud(),.32,(-1)**i*.4);add(a+.1+i*.2,cloth(.25),.35,(-1)**i*.4)
+a=c['drips'];add(a+.02,snap(),.7);add(a+.05,flow(1.1,400,3200),.25)
+for i in range(7):add(a+.06+i*.14,drop(700+60*(i%2)),.20)
+add(c['blood'],cloth(.25),.5);add(c['blood']+.02,snap(),.7);add(c['blood']+.1,squeeze(.4),.3)
+a=c['team'];add(a,whoosh(.6,200,1600,0),.4)
+for i in range(4):add(a+.05+i*.17,thud(),.3,(-1)**i*.5);add(a+.05+i*.17,cloth(.2),.3,(-1)**i*.5)
+a=c['iff'];beats(a,c['cs'],.36,.62);add(a+.05,whoosh(.25,200,1500),.45);add(a+.22,thud(),.5)
+a=c['cs'];add(a,nzb(.75,120,900)*np.hanning(int(.75*sr)),.8)
+for i in range(6):add(a+i*.09,snap(),.45,(-1)**i*.4)
+a=F.DOOR;add(a,thud(),1.);add(a+.05,whoosh(.8,300,2600),.45);add(a+.12,breath(.8),.25)
+a=c['hard'];add(a+.05,grind(.6),.5);add(a+.05,crackle(.6),.4);add(a+.1,squeeze(.9),.3)
+for d in(.42,.95):add(a+d,woodk(),1.)
+a=c['means'];add(a,nzb(1.5,120,800)*np.minimum(1,np.minimum(T(1.5)*6,(1.5-T(1.5))*6)),.35)
+for i in range(5):add(a+.1+i*.27,thud(),.42,-.3);add(a+.1+i*.27,snap(),.25,-.3)
+a=c['even'];add(a,room(F.DUR-a-.02),.10);add(a+.02,paper(.14),.4);crossx(c['clean']);add(c['clean']+.60,cloth(.55),.75);add(c['clean']+1.05,thud(),.35);beats(a+.1,F.DUR-.1,.62,.3)
+done('/home/claude/px/vid/loosetile/mix.wav',[(c['go'],c['like']),(c['now'],c['hand']),(c['baby'],c['scan']),(c['call'],c['treat'])])

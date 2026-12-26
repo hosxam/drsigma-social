@@ -923,5 +923,45 @@
 {
 "at": "2027-04-17T18:00:00+04:00",
 "folder": "197-pyloric-stenosis-alkalosis"
+},
+{
+"at": "2027-04-18T10:00:00+04:00",
+"folder": "299-telling-patient-error"
+},
+{
+"at": "2027-04-18T18:00:00+04:00",
+"folder": "166-csf-leak-nose"
+},
+{
+"at": "2027-04-19T10:00:00+04:00",
+"folder": "235-pcos-ovulation"
+},
+{
+"at": "2027-04-19T18:00:00+04:00",
+"folder": "103-myeloma-back-pain"
+},
+{
+"at": "2027-04-20T10:00:00+04:00",
+"folder": "275-ear-infection-child"
+},
+{
+"at": "2027-04-20T18:00:00+04:00",
+"folder": "065-myasthenic-crisis-breath"
+},
+{
+"at": "2027-04-21T10:00:00+04:00",
+"folder": "259-placental-abruption"
+},
+{
+"at": "2027-04-21T18:00:00+04:00",
+"folder": "050-asbestosis-job-history"
+},
+{
+"at": "2027-04-22T10:00:00+04:00",
+"folder": "106-neutropenic-sepsis"
+},
+{
+"at": "2027-04-22T18:00:00+04:00",
+"folder": "169-aqueduct-hydrocephalus"
 }
 ]
