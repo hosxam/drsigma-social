@@ -1043,5 +1043,45 @@
 {
 "at": "2027-05-02T18:00:00+04:00",
 "folder": "082-nephrotic-clot"
+},
+{
+"at": "2027-05-03T10:00:00+04:00",
+"folder": "051-copd-oxygen-target"
+},
+{
+"at": "2027-05-03T18:00:00+04:00",
+"folder": "195-pelvic-abscess"
+},
+{
+"at": "2027-05-04T10:00:00+04:00",
+"folder": "273-toddler-pneumonia-count"
+},
+{
+"at": "2027-05-04T18:00:00+04:00",
+"folder": "076-white-coat-pressure"
+},
+{
+"at": "2027-05-05T10:00:00+04:00",
+"folder": "155-chlorine-gas"
+},
+{
+"at": "2027-05-05T18:00:00+04:00",
+"folder": "183-oesophageal-atresia"
+},
+{
+"at": "2027-05-06T10:00:00+04:00",
+"folder": "093-adrenal-crisis"
+},
+{
+"at": "2027-05-06T18:00:00+04:00",
+"folder": "124-no-spleen-fever"
+},
+{
+"at": "2027-05-07T10:00:00+04:00",
+"folder": "154-spinal-low-pressure"
+},
+{
+"at": "2027-05-07T18:00:00+04:00",
+"folder": "139-itch-without-rash"
 }
 ]
